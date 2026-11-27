@@ -205,7 +205,8 @@ POSTERS = {"facebook": post_facebook, "instagram": post_instagram, "threads": po
 
 
 # ------------------------------------------------------------------ X (pay per post: about $0.015 each, no links)
-import base64, hashlib, hmac, uuid, http.client
+import base64, hashlib, hmac, uuid
+import http.client as httpclient
 
 
 def _pct(s):
