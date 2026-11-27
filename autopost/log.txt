@@ -6,3 +6,10 @@
 2026-11-28 02:46  test: Instagram video processing from GitHub: FINISHED (not published)
 2026-11-28 02:47  test: Threads video processing from GitHub: FINISHED (not published)
 2026-11-28 02:47  test: ALL OK
+2026-11-28 04:07  test: Facebook/Instagram login problem: 'module' object is not callable
+2026-11-28 04:07  test: Threads login problem: 'module' object is not callable
+2026-11-28 04:07  test: X OK (@earnxshq)
+2026-11-28 04:07  test: Facebook video upload problem: 'module' object is not callable
+2026-11-28 04:07  test: Instagram video problem: 'module' object is not callable
+2026-11-28 04:07  test: Threads video problem: 'module' object is not callable
+2026-11-28 04:07  test: something needs fixing (see above)
