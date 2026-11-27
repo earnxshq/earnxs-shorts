@@ -1,8 +1,49 @@
 name: EarnXS AutoPost
+# Posts the EarnXS Shorts in autopost/plan.csv to Facebook, Instagram and Threads.
+# Runs on GitHub's computers, so the Mac can be off.
 on:
+  schedule:
+    - cron: "*/10 * * * *"          # every 10 minutes (GitHub may start it a few minutes late)
   workflow_dispatch:
+  push:
+    paths:
+      - "autopost/test-request.txt"  # change this file to run a login test
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
 jobs:
-  noop:
+  post:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
-      - run: echo "placeholder"
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            autopost
+          sparse-checkout-cone-mode: true
+          filter: blob:none
+          fetch-depth: 1
+
+      - name: Post what is due (or run the login test)
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
+          STATE_KEY: ${{ secrets.STATE_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "push" ]; then python3 autopost/post.py test; else python3 autopost/post.py run; fi
+
+      - name: Save the updated plan and log
+        if: always()
+        run: |
+          git config user.name "EarnXS AutoPost"
+          git config user.email "earnxshq@users.noreply.github.com"
+          git add autopost/plan.csv autopost/log.txt autopost/state.json autopost/threads_token.enc 2>/dev/null || true
+          if ! git diff --cached --quiet; then
+            git commit -m "AutoPost run $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi
