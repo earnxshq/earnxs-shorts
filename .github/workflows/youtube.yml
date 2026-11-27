@@ -1,0 +1,54 @@
+name: EarnXS YouTube uploads
+# Uploads the next YouTube Shorts (max 6 a day, YouTube's free limit) with their publish times,
+# so YouTube releases them at 9 am / 12 pm / 6 pm Pakistan time. Runs on GitHub; the Mac can be off.
+on:
+  schedule:
+    - cron: "5 8 * * *"     # 1:05 pm Pakistan time
+    - cron: "5 20 * * *"    # 1:05 am Pakistan time (catch-up run; the daily limit still applies)
+  workflow_dispatch:
+  push:
+    paths:
+      - "youtube/run-request.txt"   # change this file to start a run now
+
+concurrency:
+  group: youtube
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            /youtube/
+          sparse-checkout-cone-mode: false
+          filter: blob:none
+          fetch-depth: 1
+
+      - name: Tools
+        run: |
+          pip install -q requests
+          which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+
+      - name: Upload the next Shorts
+        env:
+          YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
+        run: |
+          if [ -z "$YT_TOKEN_JSON" ]; then echo "YouTube login not saved in GitHub Secrets yet. Nothing to do."; exit 0; fi
+          python3 youtube/run.py
+
+      - name: Save progress
+        if: always()
+        run: |
+          git config user.name "EarnXS AutoPost"
+          git config user.email "earnxshq@users.noreply.github.com"
+          git add youtube/state.json youtube/autopost_log.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "YouTube run $(date -u +%Y-%m-%dT%H:%MZ)"
+            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+          fi

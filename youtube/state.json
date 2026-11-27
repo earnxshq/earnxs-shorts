@@ -1,0 +1,196 @@
+{
+  "done_cap_rows": [
+    2,
+    9,
+    10,
+    17,
+    18,
+    25,
+    26,
+    34,
+    40,
+    44,
+    48,
+    55,
+    59,
+    60,
+    68,
+    73,
+    74,
+    75
+  ],
+  "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
+  "uploads": {
+    "2": {
+      "video_id": "hKdRg-wmK8I",
+      "title": "3 Types of People",
+      "published_at": "2026-11-27T13:00:00Z",
+      "file": "02 Projects/Wolf/Posting/Wolf01_3_Types_Of_People.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "9": {
+      "video_id": "MT90k6EFsP4",
+      "title": "Why Only 2 Percent Win",
+      "published_at": "2026-11-27T04:00:00Z",
+      "file": "02 Projects/Luck/Posting/Luck01_Why_Only_2_Percent_Win.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "17": {
+      "video_id": "Tt5SFF3bMb0",
+      "title": "All the Money Can't Buy One Second",
+      "published_at": "2026-11-27T07:00:00Z",
+      "file": "02 Projects/Time/Posting/Time01_All_The_Money_Cant_Buy_One_Second.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "25": {
+      "video_id": "IeZvpml3swI",
+      "title": "A New Goal Every 10 Years",
+      "published_at": "2026-11-26T07:00:00Z",
+      "file": "02 Projects/Japan/Posting/Japan01_A_New_Goal_Every_10_Years.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "34": {
+      "video_id": "uSIjcADFJsI",
+      "title": "When Love Costs Your Business",
+      "published_at": "2026-11-28T04:00:00Z",
+      "file": "02 Projects/Emotions/Posting/Emotions01_When_Love_Costs_Your_Business.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "44": {
+      "video_id": "T4savZezP6s",
+      "title": "The 2-Hour Phone Test",
+      "published_at": "2026-11-29T07:00:00Z",
+      "file": "02 Projects/Media/Posting/Media01_The_2_Hour_Phone_Test.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "48": {
+      "video_id": "53CthImgksI",
+      "title": "Why Is the Lion King?",
+      "published_at": "2026-11-29T13:00:00Z",
+      "file": "02 Projects/Be the King/Posting/King01_Why_Is_The_Lion_King.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "55": {
+      "video_id": "LFOgnjGVtr0",
+      "title": "Your Mind Is a Factory",
+      "published_at": "2026-11-30T04:00:00Z",
+      "file": "02 Projects/7 Mindset Tips/Posting/Mind02_Your_Mind_Is_A_Factory.mp4",
+      "uploaded_at": "2026-11-27T20:09:26Z",
+      "thumbnail_set": true,
+      "replaced_stuck_video": "QqCHlaWsAhU",
+      "processed_ok": true,
+      "desc_version": 2
+    },
+    "59": {
+      "video_id": "DTEqhX9kY4k",
+      "title": "The Happiness Trap",
+      "published_at": "2026-11-26T13:00:00Z",
+      "file": "02 Projects/Happiness Trap/Posting/Short01_The_Happiness_Trap.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "68": {
+      "video_id": "ufHaSIgjSow",
+      "title": "No Second Chances",
+      "published_at": "2026-11-28T07:00:00Z",
+      "file": "02 Projects/Never Forgive/Posting/NF01_No_Second_Chances.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "73": {
+      "video_id": "lON-0yohh7I",
+      "title": "The Mantra of Champions",
+      "published_at": "2026-11-26T04:00:00Z",
+      "file": "02 Projects/I am the Best/Posting/Best01_The_Mantra_Of_Champions.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "74": {
+      "video_id": "B8fkkxQwExg",
+      "title": "Your Price Is Your Value",
+      "published_at": "2026-11-29T04:00:00Z",
+      "file": "02 Projects/I am the Best/Posting/Best02_Your_Price_Is_Your_Value.mp4",
+      "uploaded_at": "backfilled",
+      "thumbnail_set": true,
+      "desc_version": 2
+    },
+    "40": {
+      "video_id": "ryDkmRX-6XE",
+      "title": "The Elon Musk Test",
+      "published_at": "2026-11-28T13:00:00Z",
+      "file": "02 Projects/Personal Value/Posting/Value01_The_Elon_Musk_Test.mp4",
+      "uploaded_at": "2026-11-27T19:27:51Z",
+      "thumbnail_set": true,
+      "processed_ok": true,
+      "desc_version": 2
+    },
+    "26": {
+      "video_id": "qlsehmRNivw",
+      "title": "Ikigai",
+      "published_at": "2026-11-30T07:00:00Z",
+      "file": "02 Projects/Japan/Posting/Japan02_Ikigai.mp4",
+      "uploaded_at": "2026-11-27T19:28:20Z",
+      "thumbnail_set": true,
+      "processed_ok": true,
+      "desc_version": 2
+    },
+    "60": {
+      "video_id": "Gsjd17OurcY",
+      "title": "Hard Work Isn't Enough",
+      "published_at": "2026-11-30T13:00:00Z",
+      "file": "02 Projects/Happiness Trap/Posting/Short02_Hard_Work_Isnt_Enough.mp4",
+      "uploaded_at": "2026-11-27T19:28:44Z",
+      "thumbnail_set": true,
+      "processed_ok": true,
+      "desc_version": 2
+    },
+    "75": {
+      "video_id": "1VVPjt3jvzY",
+      "title": "You Decide Your Worth",
+      "published_at": "2026-12-01T04:00:00Z",
+      "file": "02 Projects/I am the Best/Posting/Best03_You_Decide_Your_Worth.mp4",
+      "uploaded_at": "2026-11-27T19:29:07Z",
+      "thumbnail_set": true,
+      "processed_ok": true,
+      "desc_version": 2
+    },
+    "10": {
+      "video_id": "P8dLsGNKM34",
+      "title": "Why Is the Camel in a Zoo?",
+      "published_at": "2026-12-01T07:00:00Z",
+      "file": "02 Projects/Luck/Posting/Luck02_Why_Is_The_Camel_In_A_Zoo.mp4",
+      "uploaded_at": "2026-11-27T19:29:51Z",
+      "thumbnail_set": true,
+      "processed_ok": true,
+      "desc_version": 2
+    },
+    "18": {
+      "video_id": "woa2_c1Puvk",
+      "title": "Why Ambani Spent 1000 Crore on a Wedding",
+      "published_at": "2026-12-01T13:00:00Z",
+      "file": "02 Projects/Time/Posting/Time02_Why_Ambani_Spent_1000_Crore_On_A_Wedding.mp4",
+      "uploaded_at": "2026-11-27T20:11:13Z",
+      "thumbnail_set": true,
+      "replaced_stuck_video": "4iraFvQ7eas",
+      "processed_ok": true,
+      "desc_version": 2
+    }
+  }
+}
