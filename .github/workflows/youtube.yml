@@ -39,6 +39,7 @@ jobs:
         env:
           YT_TOKEN_JSON: ${{ secrets.YT_TOKEN_JSON }}
         run: |
+          if [ ! -f youtube/LIVE ]; then echo "Cloud YouTube uploads are switched off (no youtube/LIVE file)."; exit 0; fi
           if [ -z "$YT_TOKEN_JSON" ]; then echo "YouTube login not saved in GitHub Secrets yet. Nothing to do."; exit 0; fi
           python3 youtube/run.py
 
