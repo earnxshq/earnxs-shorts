@@ -39,7 +39,7 @@ MAX_LATE_HOURS = 20
 MIN_GAP_MIN = 45
 MAX_TRIES = 3
 
-SECRETS = [os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "THREADS_TOKEN", "STATE_KEY")]
+SECRETS = [os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "THREADS_TOKEN", "STATE_KEY", "X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET")]
 FAILED_HARD = []
 
 
@@ -204,6 +204,98 @@ def post_threads(stem, cap):
 POSTERS = {"facebook": post_facebook, "instagram": post_instagram, "threads": post_threads}
 
 
+# ------------------------------------------------------------------ X (pay per post: about $0.015 each, no links)
+import base64, hashlib, hmac, uuid, http.client
+
+
+def _pct(s):
+    return urllib.parse.quote(str(s), safe="~")
+
+
+def _xkeys():
+    return {k: os.environ.get(k, "") for k in ("X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET")}
+
+
+def _oauth(method, url, query):
+    k = _xkeys()
+    o = {"oauth_consumer_key": k["X_API_KEY"], "oauth_nonce": uuid.uuid4().hex, "oauth_signature_method": "HMAC-SHA1",
+         "oauth_timestamp": str(int(time.time())), "oauth_token": k["X_ACCESS_TOKEN"], "oauth_version": "1.0"}
+    pairs = sorted((_pct(a), _pct(b)) for a, b in list(query.items()) + list(o.items()))
+    base = "&".join([method.upper(), _pct(url), _pct("&".join(f"{a}={b}" for a, b in pairs))])
+    key = f"{_pct(k['X_API_SECRET'])}&{_pct(k['X_ACCESS_SECRET'])}"
+    o["oauth_signature"] = base64.b64encode(hmac.new(key.encode(), base.encode(), hashlib.sha1).digest()).decode()
+    return "OAuth " + ", ".join(f'{_pct(a)}="{_pct(b)}"' for a, b in sorted(o.items()))
+
+
+def xreq(method, url, query=None, json_body=None, multipart=None):
+    query = query or {}
+    full = url + ("?" + urllib.parse.urlencode(query) if query else "")
+    headers = {"Authorization": _oauth(method, url, query)}
+    data = None
+    if json_body is not None:
+        data = json.dumps(json_body).encode()
+        headers["Content-Type"] = "application/json"
+    if multipart is not None:
+        b = "----earnxs" + uuid.uuid4().hex
+        parts = []
+        for name, (val, is_file) in multipart.items():
+            parts.append(f"--{b}\r\n".encode())
+            if is_file:
+                parts.append(f'Content-Disposition: form-data; name="{name}"; filename="blob"\r\nContent-Type: application/octet-stream\r\n\r\n'.encode())
+                parts.append(val)
+            else:
+                parts.append(f'Content-Disposition: form-data; name="{name}"\r\n\r\n{val}'.encode())
+            parts.append(b"\r\n")
+        parts.append(f"--{b}--\r\n".encode())
+        data = b"".join(parts)
+        headers["Content-Type"] = f"multipart/form-data; boundary={b}"
+    req = urllib.request.Request(full, data=data, method=method, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            raw = r.read()
+    except urllib.error.HTTPError as e:
+        raise ApiError(f"X HTTP {e.code}: {e.read()[:400].decode('utf-8', 'replace')}")
+    return json.loads(raw) if raw.strip() else {}
+
+
+def post_x(stem, cap):
+    import tempfile
+    path = os.path.join(tempfile.gettempdir(), stem + ".mp4")
+    with urllib.request.urlopen(video_url(stem), timeout=300) as r, open(path, "wb") as f:
+        while True:
+            chunk = r.read(1 << 20)
+            if not chunk:
+                break
+            f.write(chunk)
+    size = os.path.getsize(path)
+    up = "https://api.x.com/2/media/upload"
+    init = xreq("POST", f"{up}/initialize", json_body={"media_type": "video/mp4", "total_bytes": size,
+                                                        "media_category": "tweet_video"})
+    mid = (init.get("data") or init)["id"]
+    with open(path, "rb") as f:
+        i = 0
+        while True:
+            chunk = f.read(4 * 1024 * 1024)
+            if not chunk:
+                break
+            xreq("POST", f"{up}/{mid}/append", multipart={"segment_index": (str(i), False), "media": (chunk, True)})
+            i += 1
+    info = (xreq("POST", f"{up}/{mid}/finalize").get("data") or {}).get("processing_info")
+    waited = 0
+    while info and info.get("state") in ("pending", "in_progress") and waited < 900:
+        w = int(info.get("check_after_secs", 5))
+        time.sleep(w)
+        waited += w
+        info = (xreq("GET", up, query={"command": "STATUS", "media_id": mid}).get("data") or {}).get("processing_info")
+    if info and info.get("state") == "failed":
+        raise ApiError(f"X video processing failed: {info.get('error')}")
+    tw = xreq("POST", "https://api.x.com/2/tweets", json_body={"text": cap["x"], "media": {"media_ids": [str(mid)]}})
+    return (tw.get("data") or {}).get("id", "")
+
+
+POSTERS["x"] = post_x
+
+
 def read_plan():
     with open(PLAN, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
@@ -237,6 +329,8 @@ def run():
     rows = read_plan()
     t = now()
     for p, poster in POSTERS.items():
+        if p == "x" and not all(_xkeys().values()):
+            continue                                   # X keys not saved yet
         due = sorted([r for r in rows if r["platform"] == p and r["status"] == "planned" and slot(r) <= t], key=slot)
         fresh = []
         for r in due:
@@ -296,6 +390,13 @@ def test():
     except Exception as e:
         ok = False
         log(f"test: Threads login problem: {e}")
+    if all(_xkeys().values()):
+        try:
+            me = xreq("GET", "https://api.x.com/2/users/me")
+            log(f"test: X OK (@{(me.get('data') or {}).get('username')})")
+        except Exception as e:
+            ok = False
+            log(f"test: X login problem: {e}")
     # full dry run with a real Short: upload everywhere, publish nowhere
     stem, tok = "Best05_Captain_Of_Your_Ship", os.environ.get("FB_PAGE_TOKEN", "")
     try:
