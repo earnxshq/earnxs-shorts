@@ -143,6 +143,24 @@ def video_url(stem):
     return f"{VIDEO_BASE}/{urllib.parse.quote(stem)}.mp4"
 
 
+def fb_set_cover(vid, stem, tok):
+    """Facebook picks a random frame as the Reel cover; replace it with the Short's own cover card."""
+    with urllib.request.urlopen(cover_url(stem), timeout=60) as r:
+        img = r.read()
+    b = "earnxsCoverBoundary"
+    body = (f"--{b}\r\nContent-Disposition: form-data; name=\"is_preferred\"\r\n\r\ntrue\r\n"
+            f"--{b}\r\nContent-Disposition: form-data; name=\"access_token\"\r\n\r\n{tok}\r\n"
+            f"--{b}\r\nContent-Disposition: form-data; name=\"source\"; filename=\"cover.jpg\"\r\n"
+            f"Content-Type: image/jpeg\r\n\r\n").encode() + img + f"\r\n--{b}--\r\n".encode()
+    req = urllib.request.Request(f"{GRAPH}/{vid}/thumbnails", data=body, method="POST",
+                                 headers={"Content-Type": f"multipart/form-data; boundary={b}"})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            return json.loads(r.read() or b"{}")
+    except urllib.error.HTTPError as e:
+        raise ApiError(f"Facebook cover HTTP {e.code}: {e.read()[:400].decode('utf-8', 'replace')}")
+
+
 def post_facebook(stem, cap):
     tok = os.environ["FB_PAGE_TOKEN"]
     start = http("POST", f"{GRAPH}/{PAGE_ID}/video_reels", {"upload_phase": "start", "access_token": tok})
@@ -168,6 +186,10 @@ def post_facebook(stem, cap):
             break
         if s.get("video_status") == "error" or (s.get("processing_phase") or {}).get("status") == "error":
             raise ApiError(f"Facebook processing error: {s}")
+    try:
+        fb_set_cover(vid, stem, tok)
+    except Exception as e:                      # the Reel is live either way; only the cover failed
+        log(f"facebook: cover not set for {stem}: {clean(e)[:200]}")
     return vid
 
 
@@ -528,5 +550,17 @@ def test():
         sys.exit(1)
 
 
+def fbcovers():
+    """Set the proper cover on Facebook Reels that were already posted."""
+    tok = os.environ["FB_PAGE_TOKEN"]
+    for r in read_plan():
+        if r["platform"] == "facebook" and r["status"] == "posted" and r["post_id"]:
+            try:
+                res = fb_set_cover(r["post_id"], r["short"], tok)
+                log(f"facebook: cover set on {r['short']} ({res})")
+            except Exception as e:
+                log(f"facebook: cover FAILED on {r['short']}: {clean(e)[:250]}")
+
+
 if __name__ == "__main__":
-    {"run": run, "test": test}[sys.argv[1] if len(sys.argv) > 1 else "run"]()
+    {"run": run, "test": test, "fbcovers": fbcovers}[sys.argv[1] if len(sys.argv) > 1 else "run"]()

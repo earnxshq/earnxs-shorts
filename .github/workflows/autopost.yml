@@ -42,7 +42,7 @@ jobs:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           MSG: ${{ github.event.head_commit.message }}
         run: |
-          if [ "${{ github.event_name }}" = "push" ] && ! echo "$MSG" | grep -q "\[run\]"; then python3 autopost/post.py test; else python3 autopost/post.py run; fi
+          if echo "$MSG" | grep -q "\[fbcovers\]"; then python3 autopost/post.py fbcovers; elif [ "${{ github.event_name }}" = "push" ] && ! echo "$MSG" | grep -q "\[run\]"; then python3 autopost/post.py test; else python3 autopost/post.py run; fi
 
       - name: Save the updated plan and log
         if: always()
