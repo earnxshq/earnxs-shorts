@@ -8,6 +8,7 @@ on:
   push:
     paths:
       - "autopost/test-request.txt"  # change this file to run a login test
+      - "autopost/run-request.txt"   # change this file to run posting right now
 
 concurrency:
   group: autopost
@@ -39,8 +40,9 @@ jobs:
           X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
           X_ACCESS_SECRET: ${{ secrets.X_ACCESS_SECRET }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          MSG: ${{ github.event.head_commit.message }}
         run: |
-          if [ "${{ github.event_name }}" = "push" ]; then python3 autopost/post.py test; else python3 autopost/post.py run; fi
+          if [ "${{ github.event_name }}" = "push" ] && ! echo "$MSG" | grep -q "\[run\]"; then python3 autopost/post.py test; else python3 autopost/post.py run; fi
 
       - name: Save the updated plan and log
         if: always()
