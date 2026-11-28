@@ -32,3 +32,5 @@
 2026-11-28 05:42  test: Instagram video processing from GitHub: FINISHED (not published)
 2026-11-28 05:42  test: Threads video processing from GitHub: FINISHED (not published)
 2026-11-28 05:42  test: ALL OK
+2026-11-28 06:12  tiktok: posting Mind05_Facts_Not_Feelings (slot 2026-11-28 05:55)
+2026-11-28 06:12  tiktok: posted Mind05_Facts_Not_Feelings -> 6b0a2a7041454797eadc58d8 (Buffer, publishes 2026-11-28 06:22)
