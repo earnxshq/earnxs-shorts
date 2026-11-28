@@ -204,8 +204,9 @@
       "published_at": "2026-12-02T04:00:00Z",
       "file": "Wolf02_What_A_Crow_Taught_Us.mp4",
       "uploaded_at": "2026-11-28T08:47:46Z",
-      "thumbnail_set": false,
-      "desc_version": 3
+      "thumbnail_set": true,
+      "desc_version": 3,
+      "processed_ok": true
     },
     "52": {
       "video_id": "zHETt5s6R4Q",
@@ -213,8 +214,9 @@
       "published_at": "2026-12-02T07:00:00Z",
       "file": "Genius01_Why_The_Rich_Think_Differently.mp4",
       "uploaded_at": "2026-11-28T08:47:49Z",
-      "thumbnail_set": false,
-      "desc_version": 3
+      "thumbnail_set": true,
+      "desc_version": 3,
+      "processed_ok": true
     },
     "35": {
       "video_id": "rKOUyXraQNY",
@@ -222,8 +224,9 @@
       "published_at": "2026-12-02T13:00:00Z",
       "file": "Emotions02_Two_Hours_In_The_Waiting_Room.mp4",
       "uploaded_at": "2026-11-28T08:47:52Z",
-      "thumbnail_set": false,
-      "desc_version": 3
+      "thumbnail_set": true,
+      "desc_version": 3,
+      "processed_ok": true
     },
     "76": {
       "video_id": "XIsyB19yxbM",
@@ -231,8 +234,9 @@
       "published_at": "2026-12-03T04:00:00Z",
       "file": "Best04_Theyll_Say_They_Always_Knew.mp4",
       "uploaded_at": "2026-11-28T08:47:55Z",
-      "thumbnail_set": false,
-      "desc_version": 3
+      "thumbnail_set": true,
+      "desc_version": 3,
+      "processed_ok": true
     },
     "27": {
       "video_id": "hu1VJeHqDaU",
@@ -240,8 +244,9 @@
       "published_at": "2026-12-03T07:00:00Z",
       "file": "Japan03_Repaired_With_Gold.mp4",
       "uploaded_at": "2026-11-28T08:47:59Z",
-      "thumbnail_set": false,
-      "desc_version": 3
+      "thumbnail_set": true,
+      "desc_version": 3,
+      "processed_ok": true
     },
     "61": {
       "video_id": "nHvYxpAfvfg",
@@ -249,8 +254,9 @@
       "published_at": "2026-12-03T13:00:00Z",
       "file": "Short03_Theyre_Flattering_You.mp4",
       "uploaded_at": "2026-11-28T08:48:02Z",
-      "thumbnail_set": false,
-      "desc_version": 3
+      "thumbnail_set": true,
+      "desc_version": 3,
+      "processed_ok": true
     }
   }
 }

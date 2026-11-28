@@ -49,3 +49,13 @@
 [2026-11-28 13:48:19 PKT]   - 'They'll Say They Always Knew' -> https://studio.youtube.com/video/XIsyB19yxbM/edit
 [2026-11-28 13:48:19 PKT]   - 'Repaired With Gold' -> https://studio.youtube.com/video/hu1VJeHqDaU/edit
 [2026-11-28 13:48:19 PKT]   - 'They're Flattering You' -> https://studio.youtube.com/video/nHvYxpAfvfg/edit
+[2026-11-28 21:31:50 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-11-28 21:31:50 PKT] Checking earlier uploads for stuck processing...
+[2026-11-28 21:31:50 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-11-28 21:31:54 PKT]   Thumbnail set for 'What a Crow Taught Us' (6IoPCSxjnds)
+[2026-11-28 21:31:58 PKT]   Thumbnail set for 'Why the Rich Think Differently' (zHETt5s6R4Q)
+[2026-11-28 21:32:02 PKT]   Thumbnail set for 'Two Hours in the Waiting Room' (rKOUyXraQNY)
+[2026-11-28 21:32:06 PKT]   Thumbnail set for 'They'll Say They Always Knew' (XIsyB19yxbM)
+[2026-11-28 21:32:09 PKT]   Thumbnail set for 'Repaired With Gold' (hu1VJeHqDaU)
+[2026-11-28 21:32:13 PKT]   Thumbnail set for 'They're Flattering You' (nHvYxpAfvfg)
+[2026-11-28 21:32:13 PKT] Run complete. Uploaded 0 this run. 60 Shorts remain. stopped_early=False
