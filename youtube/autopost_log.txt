@@ -2,3 +2,50 @@
 [2026-11-28 03:25:40 PKT] Checking earlier uploads for stuck processing...
 [2026-11-28 03:25:40 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-11-28 03:25:40 PKT] Run complete. Uploaded 0 this run. 66 Shorts remain. stopped_early=False
+[2026-11-28 13:47:43 PKT] Checking earlier uploads for stuck processing...
+[2026-11-28 13:47:44 PKT] Uploading cap_row=3 'What a Crow Taught Us' from Wolf02_What_A_Crow_Taught_Us.mp4 -> 2026-12-02T04:00:00Z tags=['WolfMindset', 'ThinkLikeaWolf', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-28 13:47:46 PKT]   OK -> video id 6IoPCSxjnds
+[2026-11-28 13:47:47 PKT] Uploading cap_row=52 'Why the Rich Think Differently' from Genius01_Why_The_Rich_Think_Differently.mp4 -> 2026-12-02T07:00:00Z tags=['ThinkLikeAGenius', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-28 13:47:49 PKT]   OK -> video id zHETt5s6R4Q
+[2026-11-28 13:47:50 PKT] Uploading cap_row=35 'Two Hours in the Waiting Room' from Emotions02_Two_Hours_In_The_Waiting_Room.mp4 -> 2026-12-02T13:00:00Z tags=['ControlYourEmotions', 'Emotions', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-28 13:47:52 PKT]   OK -> video id rKOUyXraQNY
+[2026-11-28 13:47:53 PKT] Uploading cap_row=76 'They'll Say They Always Knew' from Best04_Theyll_Say_They_Always_Knew.mp4 -> 2026-12-03T04:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-28 13:47:55 PKT]   OK -> video id XIsyB19yxbM
+[2026-11-28 13:47:56 PKT] Uploading cap_row=27 'Repaired With Gold' from Japan03_Repaired_With_Gold.mp4 -> 2026-12-03T07:00:00Z tags=['JapaneseWisdom', 'Japan', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-28 13:47:59 PKT]   OK -> video id hu1VJeHqDaU
+[2026-11-28 13:48:00 PKT] Uploading cap_row=61 'They're Flattering You' from Short03_Theyre_Flattering_You.mp4 -> 2026-12-03T13:00:00Z tags=['HappinessTrap', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-28 13:48:02 PKT]   OK -> video id nHvYxpAfvfg
+[2026-11-28 13:48:02 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-11-28 13:48:05 PKT]   Thumbnail set for 'Your Price Is Your Value' (B8fkkxQwExg)
+[2026-11-28 13:48:05 PKT]   Thumbnail pending for 'What a Crow Taught Us' (6IoPCSxjnds): processing status = 'processing', will retry next run
+[2026-11-28 13:48:05 PKT]   Thumbnail pending for 'Why the Rich Think Differently' (zHETt5s6R4Q): processing status = 'processing', will retry next run
+[2026-11-28 13:48:05 PKT]   Thumbnail pending for 'Two Hours in the Waiting Room' (rKOUyXraQNY): processing status = 'processing', will retry next run
+[2026-11-28 13:48:05 PKT]   Thumbnail pending for 'They'll Say They Always Knew' (XIsyB19yxbM): processing status = 'processing', will retry next run
+[2026-11-28 13:48:05 PKT]   Thumbnail pending for 'Repaired With Gold' (hu1VJeHqDaU): processing status = 'processing', will retry next run
+[2026-11-28 13:48:05 PKT]   Thumbnail pending for 'They're Flattering You' (nHvYxpAfvfg): processing status = 'processing', will retry next run
+[2026-11-28 13:48:05 PKT]   Description updated for '3 Types of People' (hKdRg-wmK8I)
+[2026-11-28 13:48:06 PKT]   Description updated for 'Why Only 2 Percent Win' (MT90k6EFsP4)
+[2026-11-28 13:48:07 PKT]   Description updated for 'All the Money Can't Buy One Second' (Tt5SFF3bMb0)
+[2026-11-28 13:48:09 PKT]   Description updated for 'A New Goal Every 10 Years' (IeZvpml3swI)
+[2026-11-28 13:48:09 PKT]   Description updated for 'When Love Costs Your Business' (uSIjcADFJsI)
+[2026-11-28 13:48:10 PKT]   Description updated for 'The 2-Hour Phone Test' (T4savZezP6s)
+[2026-11-28 13:48:10 PKT]   Description updated for 'Why Is the Lion King?' (53CthImgksI)
+[2026-11-28 13:48:11 PKT]   Description updated for 'Your Mind Is a Factory' (LFOgnjGVtr0)
+[2026-11-28 13:48:12 PKT]   Description updated for 'The Happiness Trap' (DTEqhX9kY4k)
+[2026-11-28 13:48:13 PKT]   Description updated for 'No Second Chances' (ufHaSIgjSow)
+[2026-11-28 13:48:14 PKT]   Description updated for 'The Mantra of Champions' (lON-0yohh7I)
+[2026-11-28 13:48:15 PKT]   Description updated for 'Your Price Is Your Value' (B8fkkxQwExg)
+[2026-11-28 13:48:16 PKT]   Description updated for 'The Elon Musk Test' (ryDkmRX-6XE)
+[2026-11-28 13:48:17 PKT]   Description updated for 'Ikigai' (qlsehmRNivw)
+[2026-11-28 13:48:17 PKT]   Description updated for 'Hard Work Isn't Enough' (Gsjd17OurcY)
+[2026-11-28 13:48:18 PKT]   Description updated for 'You Decide Your Worth' (1VVPjt3jvzY)
+[2026-11-28 13:48:18 PKT]   Description updated for 'Why Is the Camel in a Zoo?' (P8dLsGNKM34)
+[2026-11-28 13:48:19 PKT]   Description updated for 'Why Ambani Spent 1000 Crore on a Wedding' (woa2_c1Puvk)
+[2026-11-28 13:48:19 PKT] Run complete. Uploaded 6 this run. 60 Shorts remain. stopped_early=False
+[2026-11-28 13:48:19 PKT] Summary of this run's uploads:
+[2026-11-28 13:48:19 PKT]   - 'What a Crow Taught Us' -> https://studio.youtube.com/video/6IoPCSxjnds/edit
+[2026-11-28 13:48:19 PKT]   - 'Why the Rich Think Differently' -> https://studio.youtube.com/video/zHETt5s6R4Q/edit
+[2026-11-28 13:48:19 PKT]   - 'Two Hours in the Waiting Room' -> https://studio.youtube.com/video/rKOUyXraQNY/edit
+[2026-11-28 13:48:19 PKT]   - 'They'll Say They Always Knew' -> https://studio.youtube.com/video/XIsyB19yxbM/edit
+[2026-11-28 13:48:19 PKT]   - 'Repaired With Gold' -> https://studio.youtube.com/video/hu1VJeHqDaU/edit
+[2026-11-28 13:48:19 PKT]   - 'They're Flattering You' -> https://studio.youtube.com/video/nHvYxpAfvfg/edit

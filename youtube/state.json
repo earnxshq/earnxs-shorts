@@ -1,23 +1,29 @@
 {
   "done_cap_rows": [
     2,
+    3,
     9,
     10,
     17,
     18,
     25,
     26,
+    27,
     34,
+    35,
     40,
     44,
     48,
+    52,
     55,
     59,
     60,
+    61,
     68,
     73,
     74,
-    75
+    75,
+    76
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -28,7 +34,7 @@
       "file": "02 Projects/Wolf/Posting/Wolf01_3_Types_Of_People.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "9": {
       "video_id": "MT90k6EFsP4",
@@ -37,7 +43,7 @@
       "file": "02 Projects/Luck/Posting/Luck01_Why_Only_2_Percent_Win.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "17": {
       "video_id": "Tt5SFF3bMb0",
@@ -46,7 +52,7 @@
       "file": "02 Projects/Time/Posting/Time01_All_The_Money_Cant_Buy_One_Second.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "25": {
       "video_id": "IeZvpml3swI",
@@ -55,7 +61,7 @@
       "file": "02 Projects/Japan/Posting/Japan01_A_New_Goal_Every_10_Years.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "34": {
       "video_id": "uSIjcADFJsI",
@@ -64,7 +70,7 @@
       "file": "02 Projects/Emotions/Posting/Emotions01_When_Love_Costs_Your_Business.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "44": {
       "video_id": "T4savZezP6s",
@@ -73,7 +79,7 @@
       "file": "02 Projects/Media/Posting/Media01_The_2_Hour_Phone_Test.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "48": {
       "video_id": "53CthImgksI",
@@ -82,7 +88,7 @@
       "file": "02 Projects/Be the King/Posting/King01_Why_Is_The_Lion_King.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "55": {
       "video_id": "LFOgnjGVtr0",
@@ -93,7 +99,7 @@
       "thumbnail_set": true,
       "replaced_stuck_video": "QqCHlaWsAhU",
       "processed_ok": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "59": {
       "video_id": "DTEqhX9kY4k",
@@ -102,7 +108,7 @@
       "file": "02 Projects/Happiness Trap/Posting/Short01_The_Happiness_Trap.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "68": {
       "video_id": "ufHaSIgjSow",
@@ -111,7 +117,7 @@
       "file": "02 Projects/Never Forgive/Posting/NF01_No_Second_Chances.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "73": {
       "video_id": "lON-0yohh7I",
@@ -120,7 +126,7 @@
       "file": "02 Projects/I am the Best/Posting/Best01_The_Mantra_Of_Champions.mp4",
       "uploaded_at": "backfilled",
       "thumbnail_set": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "74": {
       "video_id": "B8fkkxQwExg",
@@ -128,8 +134,8 @@
       "published_at": "2026-11-29T04:00:00Z",
       "file": "02 Projects/I am the Best/Posting/Best02_Your_Price_Is_Your_Value.mp4",
       "uploaded_at": "backfilled",
-      "thumbnail_set": false,
-      "desc_version": 2
+      "thumbnail_set": true,
+      "desc_version": 3
     },
     "40": {
       "video_id": "ryDkmRX-6XE",
@@ -139,7 +145,7 @@
       "uploaded_at": "2026-11-27T19:27:51Z",
       "thumbnail_set": true,
       "processed_ok": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "26": {
       "video_id": "qlsehmRNivw",
@@ -149,7 +155,7 @@
       "uploaded_at": "2026-11-27T19:28:20Z",
       "thumbnail_set": true,
       "processed_ok": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "60": {
       "video_id": "Gsjd17OurcY",
@@ -159,7 +165,7 @@
       "uploaded_at": "2026-11-27T19:28:44Z",
       "thumbnail_set": true,
       "processed_ok": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "75": {
       "video_id": "1VVPjt3jvzY",
@@ -169,7 +175,7 @@
       "uploaded_at": "2026-11-27T19:29:07Z",
       "thumbnail_set": true,
       "processed_ok": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "10": {
       "video_id": "P8dLsGNKM34",
@@ -179,7 +185,7 @@
       "uploaded_at": "2026-11-27T19:29:51Z",
       "thumbnail_set": true,
       "processed_ok": true,
-      "desc_version": 2
+      "desc_version": 3
     },
     "18": {
       "video_id": "woa2_c1Puvk",
@@ -190,7 +196,61 @@
       "thumbnail_set": true,
       "replaced_stuck_video": "4iraFvQ7eas",
       "processed_ok": true,
-      "desc_version": 2
+      "desc_version": 3
+    },
+    "3": {
+      "video_id": "6IoPCSxjnds",
+      "title": "What a Crow Taught Us",
+      "published_at": "2026-12-02T04:00:00Z",
+      "file": "Wolf02_What_A_Crow_Taught_Us.mp4",
+      "uploaded_at": "2026-11-28T08:47:46Z",
+      "thumbnail_set": false,
+      "desc_version": 3
+    },
+    "52": {
+      "video_id": "zHETt5s6R4Q",
+      "title": "Why the Rich Think Differently",
+      "published_at": "2026-12-02T07:00:00Z",
+      "file": "Genius01_Why_The_Rich_Think_Differently.mp4",
+      "uploaded_at": "2026-11-28T08:47:49Z",
+      "thumbnail_set": false,
+      "desc_version": 3
+    },
+    "35": {
+      "video_id": "rKOUyXraQNY",
+      "title": "Two Hours in the Waiting Room",
+      "published_at": "2026-12-02T13:00:00Z",
+      "file": "Emotions02_Two_Hours_In_The_Waiting_Room.mp4",
+      "uploaded_at": "2026-11-28T08:47:52Z",
+      "thumbnail_set": false,
+      "desc_version": 3
+    },
+    "76": {
+      "video_id": "XIsyB19yxbM",
+      "title": "They'll Say They Always Knew",
+      "published_at": "2026-12-03T04:00:00Z",
+      "file": "Best04_Theyll_Say_They_Always_Knew.mp4",
+      "uploaded_at": "2026-11-28T08:47:55Z",
+      "thumbnail_set": false,
+      "desc_version": 3
+    },
+    "27": {
+      "video_id": "hu1VJeHqDaU",
+      "title": "Repaired With Gold",
+      "published_at": "2026-12-03T07:00:00Z",
+      "file": "Japan03_Repaired_With_Gold.mp4",
+      "uploaded_at": "2026-11-28T08:47:59Z",
+      "thumbnail_set": false,
+      "desc_version": 3
+    },
+    "61": {
+      "video_id": "nHvYxpAfvfg",
+      "title": "They're Flattering You",
+      "published_at": "2026-12-03T13:00:00Z",
+      "file": "Short03_Theyre_Flattering_You.mp4",
+      "uploaded_at": "2026-11-28T08:48:02Z",
+      "thumbnail_set": false,
+      "desc_version": 3
     }
   }
 }
