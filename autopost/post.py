@@ -299,6 +299,8 @@ POSTERS["x"] = post_x
 
 # ------------------------------------------------------------------ TikTok (through Buffer, which TikTok has approved)
 BUFFER = "https://api.buffer.com"
+WAIT_FOR_SLOT_MIN = 20           # a run waits for a slot this close, then posts on the minute
+RUN_CAP_MIN = 30                 # but never keeps a run going longer than this
 TIKTOK_LEAD_HOURS = 3               # hand the post to Buffer this long before its slot; Buffer publishes on time
 CURRENT_SLOT = {}
 
@@ -376,7 +378,29 @@ def run():
         print("Logins are not saved in GitHub Secrets yet. Nothing to do.")
         return
     caps = json.load(open(CAPS, encoding="utf-8"))
-    rows = read_plan()
+    started = time.time()
+    while True:
+        rows = read_plan()
+        post_due(caps, rows)
+        # GitHub often starts scheduled runs late, so a run that finds a slot coming up soon
+        # waits for it and posts on the minute instead of leaving it to a later (late) run.
+        t = now()
+        upcoming = [slot(r) for r in rows if r["status"] == "planned" and r["platform"] in POSTERS
+                    and r["platform"] != "tiktok" and not (r["platform"] == "x" and not all(_xkeys().values()))
+                    and slot(r) > t]
+        if not upcoming:
+            break
+        wait = (min(upcoming) - t).total_seconds() + 5
+        if wait > WAIT_FOR_SLOT_MIN * 60 or (time.time() - started) + wait > RUN_CAP_MIN * 60:
+            break
+        print(f"waiting {int(wait)} s for the {min(upcoming):%H:%M} slot")
+        time.sleep(wait)
+    if FAILED_HARD:
+        print("Gave up on: " + ", ".join(FAILED_HARD))
+        sys.exit(1)          # marks the run red, so GitHub emails you
+
+
+def post_due(caps, rows):
     t = now()
     for p, poster in POSTERS.items():
         if p == "x" and not all(_xkeys().values()):
@@ -423,9 +447,6 @@ def run():
                 r["status"] = "failed"
                 FAILED_HARD.append(f"{p} {stem}")
         write_plan(rows)
-    if FAILED_HARD:
-        print("Gave up on: " + ", ".join(FAILED_HARD))
-        sys.exit(1)          # marks the run red, so GitHub emails you
 
 
 def test():
