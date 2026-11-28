@@ -59,3 +59,7 @@
 [2026-11-28 21:32:09 PKT]   Thumbnail set for 'Repaired With Gold' (hu1VJeHqDaU)
 [2026-11-28 21:32:13 PKT]   Thumbnail set for 'They're Flattering You' (nHvYxpAfvfg)
 [2026-11-28 21:32:13 PKT] Run complete. Uploaded 0 this run. 60 Shorts remain. stopped_early=False
+[2026-11-29 01:41:22 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-11-29 01:41:22 PKT] Checking earlier uploads for stuck processing...
+[2026-11-29 01:41:22 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-11-29 01:41:22 PKT] Run complete. Uploaded 0 this run. 60 Shorts remain. stopped_early=False
