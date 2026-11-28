@@ -47,3 +47,5 @@
 2026-11-28 13:02  test: Instagram video processing from GitHub: FINISHED (not published)
 2026-11-28 13:02  test: Threads video processing from GitHub: FINISHED (not published)
 2026-11-28 13:02  test: ALL OK
+2026-11-28 13:04  facebook: cover set on Best01_The_Mantra_Of_Champions ({'success': True})
+2026-11-28 13:04  facebook: cover set on Luck06_Picassos_One_Minute ({'success': True})
