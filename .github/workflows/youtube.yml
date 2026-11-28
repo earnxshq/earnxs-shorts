@@ -5,6 +5,7 @@ on:
   schedule:
     - cron: "5 8 * * *"     # 1:05 pm Pakistan time
     - cron: "5 20 * * *"    # 1:05 am Pakistan time (catch-up run; the daily limit still applies)
+    - cron: "35 * * * *"    # every hour: set any Short covers still missing (no uploads)
   workflow_dispatch:
   push:
     paths:
@@ -41,7 +42,7 @@ jobs:
         run: |
           if [ ! -f youtube/LIVE ]; then echo "Cloud YouTube uploads are switched off (no youtube/LIVE file)."; exit 0; fi
           if [ -z "$YT_TOKEN_JSON" ]; then echo "YouTube login not saved in GitHub Secrets yet. Nothing to do."; exit 0; fi
-          python3 youtube/run.py
+          if [ "${{ github.event.schedule }}" = "35 * * * *" ]; then python3 youtube/run.py thumbs; else python3 youtube/run.py; fi
 
       - name: Save progress
         if: always()

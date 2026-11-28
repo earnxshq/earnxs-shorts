@@ -565,7 +565,13 @@ def main():
 
     if not out_of_time:
         log("Checking for any uploads still needing their custom thumbnail set...")
-        process_pending_thumbnails(tok, state)
+        # New uploads take a few minutes to process before YouTube accepts a thumbnail,
+        # so wait for them here (up to ~12 min) instead of leaving them for a later run.
+        for _ in range(25):
+            process_pending_thumbnails(tok, state)
+            if all(u.get('thumbnail_set') for u in state['uploads'].values()):
+                break
+            time.sleep(30)
         if time.time() - start_time < TIME_BUDGET_SECONDS:
             sync_descriptions(tok, state, schedule)
 
@@ -586,5 +592,17 @@ def main():
         status = "DAILY_CAP_REACHED"
     print(f"BATCH_STATUS: {status} uploaded_today={today_total} remaining={remaining}")
 
+def thumbs_only():
+    """Hourly pass: set any custom covers still missing (no uploads)."""
+    state = load_state()
+    if all(u.get('thumbnail_set') for u in state['uploads'].values()):
+        return
+    tok = json.loads(os.environ['YT_TOKEN_JSON'])
+    tok = refresh_access_token(tok)
+    log("Hourly cover check...")
+    process_pending_thumbnails(tok, state)
+    save_state(state)
+
+
 if __name__ == '__main__':
-    main()
+    thumbs_only() if (len(sys.argv) > 1 and sys.argv[1] == 'thumbs') else main()
