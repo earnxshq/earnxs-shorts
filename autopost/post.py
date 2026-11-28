@@ -134,6 +134,11 @@ def threads_token():
 
 
 # ------------------------------------------------------------------ posting
+def cover_url(stem):
+    """Cover image for the Short: covers/<name>.jpg in this repo (the Short's own opening cover card)."""
+    return f"{VIDEO_BASE}/covers/{urllib.parse.quote(stem)}.jpg"
+
+
 def video_url(stem):
     return f"{VIDEO_BASE}/{urllib.parse.quote(stem)}.mp4"
 
@@ -170,7 +175,7 @@ def post_instagram(stem, cap):
     tok = os.environ["FB_PAGE_TOKEN"]
     c = http("POST", f"{GRAPH}/{IG_ID}/media",
              {"media_type": "REELS", "video_url": video_url(stem), "caption": cap["instagram"],
-              "share_to_feed": "true", "thumb_offset": "400", "access_token": tok})
+              "share_to_feed": "true", "cover_url": cover_url(stem), "access_token": tok})
     cid = c["id"]
     for _ in range(60):
         time.sleep(15)
@@ -500,7 +505,7 @@ def test():
         log(f"test: Facebook video upload problem: {e}")
     for name, url, params, poll in (
         ("Instagram", f"{GRAPH}/{IG_ID}/media",
-         {"media_type": "REELS", "video_url": video_url(stem), "caption": "test", "access_token": tok},
+         {"media_type": "REELS", "video_url": video_url(stem), "caption": "test", "cover_url": cover_url(stem), "access_token": tok},
          lambda cid: get(f"{GRAPH}/{cid}", {"fields": "status_code", "access_token": tok}).get("status_code")),
         ("Threads", f"{THREADS}/{THREADS_ID}/threads",
          {"media_type": "VIDEO", "video_url": video_url(stem), "text": "test", "access_token": threads_token()},
