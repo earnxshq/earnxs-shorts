@@ -274,6 +274,16 @@ def extract_cover_frame(file_path):
     import subprocess, tempfile
     fd, out_path = tempfile.mkstemp(suffix='.jpg')
     os.close(fd)
+    # Preferred: the Short's own cover image in covers/ (some Shorts have no cover card in the video)
+    try:
+        stem = os.path.splitext(os.path.basename(file_path))[0]
+        r = requests.get(f"{VIDEO_BASE}/covers/{requests.utils.quote(stem)}.jpg", timeout=60)
+        if r.status_code == 200 and len(r.content) > 10000:
+            with open(out_path, 'wb') as fh:
+                fh.write(r.content)
+            return out_path
+    except Exception as e:
+        log(f"  (cover image download failed, using the video frame: {e})")
     try:
         subprocess.run(
             ['ffmpeg', '-y', '-ss', str(THUMB_FRAME_SECONDS), '-i', file_path,
