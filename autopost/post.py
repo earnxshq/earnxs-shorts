@@ -39,7 +39,7 @@ MAX_LATE_HOURS = 20
 MIN_GAP_MIN = 45
 MAX_TRIES = 3
 
-SECRETS = [os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "THREADS_TOKEN", "STATE_KEY", "X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET")]
+SECRETS = [os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "THREADS_TOKEN", "STATE_KEY", "X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET", "BUFFER_API_KEY")]
 FAILED_HARD = []
 
 
@@ -297,6 +297,55 @@ def post_x(stem, cap):
 POSTERS["x"] = post_x
 
 
+# ------------------------------------------------------------------ TikTok (through Buffer, which TikTok has approved)
+BUFFER = "https://api.buffer.com"
+TIKTOK_LEAD_HOURS = 3               # hand the post to Buffer this long before its slot; Buffer publishes on time
+CURRENT_SLOT = {}
+
+
+def breq(query, variables=None):
+    body = json.dumps({"query": query, "variables": variables or {}}).encode()
+    req = urllib.request.Request(BUFFER, data=body, method="POST", headers={
+        "Content-Type": "application/json", "Authorization": "Bearer " + os.environ.get("BUFFER_API_KEY", "")})
+    try:
+        with urllib.request.urlopen(req, timeout=120) as r:
+            out = json.loads(r.read().decode())
+    except urllib.error.HTTPError as e:
+        raise ApiError(f"Buffer HTTP {e.code}: {e.read().decode()[:400]}")
+    if out.get("errors"):
+        raise ApiError("Buffer: " + "; ".join(x.get("message", "") for x in out["errors"])[:400])
+    return out.get("data") or {}
+
+
+def tiktok_channel():
+    orgs = breq("query { account { organizations { id name } } }")["account"]["organizations"]
+    for o in orgs:
+        chans = breq("query($id: OrganizationId!) { channels(input: {organizationId: $id}) { id name service } }",
+                     {"id": o["id"]})["channels"]
+        for c in chans:
+            if c.get("service", "").lower() == "tiktok":
+                return c
+    raise ApiError("no TikTok channel connected in Buffer")
+
+
+def post_tiktok(stem, cap):
+    ch = tiktok_channel()
+    due = max(CURRENT_SLOT.get("slot") or now(), now() + dt.timedelta(minutes=10))
+    due_utc = (due - dt.timedelta(hours=UTC_OFFSET)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    q = """mutation($input: CreatePostInput!) { createPost(input: $input) {
+      ... on PostActionSuccess { post { id } }
+      ... on MutationError { message } } }"""
+    inp = {"text": cap["tiktok"], "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled",
+           "dueAt": due_utc, "assets": [{"video": {"url": video_url(stem), "metadata": {"thumbnailOffset": 500}}}]}
+    res = breq(q, {"input": inp})["createPost"]
+    if not (res.get("post") or {}).get("id"):
+        raise ApiError("Buffer refused the post: " + str(res.get("message")))
+    return res["post"]["id"] + f" (Buffer, publishes {due:%Y-%m-%d %H:%M})"
+
+
+POSTERS["tiktok"] = post_tiktok
+
+
 def read_plan():
     with open(PLAN, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
@@ -332,7 +381,10 @@ def run():
     for p, poster in POSTERS.items():
         if p == "x" and not all(_xkeys().values()):
             continue                                   # X keys not saved yet
-        due = sorted([r for r in rows if r["platform"] == p and r["status"] == "planned" and slot(r) <= t], key=slot)
+        if p == "tiktok" and not os.environ.get("BUFFER_API_KEY"):
+            continue                                   # Buffer key not saved yet
+        lead = dt.timedelta(hours=TIKTOK_LEAD_HOURS if p == "tiktok" else 0)
+        due = sorted([r for r in rows if r["platform"] == p and r["status"] == "planned" and slot(r) - lead <= t], key=slot)
         fresh = []
         for r in due:
             if t - slot(r) > dt.timedelta(hours=MAX_LATE_HOURS):
@@ -359,6 +411,7 @@ def run():
             continue
         try:
             log(f"{p}: posting {stem} (slot {r['date']} {r['time']})")
+            CURRENT_SLOT["slot"] = slot(r)
             pid = poster(stem, caps[stem])
             r.update(status="posted", post_id=str(pid), posted_at=now().isoformat(timespec="seconds"), note="")
             log(f"{p}: posted {stem} -> {pid}")
@@ -398,6 +451,19 @@ def test():
         except Exception as e:
             ok = False
             log(f"test: X login problem: {e}")
+    if os.environ.get("BUFFER_API_KEY"):
+        try:
+            ch = tiktok_channel()
+            log(f"test: Buffer OK, TikTok channel {ch.get('name')} ({ch.get('id')})")
+        except Exception as e:
+            ok = False
+            log(f"test: Buffer/TikTok problem: {e}")
+            try:
+                f = breq("{ __schema { queryType { fields { name args { name type { name kind ofType { name } } } } } } }")
+                log("test: Buffer query fields: " + ", ".join(
+                    x["name"] + "(" + ",".join(a["name"] for a in x["args"]) + ")" for x in f["__schema"]["queryType"]["fields"])[:900])
+            except Exception as e2:
+                log(f"test: Buffer schema check failed: {e2}")
     # full dry run with a real Short: upload everywhere, publish nowhere
     stem, tok = "Best05_Captain_Of_Your_Ship", os.environ.get("FB_PAGE_TOKEN", "")
     try:
