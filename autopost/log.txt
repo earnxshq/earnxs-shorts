@@ -61,3 +61,7 @@
 2026-11-28 20:14  tiktok: posted Short07_Happiness_Is_A_By_Product -> 6b0aefe8b793a21e71f376c1 (Buffer, publishes 2026-11-28 23:00)
 2026-11-28 21:05  x: posting Genius02_Respect_Wont_Feed_Your_Kids (slot 2026-11-28 21:00)
 2026-11-28 21:05  x: posted Genius02_Respect_Wont_Feed_Your_Kids -> 2126709161631285282
+2026-11-28 21:53  facebook: posting NF07_Be_The_Gardener (slot 2026-11-28 21:30)
+2026-11-28 21:54  facebook: posted NF07_Be_The_Gardener -> 30021329760886743
+2026-11-28 22:00  instagram: posting Value02_Heart_Or_Kidney (slot 2026-11-28 22:00)
+2026-11-28 22:02  instagram: posted Value02_Heart_Or_Kidney -> 18224225422353982
