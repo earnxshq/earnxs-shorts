@@ -69,3 +69,9 @@
 2026-11-29 10:40  tiktok: posted Luck06_Picassos_One_Minute -> 6b0bbae71a50ad4050980684 (Buffer, publishes 2026-11-29 13:30)
 2026-11-29 11:00  x: posting Luck05_Lucky_Or_Unlucky (slot 2026-11-29 11:00)
 2026-11-29 11:00  x: posted Luck05_Lucky_Or_Unlucky -> 2126919220495827431
+2026-11-29 12:55  instagram: posting Media02_500_Friends_No_One_To_Call (slot 2026-11-29 12:30)
+2026-11-29 12:56  instagram: posted Media02_500_Friends_No_One_To_Call -> 18092304206303015
+2026-11-29 12:56  threads: posting Best05_Captain_Of_Your_Ship (slot 2026-11-29 12:15)
+2026-11-29 12:56  threads: posted Best05_Captain_Of_Your_Ship -> 18028325930875097
+2026-11-29 13:00  facebook: posting Japan07_Kaizen (slot 2026-11-29 13:00)
+2026-11-29 13:00  facebook: posted Japan07_Kaizen -> 1676568280577282
