@@ -201,7 +201,7 @@ def verify_recent_upload(tok, title, within_seconds=900):
         return None
 
 SERIES_LINKS_PATH = os.path.join(HERE, 'series_links.json')
-DESC_VERSION = 3  # bump when the description format changes; older uploads get updated automatically
+DESC_VERSION = 4  # bump when the description format changes; older uploads get updated automatically
 
 def full_video_link(row):
     try:
@@ -220,7 +220,8 @@ def build_description(row):
             f"Instagram: https://instagram.com/earnxshq\n"
             f"Facebook: https://facebook.com/earnxsmedia\n"
             f"Threads: https://www.threads.com/@earnxshq\n"
-            f"TikTok: https://tiktok.com/@earnxs.hq\n\n"
+            f"TikTok: https://tiktok.com/@earnxs.hq\n"
+            f"WhatsApp Channel: https://whatsapp.com/channel/0029VbEXsJJDzgTFOs2YCn07\n\n"
             f"{row['hashtag']} #EarnXS #Mindset #SuccessHabits #Shorts")
 
 def sync_descriptions(tok, state, schedule, limit=20):
