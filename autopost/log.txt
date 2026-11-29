@@ -89,3 +89,9 @@
 2026-11-29 20:14  tiktok: posted NF07_Be_The_Gardener -> 6b0c4170f3fb620256414b9b (Buffer, publishes 2026-11-29 23:00)
 2026-11-29 21:03  x: posting Best08_Only_Two_Options (slot 2026-11-29 21:00)
 2026-11-29 21:03  x: posted Best08_Only_Two_Options -> 2127071077725884604
+2026-11-29 21:53  facebook: posting Best10_Saying_It_Isnt_Enough (slot 2026-11-29 21:30)
+2026-11-29 21:54  facebook: posted Best10_Saying_It_Isnt_Enough -> 2253427678855818
+2026-11-29 21:54  threads: posting Value02_Heart_Or_Kidney (slot 2026-11-29 21:45)
+2026-11-29 21:55  threads: posted Value02_Heart_Or_Kidney -> 18354380548267464
+2026-11-29 22:00  instagram: posting Mind03_Why_Dont_You_Get_Angry (slot 2026-11-29 22:00)
+2026-11-29 22:01  instagram: posted Mind03_Why_Dont_You_Get_Angry -> 18113183426252117
