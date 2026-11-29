@@ -87,3 +87,5 @@
 2026-11-29 18:45  instagram: posted King02_The_Elephant_Is_Lunch -> 18127037836933169
 2026-11-29 20:14  tiktok: posting NF07_Be_The_Gardener (slot 2026-11-29 23:00)
 2026-11-29 20:14  tiktok: posted NF07_Be_The_Gardener -> 6b0c4170f3fb620256414b9b (Buffer, publishes 2026-11-29 23:00)
+2026-11-29 21:03  x: posting Best08_Only_Two_Options (slot 2026-11-29 21:00)
+2026-11-29 21:03  x: posted Best08_Only_Two_Options -> 2127071077725884604
