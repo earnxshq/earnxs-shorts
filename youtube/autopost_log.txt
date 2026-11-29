@@ -63,3 +63,37 @@
 [2026-11-29 01:41:22 PKT] Checking earlier uploads for stuck processing...
 [2026-11-29 01:41:22 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-11-29 01:41:22 PKT] Run complete. Uploaded 0 this run. 60 Shorts remain. stopped_early=False
+[2026-11-29 13:47:29 PKT] Checking earlier uploads for stuck processing...
+[2026-11-29 13:47:30 PKT] Uploading cap_row=69 'Break Your Rules, Lose' from NF02_Break_Your_Rules_Lose.mp4 -> 2026-12-04T04:00:00Z tags=['StopForgiving', 'NeverForgive', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-29 13:47:32 PKT]   OK -> video id F8BWOifgEB0
+[2026-11-29 13:47:35 PKT] Uploading cap_row=11 'Don't Hit the Tree' from Luck03_Dont_Hit_The_Tree.mp4 -> 2026-12-04T07:00:00Z tags=['LuckOrHardWork', 'Luck', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-29 13:47:37 PKT]   OK -> video id 1eYT6LDyNfI
+[2026-11-29 13:47:40 PKT] Uploading cap_row=19 'The Man Who Was Already Relaxing' from Time03_The_Man_Who_Was_Already_Relaxing.mp4 -> 2026-12-04T13:00:00Z tags=['ValueOfTime', 'Time', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-29 13:47:42 PKT]   OK -> video id QOVSq6gasGM
+[2026-11-29 13:47:43 PKT] Uploading cap_row=77 'Captain of Your Ship' from Best05_Captain_Of_Your_Ship.mp4 -> 2026-12-05T04:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-29 13:47:45 PKT]   OK -> video id Fg3YViReHDE
+[2026-11-29 13:47:46 PKT] Uploading cap_row=4 'Herd Mentality' from Wolf03_Herd_Mentality.mp4 -> 2026-12-05T07:00:00Z tags=['WolfMindset', 'ThinkLikeaWolf', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-29 13:47:48 PKT]   OK -> video id vBqW_CcSVbM
+[2026-11-29 13:47:52 PKT] Uploading cap_row=41 'Heart or Kidney?' from Value02_Heart_Or_Kidney.mp4 -> 2026-12-05T13:00:00Z tags=['PersonalValue', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-29 13:47:54 PKT]   OK -> video id 1otS2k7122Q
+[2026-11-29 13:47:54 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-11-29 13:47:54 PKT]   Thumbnail pending for 'Break Your Rules, Lose' (F8BWOifgEB0): processing status = 'processing', will retry next run
+[2026-11-29 13:47:54 PKT]   Thumbnail pending for 'Don't Hit the Tree' (1eYT6LDyNfI): processing status = 'processing', will retry next run
+[2026-11-29 13:47:54 PKT]   Thumbnail pending for 'The Man Who Was Already Relaxing' (QOVSq6gasGM): processing status = 'processing', will retry next run
+[2026-11-29 13:47:54 PKT]   Thumbnail pending for 'Captain of Your Ship' (Fg3YViReHDE): processing status = 'processing', will retry next run
+[2026-11-29 13:47:54 PKT]   Thumbnail pending for 'Herd Mentality' (vBqW_CcSVbM): processing status = 'processing', will retry next run
+[2026-11-29 13:47:54 PKT]   Thumbnail pending for 'Heart or Kidney?' (1otS2k7122Q): processing status = 'processing', will retry next run
+[2026-11-29 13:48:27 PKT]   Thumbnail set for 'Break Your Rules, Lose' (F8BWOifgEB0)
+[2026-11-29 13:48:30 PKT]   Thumbnail set for 'Don't Hit the Tree' (1eYT6LDyNfI)
+[2026-11-29 13:48:33 PKT]   Thumbnail set for 'The Man Who Was Already Relaxing' (QOVSq6gasGM)
+[2026-11-29 13:48:35 PKT]   Thumbnail set for 'Captain of Your Ship' (Fg3YViReHDE)
+[2026-11-29 13:48:37 PKT]   Thumbnail set for 'Herd Mentality' (vBqW_CcSVbM)
+[2026-11-29 13:48:40 PKT]   Thumbnail set for 'Heart or Kidney?' (1otS2k7122Q)
+[2026-11-29 13:48:40 PKT] Run complete. Uploaded 6 this run. 54 Shorts remain. stopped_early=False
+[2026-11-29 13:48:40 PKT] Summary of this run's uploads:
+[2026-11-29 13:48:40 PKT]   - 'Break Your Rules, Lose' -> https://studio.youtube.com/video/F8BWOifgEB0/edit
+[2026-11-29 13:48:40 PKT]   - 'Don't Hit the Tree' -> https://studio.youtube.com/video/1eYT6LDyNfI/edit
+[2026-11-29 13:48:40 PKT]   - 'The Man Who Was Already Relaxing' -> https://studio.youtube.com/video/QOVSq6gasGM/edit
+[2026-11-29 13:48:40 PKT]   - 'Captain of Your Ship' -> https://studio.youtube.com/video/Fg3YViReHDE/edit
+[2026-11-29 13:48:40 PKT]   - 'Herd Mentality' -> https://studio.youtube.com/video/vBqW_CcSVbM/edit
+[2026-11-29 13:48:40 PKT]   - 'Heart or Kidney?' -> https://studio.youtube.com/video/1otS2k7122Q/edit

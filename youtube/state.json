@@ -2,16 +2,20 @@
   "done_cap_rows": [
     2,
     3,
+    4,
     9,
     10,
+    11,
     17,
     18,
+    19,
     25,
     26,
     27,
     34,
     35,
     40,
+    41,
     44,
     48,
     52,
@@ -20,10 +24,12 @@
     60,
     61,
     68,
+    69,
     73,
     74,
     75,
-    76
+    76,
+    77
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -257,6 +263,60 @@
       "thumbnail_set": true,
       "desc_version": 3,
       "processed_ok": true
+    },
+    "69": {
+      "video_id": "F8BWOifgEB0",
+      "title": "Break Your Rules, Lose",
+      "published_at": "2026-12-04T04:00:00Z",
+      "file": "NF02_Break_Your_Rules_Lose.mp4",
+      "uploaded_at": "2026-11-29T08:47:32Z",
+      "thumbnail_set": true,
+      "desc_version": 3
+    },
+    "11": {
+      "video_id": "1eYT6LDyNfI",
+      "title": "Don't Hit the Tree",
+      "published_at": "2026-12-04T07:00:00Z",
+      "file": "Luck03_Dont_Hit_The_Tree.mp4",
+      "uploaded_at": "2026-11-29T08:47:37Z",
+      "thumbnail_set": true,
+      "desc_version": 3
+    },
+    "19": {
+      "video_id": "QOVSq6gasGM",
+      "title": "The Man Who Was Already Relaxing",
+      "published_at": "2026-12-04T13:00:00Z",
+      "file": "Time03_The_Man_Who_Was_Already_Relaxing.mp4",
+      "uploaded_at": "2026-11-29T08:47:42Z",
+      "thumbnail_set": true,
+      "desc_version": 3
+    },
+    "77": {
+      "video_id": "Fg3YViReHDE",
+      "title": "Captain of Your Ship",
+      "published_at": "2026-12-05T04:00:00Z",
+      "file": "Best05_Captain_Of_Your_Ship.mp4",
+      "uploaded_at": "2026-11-29T08:47:45Z",
+      "thumbnail_set": true,
+      "desc_version": 3
+    },
+    "4": {
+      "video_id": "vBqW_CcSVbM",
+      "title": "Herd Mentality",
+      "published_at": "2026-12-05T07:00:00Z",
+      "file": "Wolf03_Herd_Mentality.mp4",
+      "uploaded_at": "2026-11-29T08:47:48Z",
+      "thumbnail_set": true,
+      "desc_version": 3
+    },
+    "41": {
+      "video_id": "1otS2k7122Q",
+      "title": "Heart or Kidney?",
+      "published_at": "2026-12-05T13:00:00Z",
+      "file": "Value02_Heart_Or_Kidney.mp4",
+      "uploaded_at": "2026-11-29T08:47:54Z",
+      "thumbnail_set": true,
+      "desc_version": 3
     }
   }
 }
