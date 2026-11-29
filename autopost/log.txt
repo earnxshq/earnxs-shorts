@@ -79,3 +79,9 @@
 2026-11-29 17:30  x: posted Time05_You_Only_Have_7_Years -> 2127017322183315933
 2026-11-29 17:30  tiktok: posting Time06_The_Biggest_Mistake_A_Human_Makes (slot 2026-11-29 20:00)
 2026-11-29 17:30  tiktok: posted Time06_The_Biggest_Mistake_A_Human_Makes -> 6b0c1adfd3271b9fa21c6444 (Buffer, publishes 2026-11-29 20:00)
+2026-11-29 18:39  facebook: posting Short07_Happiness_Is_A_By_Product (slot 2026-11-29 18:30)
+2026-11-29 18:40  facebook: posted Short07_Happiness_Is_A_By_Product -> 1670387757967651
+2026-11-29 18:40  threads: posting Wolf03_Herd_Mentality (slot 2026-11-29 18:00)
+2026-11-29 18:41  threads: posted Wolf03_Herd_Mentality -> 18133572556827573
+2026-11-29 18:45  instagram: posting King02_The_Elephant_Is_Lunch (slot 2026-11-29 18:45)
+2026-11-29 18:45  instagram: posted King02_The_Elephant_Is_Lunch -> 18127037836933169
