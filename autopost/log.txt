@@ -75,3 +75,7 @@
 2026-11-29 12:56  threads: posted Best05_Captain_Of_Your_Ship -> 18028325930875097
 2026-11-29 13:00  facebook: posting Japan07_Kaizen (slot 2026-11-29 13:00)
 2026-11-29 13:00  facebook: posted Japan07_Kaizen -> 1676568280577282
+2026-11-29 17:29  x: posting Time05_You_Only_Have_7_Years (slot 2026-11-29 17:00)
+2026-11-29 17:30  x: posted Time05_You_Only_Have_7_Years -> 2127017322183315933
+2026-11-29 17:30  tiktok: posting Time06_The_Biggest_Mistake_A_Human_Makes (slot 2026-11-29 20:00)
+2026-11-29 17:30  tiktok: posted Time06_The_Biggest_Mistake_A_Human_Makes -> 6b0c1adfd3271b9fa21c6444 (Buffer, publishes 2026-11-29 20:00)
