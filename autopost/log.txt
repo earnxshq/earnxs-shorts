@@ -135,3 +135,5 @@
 2026-12-01 00:12  test: Instagram video processing from GitHub: FINISHED (not published)
 2026-12-01 00:13  test: Threads video processing from GitHub: FINISHED (not published)
 2026-12-01 00:13  test: ALL OK
+2026-12-01 00:18  linkedin: posting Best05_Captain_Of_Your_Ship (slot 2026-12-01 00:17)
+2026-12-01 00:18  linkedin: posted Best05_Captain_Of_Your_Ship -> 6b0dcbeec6757e84a1903daf (Buffer, publishes 2026-12-01 00:28)
