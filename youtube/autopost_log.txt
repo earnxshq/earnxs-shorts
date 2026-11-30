@@ -165,3 +165,27 @@
 [2026-11-30 14:28:19 PKT]   - 'Mottainai' -> https://studio.youtube.com/video/95lw_KMjjE4/edit
 [2026-11-30 14:28:19 PKT]   - 'Fake Happiness' -> https://studio.youtube.com/video/DIRGCEHyQJw/edit
 [2026-11-30 14:28:19 PKT]   - 'Is It Arrogance?' -> https://studio.youtube.com/video/2cVO-5dxp_4/edit
+[2026-12-01 01:41:54 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-01 01:41:54 PKT] Checking earlier uploads for stuck processing...
+[2026-12-01 01:41:54 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-01 01:41:55 PKT]   Description updated for '3 Types of People' (hKdRg-wmK8I)
+[2026-12-01 01:41:56 PKT]   Description updated for 'Why Only 2 Percent Win' (MT90k6EFsP4)
+[2026-12-01 01:41:56 PKT]   Description updated for 'All the Money Can't Buy One Second' (Tt5SFF3bMb0)
+[2026-12-01 01:41:57 PKT]   Description updated for 'A New Goal Every 10 Years' (IeZvpml3swI)
+[2026-12-01 01:41:57 PKT]   Description updated for 'When Love Costs Your Business' (uSIjcADFJsI)
+[2026-12-01 01:41:58 PKT]   Description updated for 'The 2-Hour Phone Test' (T4savZezP6s)
+[2026-12-01 01:41:59 PKT]   Description updated for 'Why Is the Lion King?' (53CthImgksI)
+[2026-12-01 01:41:59 PKT]   Description updated for 'Your Mind Is a Factory' (LFOgnjGVtr0)
+[2026-12-01 01:42:00 PKT]   Description updated for 'The Happiness Trap' (DTEqhX9kY4k)
+[2026-12-01 01:42:01 PKT]   Description updated for 'No Second Chances' (ufHaSIgjSow)
+[2026-12-01 01:42:01 PKT]   Description updated for 'The Mantra of Champions' (lON-0yohh7I)
+[2026-12-01 01:42:02 PKT]   Description updated for 'Your Price Is Your Value' (B8fkkxQwExg)
+[2026-12-01 01:42:02 PKT]   Description updated for 'The Elon Musk Test' (ryDkmRX-6XE)
+[2026-12-01 01:42:03 PKT]   Description updated for 'Ikigai' (qlsehmRNivw)
+[2026-12-01 01:42:04 PKT]   Description updated for 'Hard Work Isn't Enough' (Gsjd17OurcY)
+[2026-12-01 01:42:05 PKT]   Description updated for 'You Decide Your Worth' (1VVPjt3jvzY)
+[2026-12-01 01:42:06 PKT]   Description updated for 'Why Is the Camel in a Zoo?' (P8dLsGNKM34)
+[2026-12-01 01:42:07 PKT]   Description updated for 'Why Ambani Spent 1000 Crore on a Wedding' (woa2_c1Puvk)
+[2026-12-01 01:42:07 PKT]   Description updated for 'What a Crow Taught Us' (6IoPCSxjnds)
+[2026-12-01 01:42:08 PKT]   Description updated for 'Why the Rich Think Differently' (zHETt5s6R4Q)
+[2026-12-01 01:42:08 PKT] Run complete. Uploaded 0 this run. 48 Shorts remain. stopped_early=False
