@@ -328,6 +328,7 @@ POSTERS["x"] = post_x
 BUFFER = "https://api.buffer.com"
 WAIT_FOR_SLOT_MIN = 20           # a run waits for a slot this close, then posts on the minute
 RUN_CAP_MIN = 30                 # but never keeps a run going longer than this
+BUFFER_PLATFORMS = ("tiktok", "linkedin")
 TIKTOK_LEAD_HOURS = 3               # hand the post to Buffer this long before its slot; Buffer publishes on time
 CURRENT_SLOT = {}
 
@@ -346,33 +347,64 @@ def breq(query, variables=None):
     return out.get("data") or {}
 
 
+_BUFFER_CHANNELS = None
+
+
+def buffer_channels():
+    global _BUFFER_CHANNELS
+    if _BUFFER_CHANNELS is None:
+        _BUFFER_CHANNELS = []
+        orgs = breq("query { account { organizations { id name } } }")["account"]["organizations"]
+        for o in orgs:
+            _BUFFER_CHANNELS += breq("query($id: OrganizationId!) { channels(input: {organizationId: $id}) { id name service } }",
+                                     {"id": o["id"]})["channels"]
+    return _BUFFER_CHANNELS
+
+
+def buffer_channel(service):
+    for c in buffer_channels():
+        if c.get("service", "").lower() == service:
+            return c
+    return None
+
+
 def tiktok_channel():
-    orgs = breq("query { account { organizations { id name } } }")["account"]["organizations"]
-    for o in orgs:
-        chans = breq("query($id: OrganizationId!) { channels(input: {organizationId: $id}) { id name service } }",
-                     {"id": o["id"]})["channels"]
-        for c in chans:
-            if c.get("service", "").lower() == "tiktok":
-                return c
-    raise ApiError("no TikTok channel connected in Buffer")
+    c = buffer_channel("tiktok")
+    if not c:
+        raise ApiError("no TikTok channel connected in Buffer")
+    return c
 
 
-def post_tiktok(stem, cap):
-    ch = tiktok_channel()
+def buffer_post(service, text, stem, extra_video_meta=None):
+    ch = buffer_channel(service)
+    if not ch:
+        raise ApiError(f"no {service} channel connected in Buffer")
     due = max(CURRENT_SLOT.get("slot") or now(), now() + dt.timedelta(minutes=10))
     due_utc = (due - dt.timedelta(hours=UTC_OFFSET)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     q = """mutation($input: CreatePostInput!) { createPost(input: $input) {
       ... on PostActionSuccess { post { id } }
       ... on MutationError { message } } }"""
-    inp = {"text": cap["tiktok"], "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled",
-           "dueAt": due_utc, "assets": [{"video": {"url": video_url(stem), "metadata": {"thumbnailOffset": 500}}}]}
+    video = {"url": video_url(stem)}
+    if extra_video_meta:
+        video["metadata"] = extra_video_meta
+    inp = {"text": text, "channelId": ch["id"], "schedulingType": "automatic", "mode": "customScheduled",
+           "dueAt": due_utc, "assets": [{"video": video}]}
     res = breq(q, {"input": inp})["createPost"]
     if not (res.get("post") or {}).get("id"):
         raise ApiError("Buffer refused the post: " + str(res.get("message")))
     return res["post"]["id"] + f" (Buffer, publishes {due:%Y-%m-%d %H:%M})"
 
 
+def post_tiktok(stem, cap):
+    return buffer_post("tiktok", cap["tiktok"], stem, {"thumbnailOffset": 500})
+
+
+def post_linkedin(stem, cap):
+    return buffer_post("linkedin", cap["linkedin"], stem)
+
+
 POSTERS["tiktok"] = post_tiktok
+POSTERS["linkedin"] = post_linkedin
 
 
 def read_plan():
@@ -413,7 +445,7 @@ def run():
         # waits for it and posts on the minute instead of leaving it to a later (late) run.
         t = now()
         upcoming = [slot(r) for r in rows if r["status"] == "planned" and r["platform"] in POSTERS
-                    and r["platform"] != "tiktok" and not (r["platform"] == "x" and not all(_xkeys().values()))
+                    and r["platform"] not in BUFFER_PLATFORMS and not (r["platform"] == "x" and not all(_xkeys().values()))
                     and slot(r) > t]
         if not upcoming:
             break
@@ -432,9 +464,15 @@ def post_due(caps, rows):
     for p, poster in POSTERS.items():
         if p == "x" and not all(_xkeys().values()):
             continue                                   # X keys not saved yet
-        if p == "tiktok" and not os.environ.get("BUFFER_API_KEY"):
+        if p in BUFFER_PLATFORMS and not os.environ.get("BUFFER_API_KEY"):
             continue                                   # Buffer key not saved yet
-        lead = dt.timedelta(hours=TIKTOK_LEAD_HOURS if p == "tiktok" else 0)
+        if p == "linkedin":
+            try:
+                if not buffer_channel("linkedin"):
+                    continue                           # LinkedIn not connected in Buffer yet
+            except Exception:
+                continue
+        lead = dt.timedelta(hours=TIKTOK_LEAD_HOURS if p in BUFFER_PLATFORMS else 0)
         due = sorted([r for r in rows if r["platform"] == p and r["status"] == "planned" and slot(r) - lead <= t], key=slot)
         fresh = []
         for r in due:
@@ -503,6 +541,8 @@ def test():
         try:
             ch = tiktok_channel()
             log(f"test: Buffer OK, TikTok channel {ch.get('name')} ({ch.get('id')})")
+            li = buffer_channel("linkedin")
+            log(f"test: Buffer LinkedIn channel: {li.get('name') + ' (' + li.get('id') + ')' if li else 'not connected yet'}")
         except Exception as e:
             ok = False
             log(f"test: Buffer/TikTok problem: {e}")
