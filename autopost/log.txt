@@ -119,3 +119,9 @@
 2026-11-30 20:47  tiktok: posted Time07_If_I_Gave_You_A_Treasure_Map -> 6b0d9a82a75f12a6cbe5446a (Buffer, publishes 2026-11-30 23:00)
 2026-11-30 21:00  x: posting Short06_Sad_Work_Harder (slot 2026-11-30 21:00)
 2026-11-30 21:00  x: posted Short06_Sad_Work_Harder -> 2127432536443822186
+2026-11-30 21:45  facebook: posting Genius03_10_Ideas_A_Day (slot 2026-11-30 21:30)
+2026-11-30 21:45  facebook: posted Genius03_10_Ideas_A_Day -> 1556873506275526
+2026-11-30 21:45  threads: posting Mind03_Why_Dont_You_Get_Angry (slot 2026-11-30 21:45)
+2026-11-30 21:46  threads: posted Mind03_Why_Dont_You_Get_Angry -> 18132973804853608
+2026-11-30 22:00  instagram: posting Best06_Is_It_Arrogance (slot 2026-11-30 22:00)
+2026-11-30 22:01  instagram: posted Best06_Is_It_Arrogance -> 18102823175430986
