@@ -12,24 +12,30 @@
     25,
     26,
     27,
+    28,
     34,
     35,
     40,
     41,
     44,
+    45,
     48,
+    49,
     52,
     55,
+    56,
     59,
     60,
     61,
+    62,
     68,
     69,
     73,
     74,
     75,
     76,
-    77
+    77,
+    78
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -231,7 +237,7 @@
       "file": "Emotions02_Two_Hours_In_The_Waiting_Room.mp4",
       "uploaded_at": "2026-11-28T08:47:52Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "76": {
@@ -241,7 +247,7 @@
       "file": "Best04_Theyll_Say_They_Always_Knew.mp4",
       "uploaded_at": "2026-11-28T08:47:55Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "27": {
@@ -251,7 +257,7 @@
       "file": "Japan03_Repaired_With_Gold.mp4",
       "uploaded_at": "2026-11-28T08:47:59Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "61": {
@@ -261,7 +267,7 @@
       "file": "Short03_Theyre_Flattering_You.mp4",
       "uploaded_at": "2026-11-28T08:48:02Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "69": {
@@ -271,7 +277,7 @@
       "file": "NF02_Break_Your_Rules_Lose.mp4",
       "uploaded_at": "2026-11-29T08:47:32Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "11": {
@@ -281,7 +287,7 @@
       "file": "Luck03_Dont_Hit_The_Tree.mp4",
       "uploaded_at": "2026-11-29T08:47:37Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "19": {
@@ -291,7 +297,7 @@
       "file": "Time03_The_Man_Who_Was_Already_Relaxing.mp4",
       "uploaded_at": "2026-11-29T08:47:42Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "77": {
@@ -301,7 +307,7 @@
       "file": "Best05_Captain_Of_Your_Ship.mp4",
       "uploaded_at": "2026-11-29T08:47:45Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "4": {
@@ -311,7 +317,7 @@
       "file": "Wolf03_Herd_Mentality.mp4",
       "uploaded_at": "2026-11-29T08:47:48Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
     },
     "41": {
@@ -321,8 +327,62 @@
       "file": "Value02_Heart_Or_Kidney.mp4",
       "uploaded_at": "2026-11-29T08:47:54Z",
       "thumbnail_set": true,
-      "desc_version": 3,
+      "desc_version": 4,
       "processed_ok": true
+    },
+    "45": {
+      "video_id": "xd-mHc--Nkg",
+      "title": "500 Friends, No One to Call",
+      "published_at": "2026-12-06T04:00:00Z",
+      "file": "Media02_500_Friends_No_One_To_Call.mp4",
+      "uploaded_at": "2026-11-30T09:27:14Z",
+      "thumbnail_set": true,
+      "desc_version": 4
+    },
+    "49": {
+      "video_id": "Xi2vTxlfCcM",
+      "title": "The Elephant Is Lunch",
+      "published_at": "2026-12-06T07:00:00Z",
+      "file": "King02_The_Elephant_Is_Lunch.mp4",
+      "uploaded_at": "2026-11-30T09:27:16Z",
+      "thumbnail_set": true,
+      "desc_version": 4
+    },
+    "56": {
+      "video_id": "VHwgtZf94vs",
+      "title": "Why Don't You Get Angry?",
+      "published_at": "2026-12-06T13:00:00Z",
+      "file": "Mind03_Why_Dont_You_Get_Angry.mp4",
+      "uploaded_at": "2026-11-30T09:27:19Z",
+      "thumbnail_set": true,
+      "desc_version": 4
+    },
+    "28": {
+      "video_id": "95lw_KMjjE4",
+      "title": "Mottainai",
+      "published_at": "2026-12-07T04:00:00Z",
+      "file": "Japan04_Mottainai.mp4",
+      "uploaded_at": "2026-11-30T09:27:22Z",
+      "thumbnail_set": true,
+      "desc_version": 4
+    },
+    "62": {
+      "video_id": "DIRGCEHyQJw",
+      "title": "Fake Happiness",
+      "published_at": "2026-12-07T07:00:00Z",
+      "file": "Short04_Fake_Happiness.mp4",
+      "uploaded_at": "2026-11-30T09:27:24Z",
+      "thumbnail_set": true,
+      "desc_version": 4
+    },
+    "78": {
+      "video_id": "2cVO-5dxp_4",
+      "title": "Is It Arrogance?",
+      "published_at": "2026-12-07T13:00:00Z",
+      "file": "Best06_Is_It_Arrogance.mp4",
+      "uploaded_at": "2026-11-30T09:27:25Z",
+      "thumbnail_set": true,
+      "desc_version": 4
     }
   }
 }

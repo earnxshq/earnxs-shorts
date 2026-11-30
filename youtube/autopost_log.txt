@@ -121,3 +121,47 @@
 [2026-11-30 01:43:57 PKT]   Description updated for 'What a Crow Taught Us' (6IoPCSxjnds)
 [2026-11-30 01:43:58 PKT]   Description updated for 'Why the Rich Think Differently' (zHETt5s6R4Q)
 [2026-11-30 01:43:58 PKT] Run complete. Uploaded 0 this run. 54 Shorts remain. stopped_early=False
+[2026-11-30 14:27:12 PKT] Checking earlier uploads for stuck processing...
+[2026-11-30 14:27:12 PKT] Uploading cap_row=45 '500 Friends, No One to Call' from Media02_500_Friends_No_One_To_Call.mp4 -> 2026-12-06T04:00:00Z tags=['SocialMediaAddiction', 'Media', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-30 14:27:14 PKT]   OK -> video id xd-mHc--Nkg
+[2026-11-30 14:27:14 PKT] Uploading cap_row=49 'The Elephant Is Lunch' from King02_The_Elephant_Is_Lunch.mp4 -> 2026-12-06T07:00:00Z tags=['LionMindset', 'BetheKing', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-30 14:27:16 PKT]   OK -> video id Xi2vTxlfCcM
+[2026-11-30 14:27:16 PKT] Uploading cap_row=56 'Why Don't You Get Angry?' from Mind03_Why_Dont_You_Get_Angry.mp4 -> 2026-12-06T13:00:00Z tags=['MindsetTips', '7MindsetTips', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-30 14:27:19 PKT]   OK -> video id VHwgtZf94vs
+[2026-11-30 14:27:19 PKT] Uploading cap_row=28 'Mottainai' from Japan04_Mottainai.mp4 -> 2026-12-07T04:00:00Z tags=['JapaneseWisdom', 'Japan', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-30 14:27:22 PKT]   OK -> video id 95lw_KMjjE4
+[2026-11-30 14:27:22 PKT] Uploading cap_row=62 'Fake Happiness' from Short04_Fake_Happiness.mp4 -> 2026-12-07T07:00:00Z tags=['HappinessTrap', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-30 14:27:24 PKT]   OK -> video id DIRGCEHyQJw
+[2026-11-30 14:27:24 PKT] Uploading cap_row=78 'Is It Arrogance?' from Best06_Is_It_Arrogance.mp4 -> 2026-12-07T13:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-11-30 14:27:25 PKT]   OK -> video id 2cVO-5dxp_4
+[2026-11-30 14:27:25 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-11-30 14:27:25 PKT]   Thumbnail pending for '500 Friends, No One to Call' (xd-mHc--Nkg): processing status = 'processing', will retry next run
+[2026-11-30 14:27:25 PKT]   Thumbnail pending for 'The Elephant Is Lunch' (Xi2vTxlfCcM): processing status = 'processing', will retry next run
+[2026-11-30 14:27:25 PKT]   Thumbnail pending for 'Why Don't You Get Angry?' (VHwgtZf94vs): processing status = 'processing', will retry next run
+[2026-11-30 14:27:25 PKT]   Thumbnail pending for 'Mottainai' (95lw_KMjjE4): processing status = 'processing', will retry next run
+[2026-11-30 14:27:25 PKT]   Thumbnail pending for 'Fake Happiness' (DIRGCEHyQJw): processing status = 'processing', will retry next run
+[2026-11-30 14:27:25 PKT]   Thumbnail pending for 'Is It Arrogance?' (2cVO-5dxp_4): processing status = 'processing', will retry next run
+[2026-11-30 14:28:01 PKT]   Thumbnail set for '500 Friends, No One to Call' (xd-mHc--Nkg)
+[2026-11-30 14:28:03 PKT]   Thumbnail set for 'The Elephant Is Lunch' (Xi2vTxlfCcM)
+[2026-11-30 14:28:05 PKT]   Thumbnail set for 'Why Don't You Get Angry?' (VHwgtZf94vs)
+[2026-11-30 14:28:08 PKT]   Thumbnail set for 'Mottainai' (95lw_KMjjE4)
+[2026-11-30 14:28:10 PKT]   Thumbnail set for 'Fake Happiness' (DIRGCEHyQJw)
+[2026-11-30 14:28:13 PKT]   Thumbnail set for 'Is It Arrogance?' (2cVO-5dxp_4)
+[2026-11-30 14:28:13 PKT]   Description updated for 'Two Hours in the Waiting Room' (rKOUyXraQNY)
+[2026-11-30 14:28:14 PKT]   Description updated for 'They'll Say They Always Knew' (XIsyB19yxbM)
+[2026-11-30 14:28:14 PKT]   Description updated for 'Repaired With Gold' (hu1VJeHqDaU)
+[2026-11-30 14:28:15 PKT]   Description updated for 'They're Flattering You' (nHvYxpAfvfg)
+[2026-11-30 14:28:15 PKT]   Description updated for 'Break Your Rules, Lose' (F8BWOifgEB0)
+[2026-11-30 14:28:16 PKT]   Description updated for 'Don't Hit the Tree' (1eYT6LDyNfI)
+[2026-11-30 14:28:17 PKT]   Description updated for 'The Man Who Was Already Relaxing' (QOVSq6gasGM)
+[2026-11-30 14:28:17 PKT]   Description updated for 'Captain of Your Ship' (Fg3YViReHDE)
+[2026-11-30 14:28:18 PKT]   Description updated for 'Herd Mentality' (vBqW_CcSVbM)
+[2026-11-30 14:28:19 PKT]   Description updated for 'Heart or Kidney?' (1otS2k7122Q)
+[2026-11-30 14:28:19 PKT] Run complete. Uploaded 6 this run. 48 Shorts remain. stopped_early=False
+[2026-11-30 14:28:19 PKT] Summary of this run's uploads:
+[2026-11-30 14:28:19 PKT]   - '500 Friends, No One to Call' -> https://studio.youtube.com/video/xd-mHc--Nkg/edit
+[2026-11-30 14:28:19 PKT]   - 'The Elephant Is Lunch' -> https://studio.youtube.com/video/Xi2vTxlfCcM/edit
+[2026-11-30 14:28:19 PKT]   - 'Why Don't You Get Angry?' -> https://studio.youtube.com/video/VHwgtZf94vs/edit
+[2026-11-30 14:28:19 PKT]   - 'Mottainai' -> https://studio.youtube.com/video/95lw_KMjjE4/edit
+[2026-11-30 14:28:19 PKT]   - 'Fake Happiness' -> https://studio.youtube.com/video/DIRGCEHyQJw/edit
+[2026-11-30 14:28:19 PKT]   - 'Is It Arrogance?' -> https://studio.youtube.com/video/2cVO-5dxp_4/edit
