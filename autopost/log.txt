@@ -157,3 +157,9 @@
 2026-12-01 17:19  tiktok: posted Wolf12_Are_You_A_Sheepdog -> 6b0ebb6a2379d3e619cb2b65 (Buffer, publishes 2026-12-01 20:00)
 2026-12-01 17:19  linkedin: posting Media02_500_Friends_No_One_To_Call (slot 2026-12-01 19:30)
 2026-12-01 17:19  linkedin: posted Media02_500_Friends_No_One_To_Call -> 6b0ebb6bae63d4b0f7cd280b (Buffer, publishes 2026-12-01 19:30)
+2026-12-01 19:34  facebook: posting Luck07_Why_Lottery_Winners_Die_Poor (slot 2026-12-01 18:30)
+2026-12-01 19:35  facebook: posted Luck07_Why_Lottery_Winners_Die_Poor -> 1152756980683790
+2026-12-01 19:35  instagram: posting Luck04_One_Butterfly_One_Cyclone (slot 2026-12-01 18:45)
+2026-12-01 19:35  instagram: posted Luck04_One_Butterfly_One_Cyclone -> 18121702109081763
+2026-12-01 19:35  threads: posting Short04_Fake_Happiness (slot 2026-12-01 18:00)
+2026-12-01 19:36  threads: posted Short04_Fake_Happiness -> 18509205691101450
