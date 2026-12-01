@@ -239,3 +239,7 @@
 [2026-12-01 15:35:45 PKT]   - 'The Country of Earthquakes' -> https://studio.youtube.com/video/VZQBOKVNvXU/edit
 [2026-12-01 15:35:45 PKT]   - 'A Man's Real Happiness' -> https://studio.youtube.com/video/3Bn16_9bNkY/edit
 [2026-12-01 15:35:45 PKT]   - 'The Race Isn't Over' -> https://studio.youtube.com/video/wQob9ZA89DA/edit
+[2026-12-02 02:51:50 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-02 02:51:50 PKT] Checking earlier uploads for stuck processing...
+[2026-12-02 02:51:50 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-02 02:51:50 PKT] Run complete. Uploaded 0 this run. 42 Shorts remain. stopped_early=False
