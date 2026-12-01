@@ -189,3 +189,53 @@
 [2026-12-01 01:42:07 PKT]   Description updated for 'What a Crow Taught Us' (6IoPCSxjnds)
 [2026-12-01 01:42:08 PKT]   Description updated for 'Why the Rich Think Differently' (zHETt5s6R4Q)
 [2026-12-01 01:42:08 PKT] Run complete. Uploaded 0 this run. 48 Shorts remain. stopped_early=False
+[2026-12-01 15:34:36 PKT] Checking earlier uploads for stuck processing...
+[2026-12-01 15:34:37 PKT] Uploading cap_row=36 'The Witch Behind Me' from Emotions03_The_Witch_Behind_Me.mp4 -> 2026-12-08T04:00:00Z tags=['ControlYourEmotions', 'Emotions', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-01 15:34:39 PKT]   OK -> video id 7Q7LZTTGEFM
+[2026-12-01 15:34:40 PKT] Uploading cap_row=12 'One Butterfly, One Cyclone' from Luck04_One_Butterfly_One_Cyclone.mp4 -> 2026-12-08T07:00:00Z tags=['LuckOrHardWork', 'Luck', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-01 15:34:42 PKT]   OK -> video id 6MwICEANO4Q
+[2026-12-01 15:34:42 PKT] Uploading cap_row=20 '15 Minutes for 5 Rupees' from Time04_15_Minutes_For_5_Rupees.mp4 -> 2026-12-08T13:00:00Z tags=['ValueOfTime', 'Time', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-01 15:34:44 PKT]   OK -> video id Qsz1hHOiYsY
+[2026-12-01 15:34:44 PKT] Uploading cap_row=29 'The Country of Earthquakes' from Japan05_The_Country_Of_Earthquakes.mp4 -> 2026-12-09T04:00:00Z tags=['JapaneseWisdom', 'Japan', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-01 15:34:46 PKT]   OK -> video id VZQBOKVNvXU
+[2026-12-01 15:34:46 PKT] Uploading cap_row=63 'A Man's Real Happiness' from Short05_A_Mans_Real_Happiness.mp4 -> 2026-12-09T07:00:00Z tags=['HappinessTrap', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-01 15:34:48 PKT]   OK -> video id 3Bn16_9bNkY
+[2026-12-01 15:34:49 PKT] Uploading cap_row=79 'The Race Isn't Over' from Best07_The_Race_Isnt_Over.mp4 -> 2026-12-09T13:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-01 15:34:50 PKT]   OK -> video id wQob9ZA89DA
+[2026-12-01 15:34:50 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-01 15:34:50 PKT]   Thumbnail pending for 'The Witch Behind Me' (7Q7LZTTGEFM): processing status = 'processing', will retry next run
+[2026-12-01 15:34:50 PKT]   Thumbnail pending for 'One Butterfly, One Cyclone' (6MwICEANO4Q): processing status = 'processing', will retry next run
+[2026-12-01 15:34:50 PKT]   Thumbnail pending for '15 Minutes for 5 Rupees' (Qsz1hHOiYsY): processing status = 'processing', will retry next run
+[2026-12-01 15:34:50 PKT]   Thumbnail pending for 'The Country of Earthquakes' (VZQBOKVNvXU): processing status = 'processing', will retry next run
+[2026-12-01 15:34:50 PKT]   Thumbnail pending for 'A Man's Real Happiness' (3Bn16_9bNkY): processing status = 'processing', will retry next run
+[2026-12-01 15:34:50 PKT]   Thumbnail pending for 'The Race Isn't Over' (wQob9ZA89DA): processing status = 'processing', will retry next run
+[2026-12-01 15:35:23 PKT]   Thumbnail set for 'The Witch Behind Me' (7Q7LZTTGEFM)
+[2026-12-01 15:35:25 PKT]   Thumbnail set for 'One Butterfly, One Cyclone' (6MwICEANO4Q)
+[2026-12-01 15:35:27 PKT]   Thumbnail set for '15 Minutes for 5 Rupees' (Qsz1hHOiYsY)
+[2026-12-01 15:35:29 PKT]   Thumbnail set for 'The Country of Earthquakes' (VZQBOKVNvXU)
+[2026-12-01 15:35:32 PKT]   Thumbnail set for 'A Man's Real Happiness' (3Bn16_9bNkY)
+[2026-12-01 15:35:34 PKT]   Thumbnail set for 'The Race Isn't Over' (wQob9ZA89DA)
+[2026-12-01 15:35:35 PKT]   Description updated for 'Two Hours in the Waiting Room' (rKOUyXraQNY)
+[2026-12-01 15:35:35 PKT]   Description updated for 'They'll Say They Always Knew' (XIsyB19yxbM)
+[2026-12-01 15:35:36 PKT]   Description updated for 'Repaired With Gold' (hu1VJeHqDaU)
+[2026-12-01 15:35:37 PKT]   Description updated for 'They're Flattering You' (nHvYxpAfvfg)
+[2026-12-01 15:35:37 PKT]   Description updated for 'Break Your Rules, Lose' (F8BWOifgEB0)
+[2026-12-01 15:35:38 PKT]   Description updated for 'Don't Hit the Tree' (1eYT6LDyNfI)
+[2026-12-01 15:35:39 PKT]   Description updated for 'The Man Who Was Already Relaxing' (QOVSq6gasGM)
+[2026-12-01 15:35:40 PKT]   Description updated for 'Captain of Your Ship' (Fg3YViReHDE)
+[2026-12-01 15:35:41 PKT]   Description updated for 'Herd Mentality' (vBqW_CcSVbM)
+[2026-12-01 15:35:42 PKT]   Description updated for 'Heart or Kidney?' (1otS2k7122Q)
+[2026-12-01 15:35:42 PKT]   Description updated for '500 Friends, No One to Call' (xd-mHc--Nkg)
+[2026-12-01 15:35:43 PKT]   Description updated for 'The Elephant Is Lunch' (Xi2vTxlfCcM)
+[2026-12-01 15:35:43 PKT]   Description updated for 'Why Don't You Get Angry?' (VHwgtZf94vs)
+[2026-12-01 15:35:44 PKT]   Description updated for 'Mottainai' (95lw_KMjjE4)
+[2026-12-01 15:35:44 PKT]   Description updated for 'Fake Happiness' (DIRGCEHyQJw)
+[2026-12-01 15:35:45 PKT]   Description updated for 'Is It Arrogance?' (2cVO-5dxp_4)
+[2026-12-01 15:35:45 PKT] Run complete. Uploaded 6 this run. 42 Shorts remain. stopped_early=False
+[2026-12-01 15:35:45 PKT] Summary of this run's uploads:
+[2026-12-01 15:35:45 PKT]   - 'The Witch Behind Me' -> https://studio.youtube.com/video/7Q7LZTTGEFM/edit
+[2026-12-01 15:35:45 PKT]   - 'One Butterfly, One Cyclone' -> https://studio.youtube.com/video/6MwICEANO4Q/edit
+[2026-12-01 15:35:45 PKT]   - '15 Minutes for 5 Rupees' -> https://studio.youtube.com/video/Qsz1hHOiYsY/edit
+[2026-12-01 15:35:45 PKT]   - 'The Country of Earthquakes' -> https://studio.youtube.com/video/VZQBOKVNvXU/edit
+[2026-12-01 15:35:45 PKT]   - 'A Man's Real Happiness' -> https://studio.youtube.com/video/3Bn16_9bNkY/edit
+[2026-12-01 15:35:45 PKT]   - 'The Race Isn't Over' -> https://studio.youtube.com/video/wQob9ZA89DA/edit

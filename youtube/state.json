@@ -6,15 +6,19 @@
     9,
     10,
     11,
+    12,
     17,
     18,
     19,
+    20,
     25,
     26,
     27,
     28,
+    29,
     34,
     35,
+    36,
     40,
     41,
     44,
@@ -28,6 +32,7 @@
     60,
     61,
     62,
+    63,
     68,
     69,
     73,
@@ -35,7 +40,8 @@
     75,
     76,
     77,
-    78
+    78,
+    79
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -237,7 +243,7 @@
       "file": "Emotions02_Two_Hours_In_The_Waiting_Room.mp4",
       "uploaded_at": "2026-11-28T08:47:52Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "76": {
@@ -247,7 +253,7 @@
       "file": "Best04_Theyll_Say_They_Always_Knew.mp4",
       "uploaded_at": "2026-11-28T08:47:55Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "27": {
@@ -257,7 +263,7 @@
       "file": "Japan03_Repaired_With_Gold.mp4",
       "uploaded_at": "2026-11-28T08:47:59Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "61": {
@@ -267,7 +273,7 @@
       "file": "Short03_Theyre_Flattering_You.mp4",
       "uploaded_at": "2026-11-28T08:48:02Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "69": {
@@ -277,7 +283,7 @@
       "file": "NF02_Break_Your_Rules_Lose.mp4",
       "uploaded_at": "2026-11-29T08:47:32Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "11": {
@@ -287,7 +293,7 @@
       "file": "Luck03_Dont_Hit_The_Tree.mp4",
       "uploaded_at": "2026-11-29T08:47:37Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "19": {
@@ -297,7 +303,7 @@
       "file": "Time03_The_Man_Who_Was_Already_Relaxing.mp4",
       "uploaded_at": "2026-11-29T08:47:42Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "77": {
@@ -307,7 +313,7 @@
       "file": "Best05_Captain_Of_Your_Ship.mp4",
       "uploaded_at": "2026-11-29T08:47:45Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "4": {
@@ -317,7 +323,7 @@
       "file": "Wolf03_Herd_Mentality.mp4",
       "uploaded_at": "2026-11-29T08:47:48Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "41": {
@@ -327,7 +333,7 @@
       "file": "Value02_Heart_Or_Kidney.mp4",
       "uploaded_at": "2026-11-29T08:47:54Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "45": {
@@ -337,7 +343,7 @@
       "file": "Media02_500_Friends_No_One_To_Call.mp4",
       "uploaded_at": "2026-11-30T09:27:14Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "49": {
@@ -347,7 +353,7 @@
       "file": "King02_The_Elephant_Is_Lunch.mp4",
       "uploaded_at": "2026-11-30T09:27:16Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "56": {
@@ -357,7 +363,7 @@
       "file": "Mind03_Why_Dont_You_Get_Angry.mp4",
       "uploaded_at": "2026-11-30T09:27:19Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "28": {
@@ -367,7 +373,7 @@
       "file": "Japan04_Mottainai.mp4",
       "uploaded_at": "2026-11-30T09:27:22Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "62": {
@@ -377,7 +383,7 @@
       "file": "Short04_Fake_Happiness.mp4",
       "uploaded_at": "2026-11-30T09:27:24Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
     },
     "78": {
@@ -387,8 +393,62 @@
       "file": "Best06_Is_It_Arrogance.mp4",
       "uploaded_at": "2026-11-30T09:27:25Z",
       "thumbnail_set": true,
-      "desc_version": 4,
+      "desc_version": 5,
       "processed_ok": true
+    },
+    "36": {
+      "video_id": "7Q7LZTTGEFM",
+      "title": "The Witch Behind Me",
+      "published_at": "2026-12-08T04:00:00Z",
+      "file": "Emotions03_The_Witch_Behind_Me.mp4",
+      "uploaded_at": "2026-12-01T10:34:39Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "12": {
+      "video_id": "6MwICEANO4Q",
+      "title": "One Butterfly, One Cyclone",
+      "published_at": "2026-12-08T07:00:00Z",
+      "file": "Luck04_One_Butterfly_One_Cyclone.mp4",
+      "uploaded_at": "2026-12-01T10:34:42Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "20": {
+      "video_id": "Qsz1hHOiYsY",
+      "title": "15 Minutes for 5 Rupees",
+      "published_at": "2026-12-08T13:00:00Z",
+      "file": "Time04_15_Minutes_For_5_Rupees.mp4",
+      "uploaded_at": "2026-12-01T10:34:44Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "29": {
+      "video_id": "VZQBOKVNvXU",
+      "title": "The Country of Earthquakes",
+      "published_at": "2026-12-09T04:00:00Z",
+      "file": "Japan05_The_Country_Of_Earthquakes.mp4",
+      "uploaded_at": "2026-12-01T10:34:46Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "63": {
+      "video_id": "3Bn16_9bNkY",
+      "title": "A Man's Real Happiness",
+      "published_at": "2026-12-09T07:00:00Z",
+      "file": "Short05_A_Mans_Real_Happiness.mp4",
+      "uploaded_at": "2026-12-01T10:34:48Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "79": {
+      "video_id": "wQob9ZA89DA",
+      "title": "The Race Isn't Over",
+      "published_at": "2026-12-09T13:00:00Z",
+      "file": "Best07_The_Race_Isnt_Over.mp4",
+      "uploaded_at": "2026-12-01T10:34:50Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }
