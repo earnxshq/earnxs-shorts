@@ -149,3 +149,5 @@
 2026-12-01 12:26  linkedin: posted Value02_Heart_Or_Kidney -> 6b0e76a0cf30ce2bf04efde1 (Buffer, publishes 2026-12-01 14:30)
 2026-12-01 12:30  instagram: posting Emotions03_The_Witch_Behind_Me (slot 2026-12-01 12:30)
 2026-12-01 12:31  instagram: posted Emotions03_The_Witch_Behind_Me -> 18030720587917039
+2026-12-01 15:06  facebook: posting Best11_The_Greatest_Dont_Need_Motivation (slot 2026-12-01 13:00)
+2026-12-01 15:07  facebook: posted Best11_The_Greatest_Dont_Need_Motivation -> 1601506948398302
