@@ -58,11 +58,11 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2026-12-01,18:45,instagram,Luck04_One_Butterfly_One_Cyclone,posted,18121702109081763,2026-12-01T19:35:54,0,,
 2026-12-01,19:30,linkedin,Media02_500_Friends_No_One_To_Call,posted,"6b0ebb6bae63d4b0f7cd280b (Buffer, publishes 2026-12-01 19:30)",2026-12-01T17:19:55,0,,
 2026-12-01,20:00,tiktok,Wolf12_Are_You_A_Sheepdog,posted,"6b0ebb6a2379d3e619cb2b65 (Buffer, publishes 2026-12-01 20:00)",2026-12-01T17:19:55,0,,
-2026-12-01,21:00,x,King04_Win_Or_Die,planned,,,0,,
-2026-12-01,21:30,facebook,Time07_If_I_Gave_You_A_Treasure_Map,planned,,,0,,
-2026-12-01,21:45,threads,Best06_Is_It_Arrogance,planned,,,0,,
-2026-12-01,22:00,instagram,Time04_15_Minutes_For_5_Rupees,planned,,,0,,
-2026-12-01,23:00,tiktok,Genius03_10_Ideas_A_Day,planned,,,0,,
+2026-12-01,21:00,x,King04_Win_Or_Die,posted,2127803215869596115,2026-12-01T21:33:14,0,,
+2026-12-01,21:30,facebook,Time07_If_I_Gave_You_A_Treasure_Map,planned,,,1,2026-12-01T21:33:07,"HTTP 400: {""error"":{""message"":""Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."",""type"":""OAuthException"",""code"":190,""fbtr"
+2026-12-01,21:45,threads,Best06_Is_It_Arrogance,planned,,,1,2026-12-01T21:45:05,"HTTP 400: {""error"":{""message"":""API access blocked."",""code"":200,""type"":""OAuthException"",""error_subcode"":5258005,""fbtrace_id"":""AMLvRCAb8qzpFUqYhXcscuD""}}"
+2026-12-01,22:00,instagram,Time04_15_Minutes_For_5_Rupees,planned,,,1,2026-12-01T22:00:05,"HTTP 400: {""error"":{""message"":""Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."",""type"":""OAuthException"",""code"":190,""fbtr"
+2026-12-01,23:00,tiktok,Genius03_10_Ideas_A_Day,posted,"6b0ef6cbb49fb41133677df0 (Buffer, publishes 2026-12-01 23:00)",2026-12-01T21:33:15,0,,
 2026-12-02,08:30,linkedin,King02_The_Elephant_Is_Lunch,planned,,,0,,
 2026-12-02,11:00,x,Best09_What_Muhammad_Ali_Knew,planned,,,0,,
 2026-12-02,12:15,threads,Emotions03_The_Witch_Behind_Me,planned,,,0,,
