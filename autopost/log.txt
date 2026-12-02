@@ -207,3 +207,19 @@
 2026-12-02 16:36  threads: FAILED Emotions03_The_Witch_Behind_Me (try 2/3): HTTP 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"A30WNSDXec26NPGZG1QP_FU"}}
 2026-12-02 16:36  linkedin: posting Japan04_Mottainai (slot 2026-12-02 19:30)
 2026-12-02 16:36  linkedin: posted Japan04_Mottainai -> 6b1002aeea64aeeb7a26de3b (Buffer, publishes 2026-12-02 19:30)
+2026-12-02 18:34  facebook: posting Japan08_Why_They_Push_Their_Chairs_In (slot 2026-12-02 13:00)
+2026-12-02 18:34  facebook: FAILED Japan08_Why_They_Push_Their_Chairs_In (try 3/3): HTTP 400: {"error":{"message":"Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.","type":"OAuthException","code":190,"fbtrace_id":"AYnSGekNvY8nQjcV6vvXkDj"}}
+2026-12-02 18:34  instagram: posting Japan05_The_Country_Of_Earthquakes (slot 2026-12-02 12:30)
+2026-12-02 18:34  instagram: FAILED Japan05_The_Country_Of_Earthquakes (try 3/3): HTTP 400: {"error":{"message":"Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.","type":"OAuthException","code":190,"fbtrace_id":"A40C7d1f1xmSl8ccp8TdLR_"}}
+2026-12-02 18:34  threads: posting Emotions03_The_Witch_Behind_Me (slot 2026-12-02 12:15)
+2026-12-02 18:34  threads: FAILED Emotions03_The_Witch_Behind_Me (try 3/3): HTTP 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"ABJ0gg3PVpYGT8rgdPW60-Z"}}
+2026-12-02 18:34  x: posting Wolf11_No_Wolf_In_A_Circus (slot 2026-12-02 17:00)
+2026-12-02 18:34  x: posted Wolf11_No_Wolf_In_A_Circus -> 2128120600279294061
+2026-12-02 18:34  tiktok: posting Media04_The_Happiness_Treadmill (slot 2026-12-02 20:00)
+2026-12-02 18:34  tiktok: posted Media04_The_Happiness_Treadmill -> 6b101e62aca318e85e6dd230 (Buffer, publishes 2026-12-02 20:00)
+2026-12-02 18:45  facebook: posting Short08_Dont_Let_Your_Mood_Decide (slot 2026-12-02 18:30)
+2026-12-02 18:45  facebook: FAILED Short08_Dont_Let_Your_Mood_Decide (try 1/3): HTTP 400: {"error":{"message":"Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.","type":"OAuthException","code":190,"fbtrace_id":"AlT-J1QIpIF6OE1Sd7ple-P"}}
+2026-12-02 18:45  instagram: posting Short05_A_Mans_Real_Happiness (slot 2026-12-02 18:45)
+2026-12-02 18:45  instagram: FAILED Short05_A_Mans_Real_Happiness (try 1/3): HTTP 400: {"error":{"message":"Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.","type":"OAuthException","code":190,"fbtrace_id":"ArTlWufRtf-gvBdgdMnHJ6W"}}
+2026-12-02 18:45  threads: posting Luck04_One_Butterfly_One_Cyclone (slot 2026-12-02 18:00)
+2026-12-02 18:45  threads: FAILED Luck04_One_Butterfly_One_Cyclone (try 1/3): HTTP 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AuelTFvf49ADoXaVFP0ZSHO"}}
