@@ -243,3 +243,37 @@
 [2026-12-02 02:51:50 PKT] Checking earlier uploads for stuck processing...
 [2026-12-02 02:51:50 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-02 02:51:50 PKT] Run complete. Uploaded 0 this run. 42 Shorts remain. stopped_early=False
+[2026-12-02 15:27:27 PKT] Checking earlier uploads for stuck processing...
+[2026-12-02 15:27:28 PKT] Uploading cap_row=5 'The 5 Lashes Story' from Wolf06_The_5_Lashes_Story.mp4 -> 2026-12-10T04:00:00Z tags=['WolfMindset', 'ThinkLikeaWolf', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-02 15:27:30 PKT]   OK -> video id 4LfbPBiTSQA
+[2026-12-02 15:27:30 PKT] Uploading cap_row=70 'The Petrol Thief' from NF03_The_Petrol_Thief.mp4 -> 2026-12-10T07:00:00Z tags=['StopForgiving', 'NeverForgive', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-02 15:27:31 PKT]   OK -> video id daC_bt6P0KM
+[2026-12-02 15:27:32 PKT] Uploading cap_row=53 'Respect Won't Feed Your Kids' from Genius02_Respect_Wont_Feed_Your_Kids.mp4 -> 2026-12-10T13:00:00Z tags=['ThinkLikeAGenius', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-02 15:27:33 PKT]   OK -> video id suJeqLD9py4
+[2026-12-02 15:27:34 PKT] Uploading cap_row=13 'Lucky or Unlucky?' from Luck05_Lucky_Or_Unlucky.mp4 -> 2026-12-11T04:00:00Z tags=['LuckOrHardWork', 'Luck', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-02 15:27:36 PKT]   OK -> video id DFkkW1GLrN8
+[2026-12-02 15:27:37 PKT] Uploading cap_row=21 'You Only Have 7 Years' from Time05_You_Only_Have_7_Years.mp4 -> 2026-12-11T07:00:00Z tags=['ValueOfTime', 'Time', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-02 15:27:39 PKT]   OK -> video id LaKCA2kW-Ds
+[2026-12-02 15:27:39 PKT] Uploading cap_row=80 'Only Two Options' from Best08_Only_Two_Options.mp4 -> 2026-12-11T13:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-02 15:27:41 PKT]   OK -> video id WAZwlHEBdAg
+[2026-12-02 15:27:41 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-02 15:27:41 PKT]   Thumbnail pending for 'The 5 Lashes Story' (4LfbPBiTSQA): processing status = 'processing', will retry next run
+[2026-12-02 15:27:41 PKT]   Thumbnail pending for 'The Petrol Thief' (daC_bt6P0KM): processing status = 'processing', will retry next run
+[2026-12-02 15:27:41 PKT]   Thumbnail pending for 'Respect Won't Feed Your Kids' (suJeqLD9py4): processing status = 'processing', will retry next run
+[2026-12-02 15:27:41 PKT]   Thumbnail pending for 'Lucky or Unlucky?' (DFkkW1GLrN8): processing status = 'processing', will retry next run
+[2026-12-02 15:27:41 PKT]   Thumbnail pending for 'You Only Have 7 Years' (LaKCA2kW-Ds): processing status = 'processing', will retry next run
+[2026-12-02 15:27:41 PKT]   Thumbnail pending for 'Only Two Options' (WAZwlHEBdAg): processing status = 'processing', will retry next run
+[2026-12-02 15:28:13 PKT]   Thumbnail set for 'The 5 Lashes Story' (4LfbPBiTSQA)
+[2026-12-02 15:28:15 PKT]   Thumbnail set for 'The Petrol Thief' (daC_bt6P0KM)
+[2026-12-02 15:28:17 PKT]   Thumbnail set for 'Respect Won't Feed Your Kids' (suJeqLD9py4)
+[2026-12-02 15:28:19 PKT]   Thumbnail set for 'Lucky or Unlucky?' (DFkkW1GLrN8)
+[2026-12-02 15:28:22 PKT]   Thumbnail set for 'You Only Have 7 Years' (LaKCA2kW-Ds)
+[2026-12-02 15:28:24 PKT]   Thumbnail set for 'Only Two Options' (WAZwlHEBdAg)
+[2026-12-02 15:28:24 PKT] Run complete. Uploaded 6 this run. 36 Shorts remain. stopped_early=False
+[2026-12-02 15:28:24 PKT] Summary of this run's uploads:
+[2026-12-02 15:28:24 PKT]   - 'The 5 Lashes Story' -> https://studio.youtube.com/video/4LfbPBiTSQA/edit
+[2026-12-02 15:28:24 PKT]   - 'The Petrol Thief' -> https://studio.youtube.com/video/daC_bt6P0KM/edit
+[2026-12-02 15:28:24 PKT]   - 'Respect Won't Feed Your Kids' -> https://studio.youtube.com/video/suJeqLD9py4/edit
+[2026-12-02 15:28:24 PKT]   - 'Lucky or Unlucky?' -> https://studio.youtube.com/video/DFkkW1GLrN8/edit
+[2026-12-02 15:28:24 PKT]   - 'You Only Have 7 Years' -> https://studio.youtube.com/video/LaKCA2kW-Ds/edit
+[2026-12-02 15:28:24 PKT]   - 'Only Two Options' -> https://studio.youtube.com/video/WAZwlHEBdAg/edit

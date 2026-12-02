@@ -3,14 +3,17 @@
     2,
     3,
     4,
+    5,
     9,
     10,
     11,
     12,
+    13,
     17,
     18,
     19,
     20,
+    21,
     25,
     26,
     27,
@@ -26,6 +29,7 @@
     48,
     49,
     52,
+    53,
     55,
     56,
     59,
@@ -35,13 +39,15 @@
     63,
     68,
     69,
+    70,
     73,
     74,
     75,
     76,
     77,
     78,
-    79
+    79,
+    80
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -455,6 +461,60 @@
       "thumbnail_set": true,
       "desc_version": 5,
       "processed_ok": true
+    },
+    "5": {
+      "video_id": "4LfbPBiTSQA",
+      "title": "The 5 Lashes Story",
+      "published_at": "2026-12-10T04:00:00Z",
+      "file": "Wolf06_The_5_Lashes_Story.mp4",
+      "uploaded_at": "2026-12-02T10:27:30Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "70": {
+      "video_id": "daC_bt6P0KM",
+      "title": "The Petrol Thief",
+      "published_at": "2026-12-10T07:00:00Z",
+      "file": "NF03_The_Petrol_Thief.mp4",
+      "uploaded_at": "2026-12-02T10:27:31Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "53": {
+      "video_id": "suJeqLD9py4",
+      "title": "Respect Won't Feed Your Kids",
+      "published_at": "2026-12-10T13:00:00Z",
+      "file": "Genius02_Respect_Wont_Feed_Your_Kids.mp4",
+      "uploaded_at": "2026-12-02T10:27:33Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "13": {
+      "video_id": "DFkkW1GLrN8",
+      "title": "Lucky or Unlucky?",
+      "published_at": "2026-12-11T04:00:00Z",
+      "file": "Luck05_Lucky_Or_Unlucky.mp4",
+      "uploaded_at": "2026-12-02T10:27:36Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "21": {
+      "video_id": "LaKCA2kW-Ds",
+      "title": "You Only Have 7 Years",
+      "published_at": "2026-12-11T07:00:00Z",
+      "file": "Time05_You_Only_Have_7_Years.mp4",
+      "uploaded_at": "2026-12-02T10:27:39Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "80": {
+      "video_id": "WAZwlHEBdAg",
+      "title": "Only Two Options",
+      "published_at": "2026-12-11T13:00:00Z",
+      "file": "Best08_Only_Two_Options.mp4",
+      "uploaded_at": "2026-12-02T10:27:41Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }
