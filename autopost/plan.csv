@@ -63,7 +63,7 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2026-12-01,21:45,threads,Best06_Is_It_Arrogance,failed,,,3,2026-12-02T01:44:51,"HTTP 400: {""error"":{""message"":""API access blocked."",""code"":200,""type"":""OAuthException"",""error_subcode"":5258005,""fbtrace_id"":""AGW2k9BROZF6SJ4w8_nk3R7""}}"
 2026-12-01,22:00,instagram,Time04_15_Minutes_For_5_Rupees,failed,,,3,2026-12-02T01:44:51,"HTTP 400: {""error"":{""message"":""Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."",""type"":""OAuthException"",""code"":190,""fbtr"
 2026-12-01,23:00,tiktok,Genius03_10_Ideas_A_Day,posted,"6b0ef6cbb49fb41133677df0 (Buffer, publishes 2026-12-01 23:00)",2026-12-01T21:33:15,0,,
-2026-12-02,08:30,linkedin,King02_The_Elephant_Is_Lunch,planned,,,0,,
+2026-12-02,08:30,linkedin,King02_The_Elephant_Is_Lunch,posted,"6b0f7dac4d8d8b8a73557b34 (Buffer, publishes 2026-12-02 08:30)",2026-12-02T07:08:44,0,,
 2026-12-02,11:00,x,Best09_What_Muhammad_Ali_Knew,planned,,,0,,
 2026-12-02,12:15,threads,Emotions03_The_Witch_Behind_Me,planned,,,0,,
 2026-12-02,12:30,instagram,Japan05_The_Country_Of_Earthquakes,planned,,,0,,
