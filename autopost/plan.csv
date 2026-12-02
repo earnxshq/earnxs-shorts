@@ -65,16 +65,16 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2026-12-01,23:00,tiktok,Genius03_10_Ideas_A_Day,posted,"6b0ef6cbb49fb41133677df0 (Buffer, publishes 2026-12-01 23:00)",2026-12-01T21:33:15,0,,
 2026-12-02,08:30,linkedin,King02_The_Elephant_Is_Lunch,posted,"6b0f7dac4d8d8b8a73557b34 (Buffer, publishes 2026-12-02 08:30)",2026-12-02T07:08:44,0,,
 2026-12-02,11:00,x,Best09_What_Muhammad_Ali_Knew,posted,2128016502859416008,2026-12-02T11:40:45,0,,
-2026-12-02,12:15,threads,Emotions03_The_Witch_Behind_Me,planned,,,1,2026-12-02T14:16:28,"HTTP 400: {""error"":{""message"":""API access blocked."",""code"":200,""type"":""OAuthException"",""error_subcode"":5258005,""fbtrace_id"":""ATFAN6UhyIVg82SpS1uDZ42""}}"
-2026-12-02,12:30,instagram,Japan05_The_Country_Of_Earthquakes,planned,,,1,2026-12-02T14:16:28,"HTTP 400: {""error"":{""message"":""Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."",""type"":""OAuthException"",""code"":190,""fbtr"
-2026-12-02,13:00,facebook,Japan08_Why_They_Push_Their_Chairs_In,planned,,,1,2026-12-02T14:16:28,"HTTP 400: {""error"":{""message"":""Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."",""type"":""OAuthException"",""code"":190,""fbtr"
+2026-12-02,12:15,threads,Emotions03_The_Witch_Behind_Me,planned,,,2,2026-12-02T16:36:13,"HTTP 400: {""error"":{""message"":""API access blocked."",""code"":200,""type"":""OAuthException"",""error_subcode"":5258005,""fbtrace_id"":""A30WNSDXec26NPGZG1QP_FU""}}"
+2026-12-02,12:30,instagram,Japan05_The_Country_Of_Earthquakes,planned,,,2,2026-12-02T16:36:12,"HTTP 400: {""error"":{""message"":""Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."",""type"":""OAuthException"",""code"":190,""fbtr"
+2026-12-02,13:00,facebook,Japan08_Why_They_Push_Their_Chairs_In,planned,,,2,2026-12-02T16:36:12,"HTTP 400: {""error"":{""message"":""Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page."",""type"":""OAuthException"",""code"":190,""fbtr"
 2026-12-02,13:30,tiktok,Best11_The_Greatest_Dont_Need_Motivation,posted,"6b0fbd6e43b88a018ed0ab98 (Buffer, publishes 2026-12-02 13:30)",2026-12-02T11:40:47,0,,
 2026-12-02,14:30,linkedin,Mind03_Why_Dont_You_Get_Angry,posted,"6b0fbd6f43b88a018ed0ac0c (Buffer, publishes 2026-12-02 14:30)",2026-12-02T11:40:48,0,,
 2026-12-02,17:00,x,Wolf11_No_Wolf_In_A_Circus,planned,,,0,,
 2026-12-02,18:00,threads,Luck04_One_Butterfly_One_Cyclone,planned,,,0,,
 2026-12-02,18:30,facebook,Short08_Dont_Let_Your_Mood_Decide,planned,,,0,,
 2026-12-02,18:45,instagram,Short05_A_Mans_Real_Happiness,planned,,,0,,
-2026-12-02,19:30,linkedin,Japan04_Mottainai,planned,,,0,,
+2026-12-02,19:30,linkedin,Japan04_Mottainai,posted,"6b1002aeea64aeeb7a26de3b (Buffer, publishes 2026-12-02 19:30)",2026-12-02T16:36:15,0,,
 2026-12-02,20:00,tiktok,Media04_The_Happiness_Treadmill,planned,,,0,,
 2026-12-02,21:00,x,Mind05_Facts_Not_Feelings,planned,,,0,,
 2026-12-02,21:30,facebook,Value04_Why_The_Groom_Waits_Outside,planned,,,0,,
