@@ -277,3 +277,7 @@
 [2026-12-02 15:28:24 PKT]   - 'Lucky or Unlucky?' -> https://studio.youtube.com/video/DFkkW1GLrN8/edit
 [2026-12-02 15:28:24 PKT]   - 'You Only Have 7 Years' -> https://studio.youtube.com/video/LaKCA2kW-Ds/edit
 [2026-12-02 15:28:24 PKT]   - 'Only Two Options' -> https://studio.youtube.com/video/WAZwlHEBdAg/edit
+[2026-12-03 02:52:51 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-03 02:52:51 PKT] Checking earlier uploads for stuck processing...
+[2026-12-03 02:52:51 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-03 02:52:51 PKT] Run complete. Uploaded 0 this run. 36 Shorts remain. stopped_early=False
