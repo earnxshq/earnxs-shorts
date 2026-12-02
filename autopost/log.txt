@@ -233,3 +233,9 @@
 2026-12-02 19:40  test: Instagram video processing from GitHub: FINISHED (not published)
 2026-12-02 19:40  test: Threads video processing from GitHub: FINISHED (not published)
 2026-12-02 19:40  test: ALL OK
+2026-12-02 19:41  facebook: posting Short08_Dont_Let_Your_Mood_Decide (slot 2026-12-02 18:30)
+2026-12-02 19:42  facebook: posted Short08_Dont_Let_Your_Mood_Decide -> 1812987579927723
+2026-12-02 19:42  instagram: posting Short05_A_Mans_Real_Happiness (slot 2026-12-02 18:45)
+2026-12-02 19:43  instagram: posted Short05_A_Mans_Real_Happiness -> 18026056493936876
+2026-12-02 19:43  threads: posting Luck04_One_Butterfly_One_Cyclone (slot 2026-12-02 18:00)
+2026-12-02 19:44  threads: posted Luck04_One_Butterfly_One_Cyclone -> 18376333270209080
