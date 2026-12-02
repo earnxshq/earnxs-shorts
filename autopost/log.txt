@@ -223,3 +223,13 @@
 2026-12-02 18:45  instagram: FAILED Short05_A_Mans_Real_Happiness (try 1/3): HTTP 400: {"error":{"message":"Any of the pages_read_engagement, pages_manage_metadata,\n        pages_read_user_content, pages_manage_ads, pages_show_list or\n        pages_messaging permission(s) must be granted before impersonating a\n        user's page.","type":"OAuthException","code":190,"fbtrace_id":"ArTlWufRtf-gvBdgdMnHJ6W"}}
 2026-12-02 18:45  threads: posting Luck04_One_Butterfly_One_Cyclone (slot 2026-12-02 18:00)
 2026-12-02 18:45  threads: FAILED Luck04_One_Butterfly_One_Cyclone (try 1/3): HTTP 400: {"error":{"message":"API access blocked.","code":200,"type":"OAuthException","error_subcode":5258005,"fbtrace_id":"AuelTFvf49ADoXaVFP0ZSHO"}}
+2026-12-02 19:39  test: Facebook Page OK (EarnXS)
+2026-12-02 19:39  test: Instagram OK (@earnxshq)
+2026-12-02 19:39  test: Threads OK (@earnxshq)
+2026-12-02 19:39  test: X OK (@earnxshq)
+2026-12-02 19:39  test: Buffer OK, TikTok channel earnxs.hq (6b0a22108541f09ecbcb6095)
+2026-12-02 19:39  test: Buffer LinkedIn channel: aadilraokhan (6b0dc94f8541f09ecbfb0ed3)
+2026-12-02 19:39  test: Facebook video upload from GitHub OK
+2026-12-02 19:40  test: Instagram video processing from GitHub: FINISHED (not published)
+2026-12-02 19:40  test: Threads video processing from GitHub: FINISHED (not published)
+2026-12-02 19:40  test: ALL OK
