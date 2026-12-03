@@ -19,15 +19,20 @@
     27,
     28,
     29,
+    30,
     34,
     35,
     36,
+    37,
     40,
     41,
+    42,
     44,
     45,
+    46,
     48,
     49,
+    50,
     52,
     53,
     55,
@@ -37,6 +42,7 @@
     61,
     62,
     63,
+    64,
     68,
     69,
     70,
@@ -521,6 +527,60 @@
       "thumbnail_set": true,
       "desc_version": 5,
       "processed_ok": true
+    },
+    "37": {
+      "video_id": "tK0_AMjR8U0",
+      "title": "Jealousy Can Make You Rich",
+      "published_at": "2026-12-12T04:00:00Z",
+      "file": "Emotions04_Jealousy_Can_Make_You_Rich.mp4",
+      "uploaded_at": "2026-12-03T10:39:52Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "30": {
+      "video_id": "ETMJMgtzYmQ",
+      "title": "The Cherry Blossom Lesson",
+      "published_at": "2026-12-12T07:00:00Z",
+      "file": "Japan06_The_Cherry_Blossom_Lesson.mp4",
+      "uploaded_at": "2026-12-03T10:39:55Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "64": {
+      "video_id": "AfUz3YgHWQs",
+      "title": "Sad? Work Harder",
+      "published_at": "2026-12-12T13:00:00Z",
+      "file": "Short06_Sad_Work_Harder.mp4",
+      "uploaded_at": "2026-12-03T10:39:58Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "42": {
+      "video_id": "cOvZra9czhE",
+      "title": "Nobody Waters a Dry Tree",
+      "published_at": "2026-12-13T04:00:00Z",
+      "file": "Value03_Nobody_Waters_A_Dry_Tree.mp4",
+      "uploaded_at": "2026-12-03T10:40:01Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "46": {
+      "video_id": "ecGrH-FXIjc",
+      "title": "Who Sells You Water?",
+      "published_at": "2026-12-13T07:00:00Z",
+      "file": "Media03_Who_Sells_You_Water.mp4",
+      "uploaded_at": "2026-12-03T10:40:04Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "50": {
+      "video_id": "Z3vdeJnXRpI",
+      "title": "Win or Die",
+      "published_at": "2026-12-13T13:00:00Z",
+      "file": "King04_Win_Or_Die.mp4",
+      "uploaded_at": "2026-12-03T10:40:06Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }

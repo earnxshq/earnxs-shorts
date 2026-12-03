@@ -281,3 +281,37 @@
 [2026-12-03 02:52:51 PKT] Checking earlier uploads for stuck processing...
 [2026-12-03 02:52:51 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-03 02:52:51 PKT] Run complete. Uploaded 0 this run. 36 Shorts remain. stopped_early=False
+[2026-12-03 15:39:48 PKT] Checking earlier uploads for stuck processing...
+[2026-12-03 15:39:49 PKT] Uploading cap_row=37 'Jealousy Can Make You Rich' from Emotions04_Jealousy_Can_Make_You_Rich.mp4 -> 2026-12-12T04:00:00Z tags=['ControlYourEmotions', 'Emotions', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-03 15:39:52 PKT]   OK -> video id tK0_AMjR8U0
+[2026-12-03 15:39:53 PKT] Uploading cap_row=30 'The Cherry Blossom Lesson' from Japan06_The_Cherry_Blossom_Lesson.mp4 -> 2026-12-12T07:00:00Z tags=['JapaneseWisdom', 'Japan', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-03 15:39:55 PKT]   OK -> video id ETMJMgtzYmQ
+[2026-12-03 15:39:55 PKT] Uploading cap_row=64 'Sad? Work Harder' from Short06_Sad_Work_Harder.mp4 -> 2026-12-12T13:00:00Z tags=['HappinessTrap', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-03 15:39:58 PKT]   OK -> video id AfUz3YgHWQs
+[2026-12-03 15:39:59 PKT] Uploading cap_row=42 'Nobody Waters a Dry Tree' from Value03_Nobody_Waters_A_Dry_Tree.mp4 -> 2026-12-13T04:00:00Z tags=['PersonalValue', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-03 15:40:01 PKT]   OK -> video id cOvZra9czhE
+[2026-12-03 15:40:02 PKT] Uploading cap_row=46 'Who Sells You Water?' from Media03_Who_Sells_You_Water.mp4 -> 2026-12-13T07:00:00Z tags=['SocialMediaAddiction', 'Media', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-03 15:40:04 PKT]   OK -> video id ecGrH-FXIjc
+[2026-12-03 15:40:04 PKT] Uploading cap_row=50 'Win or Die' from King04_Win_Or_Die.mp4 -> 2026-12-13T13:00:00Z tags=['LionMindset', 'BetheKing', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-03 15:40:06 PKT]   OK -> video id Z3vdeJnXRpI
+[2026-12-03 15:40:06 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-03 15:40:06 PKT]   Thumbnail pending for 'Jealousy Can Make You Rich' (tK0_AMjR8U0): processing status = 'processing', will retry next run
+[2026-12-03 15:40:06 PKT]   Thumbnail pending for 'The Cherry Blossom Lesson' (ETMJMgtzYmQ): processing status = 'processing', will retry next run
+[2026-12-03 15:40:06 PKT]   Thumbnail pending for 'Sad? Work Harder' (AfUz3YgHWQs): processing status = 'processing', will retry next run
+[2026-12-03 15:40:06 PKT]   Thumbnail pending for 'Nobody Waters a Dry Tree' (cOvZra9czhE): processing status = 'processing', will retry next run
+[2026-12-03 15:40:06 PKT]   Thumbnail pending for 'Who Sells You Water?' (ecGrH-FXIjc): processing status = 'processing', will retry next run
+[2026-12-03 15:40:06 PKT]   Thumbnail pending for 'Win or Die' (Z3vdeJnXRpI): processing status = 'processing', will retry next run
+[2026-12-03 15:40:40 PKT]   Thumbnail set for 'Jealousy Can Make You Rich' (tK0_AMjR8U0)
+[2026-12-03 15:40:42 PKT]   Thumbnail set for 'The Cherry Blossom Lesson' (ETMJMgtzYmQ)
+[2026-12-03 15:40:48 PKT]   Thumbnail set for 'Sad? Work Harder' (AfUz3YgHWQs)
+[2026-12-03 15:40:51 PKT]   Thumbnail set for 'Nobody Waters a Dry Tree' (cOvZra9czhE)
+[2026-12-03 15:40:54 PKT]   Thumbnail set for 'Who Sells You Water?' (ecGrH-FXIjc)
+[2026-12-03 15:40:57 PKT]   Thumbnail set for 'Win or Die' (Z3vdeJnXRpI)
+[2026-12-03 15:40:57 PKT] Run complete. Uploaded 6 this run. 30 Shorts remain. stopped_early=False
+[2026-12-03 15:40:57 PKT] Summary of this run's uploads:
+[2026-12-03 15:40:57 PKT]   - 'Jealousy Can Make You Rich' -> https://studio.youtube.com/video/tK0_AMjR8U0/edit
+[2026-12-03 15:40:57 PKT]   - 'The Cherry Blossom Lesson' -> https://studio.youtube.com/video/ETMJMgtzYmQ/edit
+[2026-12-03 15:40:57 PKT]   - 'Sad? Work Harder' -> https://studio.youtube.com/video/AfUz3YgHWQs/edit
+[2026-12-03 15:40:57 PKT]   - 'Nobody Waters a Dry Tree' -> https://studio.youtube.com/video/cOvZra9czhE/edit
+[2026-12-03 15:40:57 PKT]   - 'Who Sells You Water?' -> https://studio.youtube.com/video/ecGrH-FXIjc/edit
+[2026-12-03 15:40:57 PKT]   - 'Win or Die' -> https://studio.youtube.com/video/Z3vdeJnXRpI/edit
