@@ -535,7 +535,8 @@
       "file": "Emotions04_Jealousy_Can_Make_You_Rich.mp4",
       "uploaded_at": "2026-12-03T10:39:52Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "30": {
       "video_id": "ETMJMgtzYmQ",
@@ -544,7 +545,8 @@
       "file": "Japan06_The_Cherry_Blossom_Lesson.mp4",
       "uploaded_at": "2026-12-03T10:39:55Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "64": {
       "video_id": "AfUz3YgHWQs",
@@ -553,7 +555,8 @@
       "file": "Short06_Sad_Work_Harder.mp4",
       "uploaded_at": "2026-12-03T10:39:58Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "42": {
       "video_id": "cOvZra9czhE",
@@ -562,7 +565,8 @@
       "file": "Value03_Nobody_Waters_A_Dry_Tree.mp4",
       "uploaded_at": "2026-12-03T10:40:01Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "46": {
       "video_id": "ecGrH-FXIjc",
@@ -571,7 +575,8 @@
       "file": "Media03_Who_Sells_You_Water.mp4",
       "uploaded_at": "2026-12-03T10:40:04Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "50": {
       "video_id": "Z3vdeJnXRpI",
@@ -580,7 +585,8 @@
       "file": "King04_Win_Or_Die.mp4",
       "uploaded_at": "2026-12-03T10:40:06Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     }
   }
 }

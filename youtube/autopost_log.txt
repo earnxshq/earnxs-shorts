@@ -315,3 +315,7 @@
 [2026-12-03 15:40:57 PKT]   - 'Nobody Waters a Dry Tree' -> https://studio.youtube.com/video/cOvZra9czhE/edit
 [2026-12-03 15:40:57 PKT]   - 'Who Sells You Water?' -> https://studio.youtube.com/video/ecGrH-FXIjc/edit
 [2026-12-03 15:40:57 PKT]   - 'Win or Die' -> https://studio.youtube.com/video/Z3vdeJnXRpI/edit
+[2026-12-04 02:51:32 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-04 02:51:32 PKT] Checking earlier uploads for stuck processing...
+[2026-12-04 02:51:32 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-04 02:51:32 PKT] Run complete. Uploaded 0 this run. 30 Shorts remain. stopped_early=False
