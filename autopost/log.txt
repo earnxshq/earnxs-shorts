@@ -286,3 +286,5 @@
 2026-12-04 12:32  instagram: posted Luck05_Lucky_Or_Unlucky -> 18442333000182592
 2026-12-04 13:49  facebook: posting Mind08_Start_From_The_End (slot 2026-12-04 13:00)
 2026-12-04 13:50  facebook: posted Mind08_Start_From_The_End -> 1502468671987241
+2026-12-04 16:55  linkedin: posting Japan05_The_Country_Of_Earthquakes (slot 2026-12-04 19:30)
+2026-12-04 16:55  linkedin: posted Japan05_The_Country_Of_Earthquakes -> 6b12aa46cb86ad79094b45ce (Buffer, publishes 2026-12-04 19:30)
