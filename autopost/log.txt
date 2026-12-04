@@ -273,3 +273,5 @@
 2026-12-03 21:45  threads: posted Best07_The_Race_Isnt_Over -> 18138915127581598
 2026-12-03 23:28  instagram: posting Genius02_Respect_Wont_Feed_Your_Kids (slot 2026-12-03 22:00)
 2026-12-03 23:29  instagram: posted Genius02_Respect_Wont_Feed_Your_Kids -> 17933323335439278
+2026-12-04 07:21  linkedin: posting Luck04_One_Butterfly_One_Cyclone (slot 2026-12-04 08:30)
+2026-12-04 07:21  linkedin: posted Luck04_One_Butterfly_One_Cyclone -> 6b1223b9a1170022f5b12a19 (Buffer, publishes 2026-12-04 08:30)
