@@ -319,3 +319,37 @@
 [2026-12-04 02:51:32 PKT] Checking earlier uploads for stuck processing...
 [2026-12-04 02:51:32 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-04 02:51:32 PKT] Run complete. Uploaded 0 this run. 30 Shorts remain. stopped_early=False
+[2026-12-04 14:02:22 PKT] Checking earlier uploads for stuck processing...
+[2026-12-04 14:02:23 PKT] Uploading cap_row=81 'What Muhammad Ali Knew' from Best09_What_Muhammad_Ali_Knew.mp4 -> 2026-12-14T04:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-04 14:02:25 PKT]   OK -> video id 6WzJc4RrvaI
+[2026-12-04 14:02:26 PKT] Uploading cap_row=6 'No Wolf in a Circus' from Wolf11_No_Wolf_In_A_Circus.mp4 -> 2026-12-14T07:00:00Z tags=['WolfMindset', 'ThinkLikeaWolf', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-04 14:02:27 PKT]   OK -> video id cTiccPrxuQc
+[2026-12-04 14:02:28 PKT] Uploading cap_row=57 'Facts, Not Feelings' from Mind05_Facts_Not_Feelings.mp4 -> 2026-12-14T13:00:00Z tags=['MindsetTips', '7MindsetTips', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-04 14:02:32 PKT]   OK -> video id 6FRp0vovijs
+[2026-12-04 14:02:32 PKT] Uploading cap_row=14 'Picasso's One Minute' from Luck06_Picassos_One_Minute.mp4 -> 2026-12-15T04:00:00Z tags=['LuckOrHardWork', 'Luck', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-04 14:02:34 PKT]   OK -> video id 1JOUZ2qxU10
+[2026-12-04 14:02:35 PKT] Uploading cap_row=22 'The Biggest Mistake a Human Makes' from Time06_The_Biggest_Mistake_A_Human_Makes.mp4 -> 2026-12-15T07:00:00Z tags=['ValueOfTime', 'Time', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-04 14:02:37 PKT]   OK -> video id XtaLwAlTZho
+[2026-12-04 14:02:38 PKT] Uploading cap_row=71 'Be the Gardener' from NF07_Be_The_Gardener.mp4 -> 2026-12-15T13:00:00Z tags=['StopForgiving', 'NeverForgive', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-04 14:02:39 PKT]   OK -> video id 8R1-Mlki7H4
+[2026-12-04 14:02:39 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-04 14:02:40 PKT]   Thumbnail pending for 'What Muhammad Ali Knew' (6WzJc4RrvaI): processing status = 'processing', will retry next run
+[2026-12-04 14:02:40 PKT]   Thumbnail pending for 'No Wolf in a Circus' (cTiccPrxuQc): processing status = 'processing', will retry next run
+[2026-12-04 14:02:40 PKT]   Thumbnail pending for 'Facts, Not Feelings' (6FRp0vovijs): processing status = 'processing', will retry next run
+[2026-12-04 14:02:40 PKT]   Thumbnail pending for 'Picasso's One Minute' (1JOUZ2qxU10): processing status = 'processing', will retry next run
+[2026-12-04 14:02:40 PKT]   Thumbnail pending for 'The Biggest Mistake a Human Makes' (XtaLwAlTZho): processing status = 'processing', will retry next run
+[2026-12-04 14:02:40 PKT]   Thumbnail pending for 'Be the Gardener' (8R1-Mlki7H4): processing status = 'processing', will retry next run
+[2026-12-04 14:03:13 PKT]   Thumbnail set for 'What Muhammad Ali Knew' (6WzJc4RrvaI)
+[2026-12-04 14:03:16 PKT]   Thumbnail set for 'No Wolf in a Circus' (cTiccPrxuQc)
+[2026-12-04 14:03:19 PKT]   Thumbnail set for 'Facts, Not Feelings' (6FRp0vovijs)
+[2026-12-04 14:03:21 PKT]   Thumbnail set for 'Picasso's One Minute' (1JOUZ2qxU10)
+[2026-12-04 14:03:28 PKT]   Thumbnail set for 'The Biggest Mistake a Human Makes' (XtaLwAlTZho)
+[2026-12-04 14:03:30 PKT]   Thumbnail set for 'Be the Gardener' (8R1-Mlki7H4)
+[2026-12-04 14:03:30 PKT] Run complete. Uploaded 6 this run. 24 Shorts remain. stopped_early=False
+[2026-12-04 14:03:30 PKT] Summary of this run's uploads:
+[2026-12-04 14:03:30 PKT]   - 'What Muhammad Ali Knew' -> https://studio.youtube.com/video/6WzJc4RrvaI/edit
+[2026-12-04 14:03:30 PKT]   - 'No Wolf in a Circus' -> https://studio.youtube.com/video/cTiccPrxuQc/edit
+[2026-12-04 14:03:30 PKT]   - 'Facts, Not Feelings' -> https://studio.youtube.com/video/6FRp0vovijs/edit
+[2026-12-04 14:03:30 PKT]   - 'Picasso's One Minute' -> https://studio.youtube.com/video/1JOUZ2qxU10/edit
+[2026-12-04 14:03:30 PKT]   - 'The Biggest Mistake a Human Makes' -> https://studio.youtube.com/video/XtaLwAlTZho/edit
+[2026-12-04 14:03:30 PKT]   - 'Be the Gardener' -> https://studio.youtube.com/video/8R1-Mlki7H4/edit

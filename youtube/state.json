@@ -4,16 +4,19 @@
     3,
     4,
     5,
+    6,
     9,
     10,
     11,
     12,
     13,
+    14,
     17,
     18,
     19,
     20,
     21,
+    22,
     25,
     26,
     27,
@@ -37,6 +40,7 @@
     53,
     55,
     56,
+    57,
     59,
     60,
     61,
@@ -46,6 +50,7 @@
     68,
     69,
     70,
+    71,
     73,
     74,
     75,
@@ -53,7 +58,8 @@
     77,
     78,
     79,
-    80
+    80,
+    81
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -587,6 +593,60 @@
       "thumbnail_set": true,
       "desc_version": 5,
       "processed_ok": true
+    },
+    "81": {
+      "video_id": "6WzJc4RrvaI",
+      "title": "What Muhammad Ali Knew",
+      "published_at": "2026-12-14T04:00:00Z",
+      "file": "Best09_What_Muhammad_Ali_Knew.mp4",
+      "uploaded_at": "2026-12-04T09:02:25Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "6": {
+      "video_id": "cTiccPrxuQc",
+      "title": "No Wolf in a Circus",
+      "published_at": "2026-12-14T07:00:00Z",
+      "file": "Wolf11_No_Wolf_In_A_Circus.mp4",
+      "uploaded_at": "2026-12-04T09:02:27Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "57": {
+      "video_id": "6FRp0vovijs",
+      "title": "Facts, Not Feelings",
+      "published_at": "2026-12-14T13:00:00Z",
+      "file": "Mind05_Facts_Not_Feelings.mp4",
+      "uploaded_at": "2026-12-04T09:02:32Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "14": {
+      "video_id": "1JOUZ2qxU10",
+      "title": "Picasso's One Minute",
+      "published_at": "2026-12-15T04:00:00Z",
+      "file": "Luck06_Picassos_One_Minute.mp4",
+      "uploaded_at": "2026-12-04T09:02:34Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "22": {
+      "video_id": "XtaLwAlTZho",
+      "title": "The Biggest Mistake a Human Makes",
+      "published_at": "2026-12-15T07:00:00Z",
+      "file": "Time06_The_Biggest_Mistake_A_Human_Makes.mp4",
+      "uploaded_at": "2026-12-04T09:02:37Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "71": {
+      "video_id": "8R1-Mlki7H4",
+      "title": "Be the Gardener",
+      "published_at": "2026-12-15T13:00:00Z",
+      "file": "NF07_Be_The_Gardener.mp4",
+      "uploaded_at": "2026-12-04T09:02:39Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }
