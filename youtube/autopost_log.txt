@@ -357,3 +357,41 @@
 [2026-12-05 01:45:18 PKT] Checking earlier uploads for stuck processing...
 [2026-12-05 01:45:18 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-05 01:45:18 PKT] Run complete. Uploaded 0 this run. 24 Shorts remain. stopped_early=False
+[2026-12-05 02:04:37 PKT]   Moved 'Captain of Your Ship' to 2026-12-05 17:00 PKT
+[2026-12-05 02:04:38 PKT]   Moved 'Herd Mentality' to 2026-12-05 22:00 PKT
+[2026-12-05 02:04:38 PKT]   Moved 'Heart or Kidney?' to 2026-12-06 17:00 PKT
+[2026-12-05 02:04:38 PKT]   Moved '500 Friends, No One to Call' to 2026-12-06 22:00 PKT
+[2026-12-05 02:04:39 PKT]   Moved 'The Elephant Is Lunch' to 2026-12-07 17:00 PKT
+[2026-12-05 02:04:40 PKT]   Moved 'Why Don't You Get Angry?' to 2026-12-07 22:00 PKT
+[2026-12-05 02:04:40 PKT]   Moved 'Mottainai' to 2026-12-08 17:00 PKT
+[2026-12-05 02:04:41 PKT]   Moved 'Fake Happiness' to 2026-12-08 22:00 PKT
+[2026-12-05 02:04:41 PKT]   Moved 'Is It Arrogance?' to 2026-12-09 17:00 PKT
+[2026-12-05 02:04:42 PKT]   Moved 'The Witch Behind Me' to 2026-12-09 22:00 PKT
+[2026-12-05 02:04:43 PKT]   Moved 'One Butterfly, One Cyclone' to 2026-12-10 17:00 PKT
+[2026-12-05 02:04:43 PKT]   Moved '15 Minutes for 5 Rupees' to 2026-12-10 22:00 PKT
+[2026-12-05 02:04:44 PKT]   Moved 'The Country of Earthquakes' to 2026-12-11 17:00 PKT
+[2026-12-05 02:04:44 PKT]   Moved 'A Man's Real Happiness' to 2026-12-11 22:00 PKT
+[2026-12-05 02:04:45 PKT]   Moved 'The Race Isn't Over' to 2026-12-12 17:00 PKT
+[2026-12-05 02:04:46 PKT]   Moved 'The 5 Lashes Story' to 2026-12-12 22:00 PKT
+[2026-12-05 02:04:47 PKT]   Moved 'The Petrol Thief' to 2026-12-13 17:00 PKT
+[2026-12-05 02:04:47 PKT]   Moved 'Respect Won't Feed Your Kids' to 2026-12-13 22:00 PKT
+[2026-12-05 02:04:48 PKT]   Moved 'Lucky or Unlucky?' to 2026-12-14 17:00 PKT
+[2026-12-05 02:04:48 PKT]   Moved 'You Only Have 7 Years' to 2026-12-14 22:00 PKT
+[2026-12-05 02:04:49 PKT]   Moved 'Only Two Options' to 2026-12-15 17:00 PKT
+[2026-12-05 02:04:49 PKT]   Moved 'Jealousy Can Make You Rich' to 2026-12-15 22:00 PKT
+[2026-12-05 02:04:50 PKT]   Moved 'The Cherry Blossom Lesson' to 2026-12-16 17:00 PKT
+[2026-12-05 02:04:51 PKT]   Moved 'Sad? Work Harder' to 2026-12-16 22:00 PKT
+[2026-12-05 02:04:51 PKT]   Moved 'Nobody Waters a Dry Tree' to 2026-12-17 17:00 PKT
+[2026-12-05 02:04:52 PKT]   Moved 'Who Sells You Water?' to 2026-12-17 22:00 PKT
+[2026-12-05 02:04:52 PKT]   Moved 'Win or Die' to 2026-12-18 17:00 PKT
+[2026-12-05 02:04:53 PKT]   Moved 'What Muhammad Ali Knew' to 2026-12-18 22:00 PKT
+[2026-12-05 02:04:54 PKT]   Moved 'No Wolf in a Circus' to 2026-12-19 17:00 PKT
+[2026-12-05 02:04:54 PKT]   Moved 'Facts, Not Feelings' to 2026-12-19 22:00 PKT
+[2026-12-05 02:04:55 PKT]   Moved 'Picasso's One Minute' to 2026-12-20 17:00 PKT
+[2026-12-05 02:04:55 PKT]   Moved 'The Biggest Mistake a Human Makes' to 2026-12-20 22:00 PKT
+[2026-12-05 02:04:56 PKT]   Moved 'Be the Gardener' to 2026-12-21 17:00 PKT
+[2026-12-05 02:04:56 PKT] Publish times updated for 33 Shorts.
+[2026-12-05 02:04:56 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-05 02:04:56 PKT] Checking earlier uploads for stuck processing...
+[2026-12-05 02:04:56 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-05 02:04:56 PKT] Run complete. Uploaded 0 this run. 24 Shorts remain. stopped_early=False
