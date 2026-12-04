@@ -9,13 +9,13 @@ Privacy policy: [PRIVACY.md](PRIVACY.md)
 
 | Platform | How | Times (Pakistan time) |
 |---|---|---|
-| YouTube | `.github/workflows/youtube.yml` uploads from `youtube/schedule_full.json` | 9:00 am, 12:00 pm, 6:00 pm |
-| X | `autopost/post.py` (pay-per-use X API, no links) | 11:00 am, 5:00 pm, 9:00 pm |
-| Threads | `autopost/post.py` | 12:15 pm, 6:00 pm, 9:45 pm |
-| Instagram | `autopost/post.py` | 12:30 pm, 6:45 pm, 10:00 pm |
-| Facebook | `autopost/post.py` | 1:00 pm, 6:30 pm, 9:30 pm |
-| TikTok | `autopost/post.py` hands each Short to Buffer 3 hours early | 1:30 pm, 8:00 pm, 11:00 pm |
-| LinkedIn (Adil Khan profile) | `autopost/post.py` hands each Short to Buffer 3 hours early | 8:30 am, 2:30 pm, 7:30 pm |
+| YouTube | `.github/workflows/youtube.yml` uploads from `youtube/schedule_full.json` | 5:00 pm, 10:00 pm |
+| X | `autopost/post.py` (pay-per-use X API, no links) | 11:00 am, 9:00 pm |
+| Threads | `autopost/post.py` | 12:15 pm, 8:45 pm |
+| Instagram | `autopost/post.py` | 6:00 pm, 9:30 pm |
+| Facebook | `autopost/post.py` | 1:00 pm, 8:30 pm |
+| TikTok | `autopost/post.py` hands each Short to Buffer 3 hours early | 8:00 pm, 11:00 pm |
+| LinkedIn (Adil Khan profile) | `autopost/post.py` hands each Short to Buffer 3 hours early | 3:00 pm, 7:30 pm |
 | Snapchat | posted by hand at profile.snapchat.com (no free API) | each day's 3 together, evening |
 
 - `.github/workflows/autopost.yml` runs every 10 minutes and posts whatever is due in `autopost/plan.csv`, using the captions in `autopost/captions.json`. Results go to `autopost/log.txt`.
