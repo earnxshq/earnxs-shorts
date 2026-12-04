@@ -446,6 +446,34 @@ def reupload_stuck(tok, row, old_vid, state):
     log(f"  Deleted stuck copy {old_vid}: HTTP {d.status_code}")
     return vid
 
+def sync_publish_times(tok, state, schedule):
+    """If a Short's date/time in schedule_full.json changed and it is still unpublished on YouTube,
+    move its YouTube publish time to match."""
+    now_utc = datetime.datetime.utcnow().strftime("%Y-%m-%dT%H:%M:%SZ")
+    by_row = {str(r['cap_row']): r for r in schedule}
+    changed = 0
+    for cap_row, info in state['uploads'].items():
+        row = by_row.get(cap_row)
+        if not row or not info.get('video_id'):
+            continue
+        want = local_to_utc(row['date'], row['time'])
+        have = info.get('published_at', '')
+        if want == have or have <= now_utc or want <= now_utc:
+            continue
+        body = {"id": info['video_id'], "status": {"privacyStatus": "private", "publishAt": want,
+                                                   "selfDeclaredMadeForKids": False}}
+        r = requests.put('https://www.googleapis.com/youtube/v3/videos?part=status',
+                         headers={'Authorization': f'Bearer {tok["access_token"]}', 'Content-Type': 'application/json'},
+                         data=json.dumps(body))
+        if r.status_code == 200:
+            info['published_at'] = want; changed += 1
+            log(f"  Moved '{info.get('title')}' to {row['date']} {row['time'][:5]} PKT")
+        else:
+            log(f"  Could not move '{info.get('title')}': {error_reason(r)}")
+    if changed:
+        log(f"Publish times updated for {changed} Shorts.")
+
+
 def main():
     with open(SCHEDULE_PATH) as f:
         schedule = json.load(f)
@@ -465,6 +493,12 @@ def main():
     except Exception as e:
         log(f"YOUTUBE LOGIN FAILED: Google refused the saved login ({e}). It needs reconnecting.")
         print("BATCH_STATUS: LOGIN_FAILED"); sys.exit(1)
+
+    try:
+        sync_publish_times(tok, state, schedule)
+        save_state(state)
+    except Exception as e:
+        log(f"Publish-time sync skipped: {e}")
 
     uploaded_this_run = 0
     uploaded_details = []  # [(cap_row, title, video_id)]
