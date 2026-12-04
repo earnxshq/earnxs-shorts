@@ -601,7 +601,8 @@
       "file": "Best09_What_Muhammad_Ali_Knew.mp4",
       "uploaded_at": "2026-12-04T09:02:25Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "6": {
       "video_id": "cTiccPrxuQc",
@@ -610,7 +611,8 @@
       "file": "Wolf11_No_Wolf_In_A_Circus.mp4",
       "uploaded_at": "2026-12-04T09:02:27Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "57": {
       "video_id": "6FRp0vovijs",
@@ -619,7 +621,8 @@
       "file": "Mind05_Facts_Not_Feelings.mp4",
       "uploaded_at": "2026-12-04T09:02:32Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "14": {
       "video_id": "1JOUZ2qxU10",
@@ -628,7 +631,8 @@
       "file": "Luck06_Picassos_One_Minute.mp4",
       "uploaded_at": "2026-12-04T09:02:34Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "22": {
       "video_id": "XtaLwAlTZho",
@@ -637,7 +641,8 @@
       "file": "Time06_The_Biggest_Mistake_A_Human_Makes.mp4",
       "uploaded_at": "2026-12-04T09:02:37Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "71": {
       "video_id": "8R1-Mlki7H4",
@@ -646,7 +651,8 @@
       "file": "NF07_Be_The_Gardener.mp4",
       "uploaded_at": "2026-12-04T09:02:39Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     }
   }
 }
