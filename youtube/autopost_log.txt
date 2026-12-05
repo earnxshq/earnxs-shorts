@@ -429,3 +429,7 @@
 [2026-12-05 13:48:30 PKT]   - 'React or Respond?' -> https://studio.youtube.com/video/qbJOmXTKjn8/edit
 [2026-12-05 13:48:30 PKT]   - '10 Ideas a Day' -> https://studio.youtube.com/video/Lwzr1iB9YdU/edit
 [2026-12-05 13:48:30 PKT]   - 'Are You a Sheepdog?' -> https://studio.youtube.com/video/TgEse73wJs4/edit
+[2026-12-06 01:45:34 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-06 01:45:34 PKT] Checking earlier uploads for stuck processing...
+[2026-12-06 01:45:34 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-06 01:45:34 PKT] Run complete. Uploaded 0 this run. 18 Shorts remain. stopped_early=False

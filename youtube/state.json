@@ -667,7 +667,8 @@
       "file": "Short07_Happiness_Is_A_By_Product.mp4",
       "uploaded_at": "2026-12-05T08:47:26Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "31": {
       "video_id": "s45XKsjIY3Y",
@@ -676,7 +677,8 @@
       "file": "Japan07_Kaizen.mp4",
       "uploaded_at": "2026-12-05T08:47:29Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "82": {
       "video_id": "pRdAs08QiQ0",
@@ -685,7 +687,8 @@
       "file": "Best10_Saying_It_Isnt_Enough.mp4",
       "uploaded_at": "2026-12-05T08:47:32Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "38": {
       "video_id": "qbJOmXTKjn8",
@@ -694,7 +697,8 @@
       "file": "Emotions05_React_Or_Respond.mp4",
       "uploaded_at": "2026-12-05T08:47:34Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "54": {
       "video_id": "Lwzr1iB9YdU",
@@ -703,7 +707,8 @@
       "file": "Genius03_10_Ideas_A_Day.mp4",
       "uploaded_at": "2026-12-05T08:47:38Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "7": {
       "video_id": "TgEse73wJs4",
@@ -712,7 +717,8 @@
       "file": "Wolf12_Are_You_A_Sheepdog.mp4",
       "uploaded_at": "2026-12-05T08:47:40Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     }
   }
 }
