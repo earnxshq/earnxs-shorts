@@ -304,3 +304,5 @@
 2026-12-05 12:16  threads: posted Luck05_Lucky_Or_Unlucky -> 18079634270467487
 2026-12-05 12:16  linkedin: posting Short05_A_Mans_Real_Happiness (slot 2026-12-05 15:00)
 2026-12-05 12:16  linkedin: posted Short05_A_Mans_Real_Happiness -> 6b13ba3d440ea314296e12a2 (Buffer, publishes 2026-12-05 15:00)
+2026-12-05 13:16  facebook: posting Wolf13_The_Lone_Wolf (slot 2026-12-05 13:00)
+2026-12-05 13:17  facebook: posted Wolf13_The_Lone_Wolf -> 2026836451620763
