@@ -5,6 +5,7 @@
     4,
     5,
     6,
+    7,
     9,
     10,
     11,
@@ -23,10 +24,12 @@
     28,
     29,
     30,
+    31,
     34,
     35,
     36,
     37,
+    38,
     40,
     41,
     42,
@@ -38,6 +41,7 @@
     50,
     52,
     53,
+    54,
     55,
     56,
     57,
@@ -47,6 +51,7 @@
     62,
     63,
     64,
+    65,
     68,
     69,
     70,
@@ -59,7 +64,8 @@
     78,
     79,
     80,
-    81
+    81,
+    82
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -653,6 +659,60 @@
       "thumbnail_set": true,
       "desc_version": 5,
       "processed_ok": true
+    },
+    "65": {
+      "video_id": "54QDSZvb96k",
+      "title": "Happiness Is a By-Product",
+      "published_at": "2026-12-22T12:00:00Z",
+      "file": "Short07_Happiness_Is_A_By_Product.mp4",
+      "uploaded_at": "2026-12-05T08:47:26Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "31": {
+      "video_id": "s45XKsjIY3Y",
+      "title": "Kaizen",
+      "published_at": "2026-12-21T17:00:00Z",
+      "file": "Japan07_Kaizen.mp4",
+      "uploaded_at": "2026-12-05T08:47:29Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "82": {
+      "video_id": "pRdAs08QiQ0",
+      "title": "Saying It Isn't Enough",
+      "published_at": "2026-12-22T17:00:00Z",
+      "file": "Best10_Saying_It_Isnt_Enough.mp4",
+      "uploaded_at": "2026-12-05T08:47:32Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "38": {
+      "video_id": "qbJOmXTKjn8",
+      "title": "React or Respond?",
+      "published_at": "2026-12-23T12:00:00Z",
+      "file": "Emotions05_React_Or_Respond.mp4",
+      "uploaded_at": "2026-12-05T08:47:34Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "54": {
+      "video_id": "Lwzr1iB9YdU",
+      "title": "10 Ideas a Day",
+      "published_at": "2026-12-24T12:00:00Z",
+      "file": "Genius03_10_Ideas_A_Day.mp4",
+      "uploaded_at": "2026-12-05T08:47:38Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "7": {
+      "video_id": "TgEse73wJs4",
+      "title": "Are You a Sheepdog?",
+      "published_at": "2026-12-23T17:00:00Z",
+      "file": "Wolf12_Are_You_A_Sheepdog.mp4",
+      "uploaded_at": "2026-12-05T08:47:40Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }

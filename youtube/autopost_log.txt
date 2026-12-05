@@ -395,3 +395,37 @@
 [2026-12-05 02:04:56 PKT] Checking earlier uploads for stuck processing...
 [2026-12-05 02:04:56 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-05 02:04:56 PKT] Run complete. Uploaded 0 this run. 24 Shorts remain. stopped_early=False
+[2026-12-05 13:47:23 PKT] Checking earlier uploads for stuck processing...
+[2026-12-05 13:47:24 PKT] Uploading cap_row=65 'Happiness Is a By-Product' from Short07_Happiness_Is_A_By_Product.mp4 -> 2026-12-22T12:00:00Z tags=['HappinessTrap', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-05 13:47:26 PKT]   OK -> video id 54QDSZvb96k
+[2026-12-05 13:47:27 PKT] Uploading cap_row=31 'Kaizen' from Japan07_Kaizen.mp4 -> 2026-12-21T17:00:00Z tags=['JapaneseWisdom', 'Japan', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-05 13:47:29 PKT]   OK -> video id s45XKsjIY3Y
+[2026-12-05 13:47:30 PKT] Uploading cap_row=82 'Saying It Isn't Enough' from Best10_Saying_It_Isnt_Enough.mp4 -> 2026-12-22T17:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-05 13:47:32 PKT]   OK -> video id pRdAs08QiQ0
+[2026-12-05 13:47:32 PKT] Uploading cap_row=38 'React or Respond?' from Emotions05_React_Or_Respond.mp4 -> 2026-12-23T12:00:00Z tags=['ControlYourEmotions', 'Emotions', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-05 13:47:34 PKT]   OK -> video id qbJOmXTKjn8
+[2026-12-05 13:47:35 PKT] Uploading cap_row=54 '10 Ideas a Day' from Genius03_10_Ideas_A_Day.mp4 -> 2026-12-24T12:00:00Z tags=['ThinkLikeAGenius', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-05 13:47:38 PKT]   OK -> video id Lwzr1iB9YdU
+[2026-12-05 13:47:38 PKT] Uploading cap_row=7 'Are You a Sheepdog?' from Wolf12_Are_You_A_Sheepdog.mp4 -> 2026-12-23T17:00:00Z tags=['WolfMindset', 'ThinkLikeaWolf', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-05 13:47:40 PKT]   OK -> video id TgEse73wJs4
+[2026-12-05 13:47:40 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-05 13:47:40 PKT]   Thumbnail pending for 'Happiness Is a By-Product' (54QDSZvb96k): processing status = 'processing', will retry next run
+[2026-12-05 13:47:40 PKT]   Thumbnail pending for 'Kaizen' (s45XKsjIY3Y): processing status = 'processing', will retry next run
+[2026-12-05 13:47:40 PKT]   Thumbnail pending for 'Saying It Isn't Enough' (pRdAs08QiQ0): processing status = 'processing', will retry next run
+[2026-12-05 13:47:40 PKT]   Thumbnail pending for 'React or Respond?' (qbJOmXTKjn8): processing status = 'processing', will retry next run
+[2026-12-05 13:47:40 PKT]   Thumbnail pending for '10 Ideas a Day' (Lwzr1iB9YdU): processing status = 'processing', will retry next run
+[2026-12-05 13:47:40 PKT]   Thumbnail pending for 'Are You a Sheepdog?' (TgEse73wJs4): processing status = 'processing', will retry next run
+[2026-12-05 13:48:13 PKT]   Thumbnail set for 'Happiness Is a By-Product' (54QDSZvb96k)
+[2026-12-05 13:48:18 PKT]   Thumbnail set for 'Kaizen' (s45XKsjIY3Y)
+[2026-12-05 13:48:22 PKT]   Thumbnail set for 'Saying It Isn't Enough' (pRdAs08QiQ0)
+[2026-12-05 13:48:25 PKT]   Thumbnail set for 'React or Respond?' (qbJOmXTKjn8)
+[2026-12-05 13:48:28 PKT]   Thumbnail set for '10 Ideas a Day' (Lwzr1iB9YdU)
+[2026-12-05 13:48:30 PKT]   Thumbnail set for 'Are You a Sheepdog?' (TgEse73wJs4)
+[2026-12-05 13:48:30 PKT] Run complete. Uploaded 6 this run. 18 Shorts remain. stopped_early=False
+[2026-12-05 13:48:30 PKT] Summary of this run's uploads:
+[2026-12-05 13:48:30 PKT]   - 'Happiness Is a By-Product' -> https://studio.youtube.com/video/54QDSZvb96k/edit
+[2026-12-05 13:48:30 PKT]   - 'Kaizen' -> https://studio.youtube.com/video/s45XKsjIY3Y/edit
+[2026-12-05 13:48:30 PKT]   - 'Saying It Isn't Enough' -> https://studio.youtube.com/video/pRdAs08QiQ0/edit
+[2026-12-05 13:48:30 PKT]   - 'React or Respond?' -> https://studio.youtube.com/video/qbJOmXTKjn8/edit
+[2026-12-05 13:48:30 PKT]   - '10 Ideas a Day' -> https://studio.youtube.com/video/Lwzr1iB9YdU/edit
+[2026-12-05 13:48:30 PKT]   - 'Are You a Sheepdog?' -> https://studio.youtube.com/video/TgEse73wJs4/edit
