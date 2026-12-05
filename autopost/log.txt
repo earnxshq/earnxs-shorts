@@ -310,3 +310,5 @@
 2026-12-05 17:08  tiktok: posted Mind08_Start_From_The_End -> 6b13fed324addd1d949d3291 (Buffer, publishes 2026-12-05 20:00)
 2026-12-05 17:08  linkedin: posting Wolf06_The_5_Lashes_Story (slot 2026-12-05 19:30)
 2026-12-05 17:08  linkedin: posted Wolf06_The_5_Lashes_Story -> 6b13fed424addd1d949d330f (Buffer, publishes 2026-12-05 19:30)
+2026-12-05 18:12  instagram: posting Emotions04_Jealousy_Can_Make_You_Rich (slot 2026-12-05 18:00)
+2026-12-05 18:13  instagram: posted Emotions04_Jealousy_Can_Make_You_Rich -> 18059883026603741
