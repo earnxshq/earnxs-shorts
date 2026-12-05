@@ -314,3 +314,9 @@
 2026-12-05 18:13  instagram: posted Emotions04_Jealousy_Can_Make_You_Rich -> 18059883026603741
 2026-12-05 20:09  tiktok: posting Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich (slot 2026-12-05 23:00)
 2026-12-05 20:10  tiktok: posted Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich -> 6b142948d6128a66acb60e20 (Buffer, publishes 2026-12-05 23:00)
+2026-12-05 20:56  facebook: posting Time08_The_Ceo_Who_Cleans_His_Own_Office (slot 2026-12-05 20:30)
+2026-12-05 20:57  facebook: posted Time08_The_Ceo_Who_Cleans_His_Own_Office -> 4469269569956775
+2026-12-05 20:57  threads: posting Best08_Only_Two_Options (slot 2026-12-05 20:45)
+2026-12-05 20:57  threads: posted Best08_Only_Two_Options -> 18139922755656100
+2026-12-05 21:00  x: posting Genius03_10_Ideas_A_Day (slot 2026-12-05 21:00)
+2026-12-05 21:00  x: posted Genius03_10_Ideas_A_Day -> 2129244458340462683
