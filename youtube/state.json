@@ -733,7 +733,8 @@
       "file": "Luck07_Why_Lottery_Winners_Die_Poor.mp4",
       "uploaded_at": "2026-12-06T08:46:52Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "83": {
       "video_id": "EjsttIn3gGo",
@@ -742,7 +743,8 @@
       "file": "Best11_The_Greatest_Dont_Need_Motivation.mp4",
       "uploaded_at": "2026-12-06T08:46:57Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "23": {
       "video_id": "Ts-Byg9oXAg",
@@ -751,7 +753,8 @@
       "file": "Time07_If_I_Gave_You_A_Treasure_Map.mp4",
       "uploaded_at": "2026-12-06T08:47:01Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "32": {
       "video_id": "jP-R5fdNPhI",
@@ -760,7 +763,8 @@
       "file": "Japan08_Why_They_Push_Their_Chairs_In.mp4",
       "uploaded_at": "2026-12-06T08:47:07Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "43": {
       "video_id": "gAYtR-gxpJM",
@@ -769,7 +773,8 @@
       "file": "Value04_Why_The_Groom_Waits_Outside.mp4",
       "uploaded_at": "2026-12-06T08:47:10Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     },
     "66": {
       "video_id": "bKGIfZ5JvXY",
@@ -778,7 +783,8 @@
       "file": "Short08_Dont_Let_Your_Mood_Decide.mp4",
       "uploaded_at": "2026-12-06T08:47:14Z",
       "thumbnail_set": true,
-      "desc_version": 5
+      "desc_version": 5,
+      "processed_ok": true
     }
   }
 }

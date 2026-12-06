@@ -467,3 +467,7 @@
 [2026-12-06 13:48:02 PKT]   - 'Why They Push Their Chairs In' -> https://studio.youtube.com/video/jP-R5fdNPhI/edit
 [2026-12-06 13:48:02 PKT]   - 'Why the Groom Waits Outside' -> https://studio.youtube.com/video/gAYtR-gxpJM/edit
 [2026-12-06 13:48:02 PKT]   - 'Don't Let Your Mood Decide' -> https://studio.youtube.com/video/bKGIfZ5JvXY/edit
+[2026-12-07 01:42:45 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-07 01:42:45 PKT] Checking earlier uploads for stuck processing...
+[2026-12-07 01:42:46 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-07 01:42:46 PKT] Run complete. Uploaded 0 this run. 12 Shorts remain. stopped_early=False
