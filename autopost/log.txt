@@ -334,3 +334,5 @@
 2026-12-06 16:37  linkedin: posted Luck05_Lucky_Or_Unlucky -> 6b1548ed917a597febb7ab20 (Buffer, publishes 2026-12-06 19:30)
 2026-12-06 17:31  tiktok: posting Time08_The_Ceo_Who_Cleans_His_Own_Office (slot 2026-12-06 20:00)
 2026-12-06 17:31  tiktok: posted Time08_The_Ceo_Who_Cleans_His_Own_Office -> 6b1555888f3fff7d72f00c3d (Buffer, publishes 2026-12-06 20:00)
+2026-12-06 18:42  instagram: posting Value03_Nobody_Waters_A_Dry_Tree (slot 2026-12-06 18:00)
+2026-12-06 18:43  instagram: posted Value03_Nobody_Waters_A_Dry_Tree -> 17947657635368954
