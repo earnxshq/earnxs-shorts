@@ -328,3 +328,5 @@
 2026-12-06 13:00  threads: posted Emotions04_Jealousy_Can_Make_You_Rich -> 17976498363181179
 2026-12-06 13:00  linkedin: posting NF03_The_Petrol_Thief (slot 2026-12-06 15:00)
 2026-12-06 13:00  linkedin: posted NF03_The_Petrol_Thief -> 6b15163ab4760ec00e5a7159 (Buffer, publishes 2026-12-06 15:00)
+2026-12-06 13:51  facebook: posting Japan09_A_3_Month_Job_In_15_Days (slot 2026-12-06 13:00)
+2026-12-06 13:51  facebook: posted Japan09_A_3_Month_Job_In_15_Days -> 1804616313927574
