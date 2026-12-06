@@ -12,12 +12,14 @@
     12,
     13,
     14,
+    15,
     17,
     18,
     19,
     20,
     21,
     22,
+    23,
     25,
     26,
     27,
@@ -25,6 +27,7 @@
     29,
     30,
     31,
+    32,
     34,
     35,
     36,
@@ -33,6 +36,7 @@
     40,
     41,
     42,
+    43,
     44,
     45,
     46,
@@ -52,6 +56,7 @@
     63,
     64,
     65,
+    66,
     68,
     69,
     70,
@@ -65,7 +70,8 @@
     79,
     80,
     81,
-    82
+    82,
+    83
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -719,6 +725,60 @@
       "thumbnail_set": true,
       "desc_version": 5,
       "processed_ok": true
+    },
+    "15": {
+      "video_id": "0Izsoo3hliw",
+      "title": "Why Lottery Winners Die Poor",
+      "published_at": "2026-12-25T12:00:00Z",
+      "file": "Luck07_Why_Lottery_Winners_Die_Poor.mp4",
+      "uploaded_at": "2026-12-06T08:46:52Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "83": {
+      "video_id": "EjsttIn3gGo",
+      "title": "The Greatest Don't Need Motivation",
+      "published_at": "2026-12-24T17:00:00Z",
+      "file": "Best11_The_Greatest_Dont_Need_Motivation.mp4",
+      "uploaded_at": "2026-12-06T08:46:57Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "23": {
+      "video_id": "Ts-Byg9oXAg",
+      "title": "If I Gave You a Treasure Map",
+      "published_at": "2026-12-25T17:00:00Z",
+      "file": "Time07_If_I_Gave_You_A_Treasure_Map.mp4",
+      "uploaded_at": "2026-12-06T08:47:01Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "32": {
+      "video_id": "jP-R5fdNPhI",
+      "title": "Why They Push Their Chairs In",
+      "published_at": "2026-12-26T12:00:00Z",
+      "file": "Japan08_Why_They_Push_Their_Chairs_In.mp4",
+      "uploaded_at": "2026-12-06T08:47:07Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "43": {
+      "video_id": "gAYtR-gxpJM",
+      "title": "Why the Groom Waits Outside",
+      "published_at": "2026-12-27T12:00:00Z",
+      "file": "Value04_Why_The_Groom_Waits_Outside.mp4",
+      "uploaded_at": "2026-12-06T08:47:10Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "66": {
+      "video_id": "bKGIfZ5JvXY",
+      "title": "Don't Let Your Mood Decide",
+      "published_at": "2026-12-26T17:00:00Z",
+      "file": "Short08_Dont_Let_Your_Mood_Decide.mp4",
+      "uploaded_at": "2026-12-06T08:47:14Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }

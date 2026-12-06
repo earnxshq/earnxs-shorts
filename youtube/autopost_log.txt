@@ -433,3 +433,37 @@
 [2026-12-06 01:45:34 PKT] Checking earlier uploads for stuck processing...
 [2026-12-06 01:45:34 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-06 01:45:34 PKT] Run complete. Uploaded 0 this run. 18 Shorts remain. stopped_early=False
+[2026-12-06 13:46:49 PKT] Checking earlier uploads for stuck processing...
+[2026-12-06 13:46:50 PKT] Uploading cap_row=15 'Why Lottery Winners Die Poor' from Luck07_Why_Lottery_Winners_Die_Poor.mp4 -> 2026-12-25T12:00:00Z tags=['LuckOrHardWork', 'Luck', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-06 13:46:52 PKT]   OK -> video id 0Izsoo3hliw
+[2026-12-06 13:46:53 PKT] Uploading cap_row=83 'The Greatest Don't Need Motivation' from Best11_The_Greatest_Dont_Need_Motivation.mp4 -> 2026-12-24T17:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-06 13:46:57 PKT]   OK -> video id EjsttIn3gGo
+[2026-12-06 13:46:58 PKT] Uploading cap_row=23 'If I Gave You a Treasure Map' from Time07_If_I_Gave_You_A_Treasure_Map.mp4 -> 2026-12-25T17:00:00Z tags=['ValueOfTime', 'Time', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-06 13:47:01 PKT]   OK -> video id Ts-Byg9oXAg
+[2026-12-06 13:47:04 PKT] Uploading cap_row=32 'Why They Push Their Chairs In' from Japan08_Why_They_Push_Their_Chairs_In.mp4 -> 2026-12-26T12:00:00Z tags=['JapaneseWisdom', 'Japan', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-06 13:47:07 PKT]   OK -> video id jP-R5fdNPhI
+[2026-12-06 13:47:08 PKT] Uploading cap_row=43 'Why the Groom Waits Outside' from Value04_Why_The_Groom_Waits_Outside.mp4 -> 2026-12-27T12:00:00Z tags=['PersonalValue', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-06 13:47:10 PKT]   OK -> video id gAYtR-gxpJM
+[2026-12-06 13:47:12 PKT] Uploading cap_row=66 'Don't Let Your Mood Decide' from Short08_Dont_Let_Your_Mood_Decide.mp4 -> 2026-12-26T17:00:00Z tags=['HappinessTrap', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-06 13:47:14 PKT]   OK -> video id bKGIfZ5JvXY
+[2026-12-06 13:47:14 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-06 13:47:14 PKT]   Thumbnail pending for 'Why Lottery Winners Die Poor' (0Izsoo3hliw): processing status = 'processing', will retry next run
+[2026-12-06 13:47:14 PKT]   Thumbnail pending for 'The Greatest Don't Need Motivation' (EjsttIn3gGo): processing status = 'processing', will retry next run
+[2026-12-06 13:47:14 PKT]   Thumbnail pending for 'If I Gave You a Treasure Map' (Ts-Byg9oXAg): processing status = 'processing', will retry next run
+[2026-12-06 13:47:14 PKT]   Thumbnail pending for 'Why They Push Their Chairs In' (jP-R5fdNPhI): processing status = 'processing', will retry next run
+[2026-12-06 13:47:14 PKT]   Thumbnail pending for 'Why the Groom Waits Outside' (gAYtR-gxpJM): processing status = 'processing', will retry next run
+[2026-12-06 13:47:14 PKT]   Thumbnail pending for 'Don't Let Your Mood Decide' (bKGIfZ5JvXY): processing status = 'processing', will retry next run
+[2026-12-06 13:47:48 PKT]   Thumbnail set for 'Why Lottery Winners Die Poor' (0Izsoo3hliw)
+[2026-12-06 13:47:51 PKT]   Thumbnail set for 'The Greatest Don't Need Motivation' (EjsttIn3gGo)
+[2026-12-06 13:47:54 PKT]   Thumbnail set for 'If I Gave You a Treasure Map' (Ts-Byg9oXAg)
+[2026-12-06 13:47:57 PKT]   Thumbnail set for 'Why They Push Their Chairs In' (jP-R5fdNPhI)
+[2026-12-06 13:47:59 PKT]   Thumbnail set for 'Why the Groom Waits Outside' (gAYtR-gxpJM)
+[2026-12-06 13:48:02 PKT]   Thumbnail set for 'Don't Let Your Mood Decide' (bKGIfZ5JvXY)
+[2026-12-06 13:48:02 PKT] Run complete. Uploaded 6 this run. 12 Shorts remain. stopped_early=False
+[2026-12-06 13:48:02 PKT] Summary of this run's uploads:
+[2026-12-06 13:48:02 PKT]   - 'Why Lottery Winners Die Poor' -> https://studio.youtube.com/video/0Izsoo3hliw/edit
+[2026-12-06 13:48:02 PKT]   - 'The Greatest Don't Need Motivation' -> https://studio.youtube.com/video/EjsttIn3gGo/edit
+[2026-12-06 13:48:02 PKT]   - 'If I Gave You a Treasure Map' -> https://studio.youtube.com/video/Ts-Byg9oXAg/edit
+[2026-12-06 13:48:02 PKT]   - 'Why They Push Their Chairs In' -> https://studio.youtube.com/video/jP-R5fdNPhI/edit
+[2026-12-06 13:48:02 PKT]   - 'Why the Groom Waits Outside' -> https://studio.youtube.com/video/gAYtR-gxpJM/edit
+[2026-12-06 13:48:02 PKT]   - 'Don't Let Your Mood Decide' -> https://studio.youtube.com/video/bKGIfZ5JvXY/edit
