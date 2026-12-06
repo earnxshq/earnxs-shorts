@@ -324,3 +324,7 @@
 2026-12-05 21:46  instagram: posted Short06_Sad_Work_Harder -> 18141891823653616
 2026-12-06 11:00  x: posting Best11_The_Greatest_Dont_Need_Motivation (slot 2026-12-06 11:00)
 2026-12-06 11:00  x: posted Best11_The_Greatest_Dont_Need_Motivation -> 2129455855997194570
+2026-12-06 12:59  threads: posting Emotions04_Jealousy_Can_Make_You_Rich (slot 2026-12-06 12:15)
+2026-12-06 13:00  threads: posted Emotions04_Jealousy_Can_Make_You_Rich -> 17976498363181179
+2026-12-06 13:00  linkedin: posting NF03_The_Petrol_Thief (slot 2026-12-06 15:00)
+2026-12-06 13:00  linkedin: posted NF03_The_Petrol_Thief -> 6b15163ab4760ec00e5a7159 (Buffer, publishes 2026-12-06 15:00)
