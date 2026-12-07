@@ -505,3 +505,7 @@
 [2026-12-07 14:27:38 PKT]   - 'Start From the End' -> https://studio.youtube.com/video/Ww1zv2-rC-k/edit
 [2026-12-07 14:27:38 PKT]   - 'Why Your Mind Won't Let You Get Rich' -> https://studio.youtube.com/video/kCoaHhmLS-k/edit
 [2026-12-07 14:27:38 PKT]   - 'Forgive for Yourself' -> https://studio.youtube.com/video/YuSD6PeE9i4/edit
+[2026-12-08 01:50:38 PKT] Daily cap reached (6 uploaded today UTC). No new uploads this call.
+[2026-12-08 01:50:38 PKT] Checking earlier uploads for stuck processing...
+[2026-12-08 01:50:38 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-08 01:50:38 PKT] Run complete. Uploaded 0 this run. 6 Shorts remain. stopped_early=False
