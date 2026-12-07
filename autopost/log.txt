@@ -354,3 +354,7 @@
 2026-12-07 12:15  threads: posted Value03_Nobody_Waters_A_Dry_Tree -> 17932520091186025
 2026-12-07 13:50  facebook: posting Short01_The_Happiness_Trap (slot 2026-12-07 13:00)
 2026-12-07 13:51  facebook: posted Short01_The_Happiness_Trap -> 28425874797085965
+2026-12-07 17:25  tiktok: posting Japan09_A_3_Month_Job_In_15_Days (slot 2026-12-07 20:00)
+2026-12-07 17:25  tiktok: posted Japan09_A_3_Month_Job_In_15_Days -> 6b16a5ca754e8a696a3ea529 (Buffer, publishes 2026-12-07 20:00)
+2026-12-07 17:25  linkedin: posting Emotions04_Jealousy_Can_Make_You_Rich (slot 2026-12-07 19:30)
+2026-12-07 17:25  linkedin: posted Emotions04_Jealousy_Can_Make_You_Rich -> 6b16a5cc5ff2ddc2b0240f0c (Buffer, publishes 2026-12-07 19:30)
