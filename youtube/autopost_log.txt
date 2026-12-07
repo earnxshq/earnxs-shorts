@@ -471,3 +471,37 @@
 [2026-12-07 01:42:45 PKT] Checking earlier uploads for stuck processing...
 [2026-12-07 01:42:46 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-07 01:42:46 PKT] Run complete. Uploaded 0 this run. 12 Shorts remain. stopped_early=False
+[2026-12-07 14:26:21 PKT] Checking earlier uploads for stuck processing...
+[2026-12-07 14:26:22 PKT] Uploading cap_row=47 'The Happiness Treadmill' from Media04_The_Happiness_Treadmill.mp4 -> 2026-12-28T12:00:00Z tags=['SocialMediaAddiction', 'Media', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-07 14:26:24 PKT]   OK -> video id u8RNs8WBzw8
+[2026-12-07 14:26:25 PKT] Uploading cap_row=84 'Your Personality Is Your Belief' from Best12_Your_Personality_Is_Your_Belief.mp4 -> 2026-12-27T17:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-07 14:26:28 PKT]   OK -> video id gbzhxU_eL1A
+[2026-12-07 14:26:29 PKT] Uploading cap_row=51 'He Sleeps 20 Hours' from King07_He_Sleeps_20_Hours.mp4 -> 2026-12-28T17:00:00Z tags=['LionMindset', 'BetheKing', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-07 14:26:32 PKT]   OK -> video id cdELCbVMbCA
+[2026-12-07 14:26:33 PKT] Uploading cap_row=58 'Start From the End' from Mind08_Start_From_The_End.mp4 -> 2026-12-29T12:00:00Z tags=['MindsetTips', '7MindsetTips', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-07 14:26:35 PKT]   OK -> video id Ww1zv2-rC-k
+[2026-12-07 14:26:36 PKT] Uploading cap_row=39 'Why Your Mind Won't Let You Get Rich' from Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich.mp4 -> 2026-12-30T12:00:00Z tags=['ControlYourEmotions', 'Emotions', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-07 14:26:38 PKT]   OK -> video id kCoaHhmLS-k
+[2026-12-07 14:26:39 PKT] Uploading cap_row=72 'Forgive for Yourself' from NF09_Forgive_For_Yourself.mp4 -> 2026-12-29T17:00:00Z tags=['StopForgiving', 'NeverForgive', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-07 14:26:42 PKT]   OK -> video id YuSD6PeE9i4
+[2026-12-07 14:26:42 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-07 14:26:42 PKT]   Thumbnail pending for 'The Happiness Treadmill' (u8RNs8WBzw8): processing status = 'processing', will retry next run
+[2026-12-07 14:26:42 PKT]   Thumbnail pending for 'Your Personality Is Your Belief' (gbzhxU_eL1A): processing status = 'processing', will retry next run
+[2026-12-07 14:26:42 PKT]   Thumbnail pending for 'He Sleeps 20 Hours' (cdELCbVMbCA): processing status = 'processing', will retry next run
+[2026-12-07 14:26:42 PKT]   Thumbnail pending for 'Start From the End' (Ww1zv2-rC-k): processing status = 'processing', will retry next run
+[2026-12-07 14:26:42 PKT]   Thumbnail pending for 'Why Your Mind Won't Let You Get Rich' (kCoaHhmLS-k): processing status = 'processing', will retry next run
+[2026-12-07 14:26:42 PKT]   Thumbnail pending for 'Forgive for Yourself' (YuSD6PeE9i4): processing status = 'processing', will retry next run
+[2026-12-07 14:27:14 PKT]   Thumbnail set for 'The Happiness Treadmill' (u8RNs8WBzw8)
+[2026-12-07 14:27:20 PKT]   Thumbnail set for 'Your Personality Is Your Belief' (gbzhxU_eL1A)
+[2026-12-07 14:27:25 PKT]   Thumbnail set for 'He Sleeps 20 Hours' (cdELCbVMbCA)
+[2026-12-07 14:27:31 PKT]   Thumbnail set for 'Start From the End' (Ww1zv2-rC-k)
+[2026-12-07 14:27:34 PKT]   Thumbnail set for 'Why Your Mind Won't Let You Get Rich' (kCoaHhmLS-k)
+[2026-12-07 14:27:38 PKT]   Thumbnail set for 'Forgive for Yourself' (YuSD6PeE9i4)
+[2026-12-07 14:27:38 PKT] Run complete. Uploaded 6 this run. 6 Shorts remain. stopped_early=False
+[2026-12-07 14:27:38 PKT] Summary of this run's uploads:
+[2026-12-07 14:27:38 PKT]   - 'The Happiness Treadmill' -> https://studio.youtube.com/video/u8RNs8WBzw8/edit
+[2026-12-07 14:27:38 PKT]   - 'Your Personality Is Your Belief' -> https://studio.youtube.com/video/gbzhxU_eL1A/edit
+[2026-12-07 14:27:38 PKT]   - 'He Sleeps 20 Hours' -> https://studio.youtube.com/video/cdELCbVMbCA/edit
+[2026-12-07 14:27:38 PKT]   - 'Start From the End' -> https://studio.youtube.com/video/Ww1zv2-rC-k/edit
+[2026-12-07 14:27:38 PKT]   - 'Why Your Mind Won't Let You Get Rich' -> https://studio.youtube.com/video/kCoaHhmLS-k/edit
+[2026-12-07 14:27:38 PKT]   - 'Forgive for Yourself' -> https://studio.youtube.com/video/YuSD6PeE9i4/edit

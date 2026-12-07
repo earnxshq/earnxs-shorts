@@ -33,6 +33,7 @@
     36,
     37,
     38,
+    39,
     40,
     41,
     42,
@@ -40,15 +41,18 @@
     44,
     45,
     46,
+    47,
     48,
     49,
     50,
+    51,
     52,
     53,
     54,
     55,
     56,
     57,
+    58,
     59,
     60,
     61,
@@ -61,6 +65,7 @@
     69,
     70,
     71,
+    72,
     73,
     74,
     75,
@@ -71,7 +76,8 @@
     80,
     81,
     82,
-    83
+    83,
+    84
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -785,6 +791,60 @@
       "thumbnail_set": true,
       "desc_version": 5,
       "processed_ok": true
+    },
+    "47": {
+      "video_id": "u8RNs8WBzw8",
+      "title": "The Happiness Treadmill",
+      "published_at": "2026-12-28T12:00:00Z",
+      "file": "Media04_The_Happiness_Treadmill.mp4",
+      "uploaded_at": "2026-12-07T09:26:24Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "84": {
+      "video_id": "gbzhxU_eL1A",
+      "title": "Your Personality Is Your Belief",
+      "published_at": "2026-12-27T17:00:00Z",
+      "file": "Best12_Your_Personality_Is_Your_Belief.mp4",
+      "uploaded_at": "2026-12-07T09:26:28Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "51": {
+      "video_id": "cdELCbVMbCA",
+      "title": "He Sleeps 20 Hours",
+      "published_at": "2026-12-28T17:00:00Z",
+      "file": "King07_He_Sleeps_20_Hours.mp4",
+      "uploaded_at": "2026-12-07T09:26:32Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "58": {
+      "video_id": "Ww1zv2-rC-k",
+      "title": "Start From the End",
+      "published_at": "2026-12-29T12:00:00Z",
+      "file": "Mind08_Start_From_The_End.mp4",
+      "uploaded_at": "2026-12-07T09:26:35Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "39": {
+      "video_id": "kCoaHhmLS-k",
+      "title": "Why Your Mind Won't Let You Get Rich",
+      "published_at": "2026-12-30T12:00:00Z",
+      "file": "Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich.mp4",
+      "uploaded_at": "2026-12-07T09:26:38Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "72": {
+      "video_id": "YuSD6PeE9i4",
+      "title": "Forgive for Yourself",
+      "published_at": "2026-12-29T17:00:00Z",
+      "file": "NF09_Forgive_For_Yourself.mp4",
+      "uploaded_at": "2026-12-07T09:26:42Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }
