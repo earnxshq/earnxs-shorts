@@ -368,3 +368,5 @@
 2026-12-07 20:58  tiktok: posted Best13_4_Ways_To_Practice_It -> 6b16d7b74eb18e4ff964fb0d (Buffer, publishes 2026-12-07 23:00)
 2026-12-07 21:00  x: posting Value04_Why_The_Groom_Waits_Outside (slot 2026-12-07 21:00)
 2026-12-07 21:00  x: posted Value04_Why_The_Groom_Waits_Outside -> 2129969242829123910
+2026-12-07 21:58  instagram: posting Mind05_Facts_Not_Feelings (slot 2026-12-07 21:30)
+2026-12-07 21:59  instagram: posted Mind05_Facts_Not_Feelings -> 17920376409490829
