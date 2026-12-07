@@ -348,3 +348,7 @@
 2026-12-06 21:30  instagram: posted King04_Win_Or_Die -> 17963354532012137
 2026-12-07 11:00  x: posting Japan08_Why_They_Push_Their_Chairs_In (slot 2026-12-07 11:00)
 2026-12-07 11:00  x: posted Japan08_Why_They_Push_Their_Chairs_In -> 2129818252960280898
+2026-12-07 12:00  linkedin: posting Time05_You_Only_Have_7_Years (slot 2026-12-07 15:00)
+2026-12-07 12:00  linkedin: posted Time05_You_Only_Have_7_Years -> 6b1659a9a5bed0ae3e479dfd (Buffer, publishes 2026-12-07 15:00)
+2026-12-07 12:15  threads: posting Value03_Nobody_Waters_A_Dry_Tree (slot 2026-12-07 12:15)
+2026-12-07 12:15  threads: posted Value03_Nobody_Waters_A_Dry_Tree -> 17932520091186025
