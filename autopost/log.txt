@@ -358,3 +358,5 @@
 2026-12-07 17:25  tiktok: posted Japan09_A_3_Month_Job_In_15_Days -> 6b16a5ca754e8a696a3ea529 (Buffer, publishes 2026-12-07 20:00)
 2026-12-07 17:25  linkedin: posting Emotions04_Jealousy_Can_Make_You_Rich (slot 2026-12-07 19:30)
 2026-12-07 17:25  linkedin: posted Emotions04_Jealousy_Can_Make_You_Rich -> 6b16a5cc5ff2ddc2b0240f0c (Buffer, publishes 2026-12-07 19:30)
+2026-12-07 18:52  instagram: posting Best09_What_Muhammad_Ali_Knew (slot 2026-12-07 18:00)
+2026-12-07 18:53  instagram: posted Best09_What_Muhammad_Ali_Knew -> 18138090464503057
