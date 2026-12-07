@@ -352,3 +352,5 @@
 2026-12-07 12:00  linkedin: posted Time05_You_Only_Have_7_Years -> 6b1659a9a5bed0ae3e479dfd (Buffer, publishes 2026-12-07 15:00)
 2026-12-07 12:15  threads: posting Value03_Nobody_Waters_A_Dry_Tree (slot 2026-12-07 12:15)
 2026-12-07 12:15  threads: posted Value03_Nobody_Waters_A_Dry_Tree -> 17932520091186025
+2026-12-07 13:50  facebook: posting Short01_The_Happiness_Trap (slot 2026-12-07 13:00)
+2026-12-07 13:51  facebook: posted Short01_The_Happiness_Trap -> 28425874797085965
