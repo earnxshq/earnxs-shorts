@@ -12,9 +12,9 @@ Privacy policy: [PRIVACY.md](PRIVACY.md)
 | YouTube | `.github/workflows/youtube.yml` uploads from `youtube/schedule_full.json` | 5:00 pm, 10:00 pm |
 | X | `autopost/post.py` (pay-per-use X API, no links) | 11:00 am, 9:00 pm |
 | Threads | `autopost/post.py` | 12:15 pm, 8:45 pm |
-| Instagram | `autopost/post.py` | 6:00 pm, 9:30 pm |
-| Facebook | `autopost/post.py` | 1:00 pm, 8:30 pm |
-| TikTok | `autopost/post.py` hands each Short to Buffer 3 hours early | 8:00 pm, 11:00 pm |
+| Instagram | `autopost/post.py` | Mon–Thu 1:00 pm, 8:00 pm; Fri 3:00 pm, 9:30 pm; Sat–Sun 2:00 pm, 9:30 pm |
+| Facebook | `autopost/post.py` | Mon–Thu 1:00 pm, 8:30 pm; Fri 3:00 pm, 9:30 pm; Sat 1:00 pm, 9:00 pm; Sun 12:00 pm, 8:30 pm |
+| TikTok | `autopost/post.py` hands each Short to Buffer 3 hours early | 3:00 pm, 9:00 pm |
 | LinkedIn (Adil Khan profile) | `autopost/post.py` hands each Short to Buffer 3 hours early | 3:00 pm, 7:30 pm |
 | Snapchat | posted by hand at profile.snapchat.com (no free API) | each day's 3 together, evening |
 
