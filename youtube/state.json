@@ -6,6 +6,7 @@
     5,
     6,
     7,
+    8,
     9,
     10,
     11,
@@ -13,6 +14,7 @@
     13,
     14,
     15,
+    16,
     17,
     18,
     19,
@@ -20,6 +22,7 @@
     21,
     22,
     23,
+    24,
     25,
     26,
     27,
@@ -28,6 +31,7 @@
     30,
     31,
     32,
+    33,
     34,
     35,
     36,
@@ -61,6 +65,7 @@
     64,
     65,
     66,
+    67,
     68,
     69,
     70,
@@ -77,7 +82,8 @@
     81,
     82,
     83,
-    84
+    84,
+    85
   ],
   "note": "cap_row values already uploaded: Day1 (manual: Mantra/Japan/Happiness Trap), Day2+3 (API: Luck/Time/Wolf/Emotions/NeverForgive/PersonalValue)",
   "uploads": {
@@ -851,6 +857,60 @@
       "thumbnail_set": true,
       "desc_version": 5,
       "processed_ok": true
+    },
+    "33": {
+      "video_id": "wqKVDDW6HrA",
+      "title": "A 3-Month Job in 15 Days",
+      "published_at": "2027-01-14T12:00:00Z",
+      "file": "Japan09_A_3_Month_Job_In_15_Days.mp4",
+      "uploaded_at": "2026-12-08T09:00:22Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "16": {
+      "video_id": "aZahmzsCkKo",
+      "title": "The Lizard in the Room",
+      "published_at": "2027-01-15T12:00:00Z",
+      "file": "Luck08_The_Lizard_In_The_Room.mp4",
+      "uploaded_at": "2026-12-08T09:00:26Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "85": {
+      "video_id": "PKYi1nEUK_o",
+      "title": "4 Ways to Practice It",
+      "published_at": "2027-01-16T12:00:00Z",
+      "file": "Best13_4_Ways_To_Practice_It.mp4",
+      "uploaded_at": "2026-12-08T09:00:29Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "67": {
+      "video_id": "LdkpVgRCMvA",
+      "title": "A Man's Duty",
+      "published_at": "2027-01-17T12:00:00Z",
+      "file": "Short09_A_Mans_Duty.mp4",
+      "uploaded_at": "2026-12-08T09:00:32Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "24": {
+      "video_id": "aT7Wt2nv_CM",
+      "title": "The CEO Who Cleans His Own Office",
+      "published_at": "2027-01-18T12:00:00Z",
+      "file": "Time08_The_Ceo_Who_Cleans_His_Own_Office.mp4",
+      "uploaded_at": "2026-12-08T09:00:36Z",
+      "thumbnail_set": true,
+      "desc_version": 5
+    },
+    "8": {
+      "video_id": "nxopN3qnCBI",
+      "title": "The Lone Wolf",
+      "published_at": "2027-01-19T12:00:00Z",
+      "file": "Wolf13_The_Lone_Wolf.mp4",
+      "uploaded_at": "2026-12-08T09:00:41Z",
+      "thumbnail_set": true,
+      "desc_version": 5
     }
   }
 }

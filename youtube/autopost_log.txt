@@ -509,3 +509,37 @@
 [2026-12-08 01:50:38 PKT] Checking earlier uploads for stuck processing...
 [2026-12-08 01:50:38 PKT] Checking for any uploads still needing their custom thumbnail set...
 [2026-12-08 01:50:38 PKT] Run complete. Uploaded 0 this run. 6 Shorts remain. stopped_early=False
+[2026-12-08 14:00:17 PKT] Checking earlier uploads for stuck processing...
+[2026-12-08 14:00:18 PKT] Uploading cap_row=33 'A 3-Month Job in 15 Days' from Japan09_A_3_Month_Job_In_15_Days.mp4 -> 2027-01-14T12:00:00Z tags=['JapaneseWisdom', 'Japan', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-08 14:00:22 PKT]   OK -> video id wqKVDDW6HrA
+[2026-12-08 14:00:23 PKT] Uploading cap_row=16 'The Lizard in the Room' from Luck08_The_Lizard_In_The_Room.mp4 -> 2027-01-15T12:00:00Z tags=['LuckOrHardWork', 'Luck', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-08 14:00:26 PKT]   OK -> video id aZahmzsCkKo
+[2026-12-08 14:00:27 PKT] Uploading cap_row=85 '4 Ways to Practice It' from Best13_4_Ways_To_Practice_It.mp4 -> 2027-01-16T12:00:00Z tags=['IAmTheBest', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-08 14:00:29 PKT]   OK -> video id PKYi1nEUK_o
+[2026-12-08 14:00:30 PKT] Uploading cap_row=67 'A Man's Duty' from Short09_A_Mans_Duty.mp4 -> 2027-01-17T12:00:00Z tags=['HappinessTrap', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-08 14:00:32 PKT]   OK -> video id LdkpVgRCMvA
+[2026-12-08 14:00:33 PKT] Uploading cap_row=24 'The CEO Who Cleans His Own Office' from Time08_The_Ceo_Who_Cleans_His_Own_Office.mp4 -> 2027-01-18T12:00:00Z tags=['ValueOfTime', 'Time', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-08 14:00:36 PKT]   OK -> video id aT7Wt2nv_CM
+[2026-12-08 14:00:38 PKT] Uploading cap_row=8 'The Lone Wolf' from Wolf13_The_Lone_Wolf.mp4 -> 2027-01-19T12:00:00Z tags=['WolfMindset', 'ThinkLikeaWolf', 'Shorts', 'Mindset', 'SuccessHabits', 'Motivation', 'EarnXS']
+[2026-12-08 14:00:41 PKT]   OK -> video id nxopN3qnCBI
+[2026-12-08 14:00:41 PKT] Checking for any uploads still needing their custom thumbnail set...
+[2026-12-08 14:00:42 PKT]   Thumbnail pending for 'A 3-Month Job in 15 Days' (wqKVDDW6HrA): processing status = 'processing', will retry next run
+[2026-12-08 14:00:42 PKT]   Thumbnail pending for 'The Lizard in the Room' (aZahmzsCkKo): processing status = 'processing', will retry next run
+[2026-12-08 14:00:42 PKT]   Thumbnail pending for '4 Ways to Practice It' (PKYi1nEUK_o): processing status = 'processing', will retry next run
+[2026-12-08 14:00:42 PKT]   Thumbnail pending for 'A Man's Duty' (LdkpVgRCMvA): processing status = 'processing', will retry next run
+[2026-12-08 14:00:42 PKT]   Thumbnail pending for 'The CEO Who Cleans His Own Office' (aT7Wt2nv_CM): processing status = 'processing', will retry next run
+[2026-12-08 14:00:42 PKT]   Thumbnail pending for 'The Lone Wolf' (nxopN3qnCBI): processing status = 'processing', will retry next run
+[2026-12-08 14:01:16 PKT]   Thumbnail set for 'A 3-Month Job in 15 Days' (wqKVDDW6HrA)
+[2026-12-08 14:01:20 PKT]   Thumbnail set for 'The Lizard in the Room' (aZahmzsCkKo)
+[2026-12-08 14:01:24 PKT]   Thumbnail set for '4 Ways to Practice It' (PKYi1nEUK_o)
+[2026-12-08 14:01:30 PKT]   Thumbnail set for 'A Man's Duty' (LdkpVgRCMvA)
+[2026-12-08 14:01:35 PKT]   Thumbnail set for 'The CEO Who Cleans His Own Office' (aT7Wt2nv_CM)
+[2026-12-08 14:01:38 PKT]   Thumbnail set for 'The Lone Wolf' (nxopN3qnCBI)
+[2026-12-08 14:01:38 PKT] Run complete. Uploaded 6 this run. 0 Shorts remain. stopped_early=False
+[2026-12-08 14:01:38 PKT] Summary of this run's uploads:
+[2026-12-08 14:01:38 PKT]   - 'A 3-Month Job in 15 Days' -> https://studio.youtube.com/video/wqKVDDW6HrA/edit
+[2026-12-08 14:01:38 PKT]   - 'The Lizard in the Room' -> https://studio.youtube.com/video/aZahmzsCkKo/edit
+[2026-12-08 14:01:38 PKT]   - '4 Ways to Practice It' -> https://studio.youtube.com/video/PKYi1nEUK_o/edit
+[2026-12-08 14:01:38 PKT]   - 'A Man's Duty' -> https://studio.youtube.com/video/LdkpVgRCMvA/edit
+[2026-12-08 14:01:38 PKT]   - 'The CEO Who Cleans His Own Office' -> https://studio.youtube.com/video/aT7Wt2nv_CM/edit
+[2026-12-08 14:01:38 PKT]   - 'The Lone Wolf' -> https://studio.youtube.com/video/nxopN3qnCBI/edit
