@@ -1,6 +1,6 @@
 name: EarnXS YouTube uploads
 # Uploads the next YouTube Shorts (max 6 a day, YouTube's free limit) with their publish times,
-# so YouTube releases them at 9 am / 12 pm / 6 pm Pakistan time. Runs on GitHub; the Mac can be off.
+# so YouTube releases them at 5 pm Pakistan time (12:00 UTC), 1 a day. Runs on GitHub; the Mac can be off.
 on:
   schedule:
     - cron: "5 8 * * *"     # 1:05 pm Pakistan time

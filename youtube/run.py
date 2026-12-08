@@ -38,10 +38,26 @@ def meaningful_words(words):
 def _repo_videos():
     return [f for f in os.listdir(REPO_ROOT) if f.lower().endswith('.mp4')] or json.load(open(os.path.join(HERE, 'videos.json')))
 
+# YouTube Shorts: 1 a day at 17:00 Pakistan time (12:00 UTC). Nothing new may be scheduled before this:
+MIN_PUBLISH_UTC = "2027-01-14T12:00:00Z"
+
+
 def fetch_video(name):
     """Download one Short from this repository's public copy to a temp file."""
     import tempfile
     name = os.path.basename(name)
+    stem, ext = os.path.splitext(name)
+    if not stem.endswith('_YT'):
+        yt_name = f"{stem}_YT{ext}"
+        if os.path.exists(os.path.join(REPO_ROOT, yt_name)):
+            name = yt_name
+        else:
+            try:
+                h = requests.head(f"{VIDEO_BASE}/{requests.utils.quote(yt_name)}", timeout=30, allow_redirects=True)
+                if h.status_code == 200:
+                    name = yt_name
+            except Exception:
+                pass
     local = os.path.join(REPO_ROOT, name)
     if os.path.exists(local):
         return local
@@ -279,6 +295,8 @@ def extract_cover_frame(file_path):
     # Preferred: the Short's own cover image in covers/ (some Shorts have no cover card in the video)
     try:
         stem = os.path.splitext(os.path.basename(file_path))[0]
+        if stem.endswith('_YT'):
+            stem = stem[:-3]
         r = requests.get(f"{VIDEO_BASE}/covers/{requests.utils.quote(stem)}.jpg", timeout=60)
         if r.status_code == 200 and len(r.content) > 10000:
             with open(out_path, 'wb') as fh:
@@ -481,7 +499,7 @@ def main():
     done = set(state['done_cap_rows'])
 
     pending = [r for r in schedule if r['cap_row'] not in done]
-    pending.sort(key=lambda r: (r['day'], r['time']))
+    pending.sort(key=lambda r: (r['date'], r['time']))
 
     if not pending:
         log("All 84 Shorts have been uploaded. Nothing to do.")
@@ -494,11 +512,8 @@ def main():
         log(f"YOUTUBE LOGIN FAILED: Google refused the saved login ({e}). It needs reconnecting.")
         print("BATCH_STATUS: LOGIN_FAILED"); sys.exit(1)
 
-    try:
-        sync_publish_times(tok, state, schedule)
-        save_state(state)
-    except Exception as e:
-        log(f"Publish-time sync skipped: {e}")
+    # Publish times of Shorts already uploaded are managed directly on YouTube (Dec 2026),
+    # so they are never re-synced from schedule_full.json. sync_publish_times() is kept but not called.
 
     uploaded_this_run = 0
     uploaded_details = []  # [(cap_row, title, video_id)]
@@ -541,6 +556,9 @@ def main():
         description = build_description(row)
         tags = build_tags(row)
         publish_at = local_to_utc(row['date'], row['time'])
+        if publish_at < MIN_PUBLISH_UTC:
+            log(f"SKIP cap_row={row['cap_row']} '{row['title']}': publish time {publish_at} is before {MIN_PUBLISH_UTC}")
+            continue
 
         log(f"Uploading cap_row={row['cap_row']} '{title}' from {os.path.basename(file_path)} -> {publish_at} tags={tags}")
 
