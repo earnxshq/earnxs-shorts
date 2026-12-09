@@ -410,3 +410,9 @@
 2026-12-09 17:02  linkedin: posted Best09_What_Muhammad_Ali_Knew -> 6b19434b73ef17ce773a8c92 (Buffer, publishes 2026-12-09 19:30)
 2026-12-09 18:41  tiktok: posting Wolf01_3_Types_Of_People (slot 2026-12-09 21:00)
 2026-12-09 18:41  tiktok: posted Wolf01_3_Types_Of_People -> 6b195a7b39b2f95cd67efaa4 (Buffer, publishes 2026-12-09 21:00)
+2026-12-09 20:25  instagram: posting Best10_Saying_It_Isnt_Enough (slot 2026-12-09 20:00)
+2026-12-09 20:27  instagram: posted Best10_Saying_It_Isnt_Enough -> 17887590627629481
+2026-12-09 20:30  facebook: posting Best02_Your_Price_Is_Your_Value (slot 2026-12-09 20:30)
+2026-12-09 20:30  facebook: posted Best02_Your_Price_Is_Your_Value -> 1161796076217305
+2026-12-09 20:45  threads: posting NF07_Be_The_Gardener (slot 2026-12-09 20:45)
+2026-12-09 20:45  threads: posted NF07_Be_The_Gardener -> 18222079780354761
