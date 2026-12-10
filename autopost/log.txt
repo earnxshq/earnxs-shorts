@@ -430,3 +430,5 @@
 2026-12-10 14:29  facebook: posted Media01_The_2_Hour_Phone_Test -> 1684735473286509
 2026-12-10 14:29  instagram: posting Emotions05_React_Or_Respond (slot 2026-12-10 13:00)
 2026-12-10 14:30  instagram: posted Emotions05_React_Or_Respond -> 18437264095145986
+2026-12-10 17:52  linkedin: posting Mind05_Facts_Not_Feelings (slot 2026-12-10 19:30)
+2026-12-10 17:52  linkedin: posted Mind05_Facts_Not_Feelings -> 6b1aa0924b3ea34360cbcdf5 (Buffer, publishes 2026-12-10 19:30)
