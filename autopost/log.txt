@@ -451,3 +451,7 @@
 2026-12-11 12:41  tiktok: posted Japan02_Ikigai -> 6b1ba9418bef3245b363b367 (Buffer, publishes 2026-12-11 15:00)
 2026-12-11 12:41  linkedin: posting Luck06_Picassos_One_Minute (slot 2026-12-11 15:00)
 2026-12-11 12:41  linkedin: posted Luck06_Picassos_One_Minute -> 6b1ba942623bb2854054c4f7 (Buffer, publishes 2026-12-11 15:00)
+2026-12-11 16:13  facebook: posting Mind02_Your_Mind_Is_A_Factory (slot 2026-12-11 15:00)
+2026-12-11 16:13  facebook: posted Mind02_Your_Mind_Is_A_Factory -> 1503569468310474
+2026-12-11 16:13  instagram: posting Genius03_10_Ideas_A_Day (slot 2026-12-11 15:00)
+2026-12-11 16:14  instagram: posted Genius03_10_Ideas_A_Day -> 17917846305588723
