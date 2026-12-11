@@ -445,3 +445,9 @@
 2026-12-10 21:33  x: posted Luck08_The_Lizard_In_The_Room -> 2131064847122977002
 2026-12-11 11:00  x: posting Time08_The_Ceo_Who_Cleans_His_Own_Office (slot 2026-12-11 11:00)
 2026-12-11 11:00  x: posted Time08_The_Ceo_Who_Cleans_His_Own_Office -> 2131267794545049971
+2026-12-11 12:41  threads: posting Best10_Saying_It_Isnt_Enough (slot 2026-12-11 12:15)
+2026-12-11 12:41  threads: posted Best10_Saying_It_Isnt_Enough -> 18141243397735285
+2026-12-11 12:41  tiktok: posting Japan02_Ikigai (slot 2026-12-11 15:00)
+2026-12-11 12:41  tiktok: posted Japan02_Ikigai -> 6b1ba9418bef3245b363b367 (Buffer, publishes 2026-12-11 15:00)
+2026-12-11 12:41  linkedin: posting Luck06_Picassos_One_Minute (slot 2026-12-11 15:00)
+2026-12-11 12:41  linkedin: posted Luck06_Picassos_One_Minute -> 6b1ba942623bb2854054c4f7 (Buffer, publishes 2026-12-11 15:00)
