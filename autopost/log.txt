@@ -475,3 +475,7 @@
 2026-12-12 12:16  tiktok: posted Media01_The_2_Hour_Phone_Test -> 6b1cf4b4669944ad5fbd2b34 (Buffer, publishes 2026-12-12 15:00)
 2026-12-12 12:16  linkedin: posting NF07_Be_The_Gardener (slot 2026-12-12 15:00)
 2026-12-12 12:16  linkedin: posted NF07_Be_The_Gardener -> 6b1cf4b5e4127730e1488853 (Buffer, publishes 2026-12-12 15:00)
+2026-12-12 13:57  facebook: posting Short02_Hard_Work_Isnt_Enough (slot 2026-12-12 13:00)
+2026-12-12 13:58  facebook: posted Short02_Hard_Work_Isnt_Enough -> 1748812480230905
+2026-12-12 14:00  instagram: posting Luck07_Why_Lottery_Winners_Die_Poor (slot 2026-12-12 14:00)
+2026-12-12 14:01  instagram: posted Luck07_Why_Lottery_Winners_Die_Poor -> 18505149769106220
