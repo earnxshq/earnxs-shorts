@@ -501,3 +501,5 @@
 2026-12-13 12:01  linkedin: posted Short07_Happiness_Is_A_By_Product -> 6b1e42b457640054285fac1b (Buffer, publishes 2026-12-13 15:00)
 2026-12-13 12:15  threads: posting Best11_The_Greatest_Dont_Need_Motivation (slot 2026-12-13 12:15)
 2026-12-13 12:15  threads: posted Best11_The_Greatest_Dont_Need_Motivation -> 18134343616880938
+2026-12-13 14:00  instagram: posting Japan08_Why_They_Push_Their_Chairs_In (slot 2026-12-13 14:00)
+2026-12-13 14:01  instagram: posted Japan08_Why_They_Push_Their_Chairs_In -> 18665436319013603
