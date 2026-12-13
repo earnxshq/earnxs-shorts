@@ -503,3 +503,5 @@
 2026-12-13 12:15  threads: posted Best11_The_Greatest_Dont_Need_Motivation -> 18134343616880938
 2026-12-13 14:00  instagram: posting Japan08_Why_They_Push_Their_Chairs_In (slot 2026-12-13 14:00)
 2026-12-13 14:01  instagram: posted Japan08_Why_They_Push_Their_Chairs_In -> 18665436319013603
+2026-12-13 16:41  linkedin: posting Best10_Saying_It_Isnt_Enough (slot 2026-12-13 19:30)
+2026-12-13 16:41  linkedin: posted Best10_Saying_It_Isnt_Enough -> 6b1e84514e5641fbccbaf649 (Buffer, publishes 2026-12-13 19:30)
