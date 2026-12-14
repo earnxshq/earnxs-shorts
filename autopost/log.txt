@@ -527,3 +527,5 @@
 2026-12-14 15:25  facebook: posted Wolf02_What_A_Crow_Taught_Us -> 2473028356775033
 2026-12-14 15:25  instagram: posting Value04_Why_The_Groom_Waits_Outside (slot 2026-12-14 13:00)
 2026-12-14 15:26  instagram: posted Value04_Why_The_Groom_Waits_Outside -> 17877740394640107
+2026-12-14 17:13  linkedin: posting Wolf12_Are_You_A_Sheepdog (slot 2026-12-14 19:30)
+2026-12-14 17:13  linkedin: posted Wolf12_Are_You_A_Sheepdog -> 6b1fdd7b5f00679c214cb074 (Buffer, publishes 2026-12-14 19:30)
