@@ -225,7 +225,19 @@ def post_threads(stem, cap):
             raise ApiError(f"Threads processing {s.get('status')}: {s.get('error_message')}")
     else:
         raise ApiError("Threads processing took too long")
-    return http("POST", f"{THREADS}/{THREADS_ID}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
+    pid = http("POST", f"{THREADS}/{THREADS_ID}/threads_publish", {"creation_id": cid, "access_token": tok})["id"]
+    if cap.get("threads_reply"):          # link test: some posts carry the YouTube link in a reply under the post
+        for attempt in range(3):
+            try:
+                time.sleep(20)
+                r = http("POST", f"{THREADS}/{THREADS_ID}/threads",
+                         {"media_type": "TEXT", "text": cap["threads_reply"], "reply_to_id": pid, "access_token": tok})
+                http("POST", f"{THREADS}/{THREADS_ID}/threads_publish", {"creation_id": r["id"], "access_token": tok})
+                log(f"threads: link reply added under {stem}")
+                break
+            except Exception as e:      # the post itself is already live; never fail it over the reply
+                log(f"threads: link reply attempt {attempt + 1} failed for {stem}: {e}")
+    return pid
 
 
 POSTERS = {"facebook": post_facebook, "instagram": post_instagram, "threads": post_threads}
