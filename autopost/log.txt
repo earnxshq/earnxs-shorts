@@ -575,3 +575,5 @@
 2026-12-16 13:01  facebook: posted Japan03_Repaired_With_Gold -> 1144503301622502
 2026-12-16 13:01  instagram: posting Mind08_Start_From_The_End (slot 2026-12-16 13:00)
 2026-12-16 13:01  instagram: posted Mind08_Start_From_The_End -> 18080900921478008
+2026-12-16 17:09  linkedin: posting Time07_If_I_Gave_You_A_Treasure_Map (slot 2026-12-16 19:30)
+2026-12-16 17:10  linkedin: posted Time07_If_I_Gave_You_A_Treasure_Map -> 6b227f982bd395c6dfb5c905 (Buffer, publishes 2026-12-16 19:30)
