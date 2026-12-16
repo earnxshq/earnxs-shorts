@@ -579,3 +579,5 @@
 2026-12-16 17:10  linkedin: posted Time07_If_I_Gave_You_A_Treasure_Map -> 6b227f982bd395c6dfb5c905 (Buffer, publishes 2026-12-16 19:30)
 2026-12-16 18:03  tiktok: posting NF02_Break_Your_Rules_Lose (slot 2026-12-16 21:00)
 2026-12-16 18:03  tiktok: posted NF02_Break_Your_Rules_Lose -> 6b228c23323ba08067cf7439 (Buffer, publishes 2026-12-16 21:00)
+2026-12-16 20:00  instagram: posting NF09_Forgive_For_Yourself (slot 2026-12-16 20:00)
+2026-12-16 20:01  instagram: posted NF09_Forgive_For_Yourself -> 18174542827476007
