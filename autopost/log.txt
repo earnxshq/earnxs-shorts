@@ -581,3 +581,8 @@
 2026-12-16 18:03  tiktok: posted NF02_Break_Your_Rules_Lose -> 6b228c23323ba08067cf7439 (Buffer, publishes 2026-12-16 21:00)
 2026-12-16 20:00  instagram: posting NF09_Forgive_For_Yourself (slot 2026-12-16 20:00)
 2026-12-16 20:01  instagram: posted NF09_Forgive_For_Yourself -> 18174542827476007
+2026-12-16 20:30  facebook: posting Short03_Theyre_Flattering_You (slot 2026-12-16 20:30)
+2026-12-16 20:30  facebook: posted Short03_Theyre_Flattering_You -> 2217259142560984
+2026-12-16 20:45  threads: posting Media04_The_Happiness_Treadmill (slot 2026-12-16 20:45)
+2026-12-16 20:46  threads: link reply added under Media04_The_Happiness_Treadmill
+2026-12-16 20:46  threads: posted Media04_The_Happiness_Treadmill -> 18126466754060065
