@@ -631,3 +631,10 @@
 2026-12-18 16:34  linkedin: posted Best12_Your_Personality_Is_Your_Belief -> 6b251a3f18f908a548cd8f77 (Buffer, publishes 2026-12-18 19:30)
 2026-12-18 18:14  tiktok: posting Short03_Theyre_Flattering_You (slot 2026-12-18 21:00)
 2026-12-18 18:14  tiktok: posted Short03_Theyre_Flattering_You -> 6b2531b13eb12fc3b6f47100 (Buffer, publishes 2026-12-18 21:00)
+2026-12-18 20:45  threads: posting Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich (slot 2026-12-18 20:45)
+2026-12-18 20:46  threads: link reply attempt 1 failed for Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939136789224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AppEKynFmAG7d4AR1fAp6ai"}}
+2026-12-18 20:46  threads: link reply attempt 2 failed for Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939136861224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AFOU8kvKlsiIPYec1JOVi5I"}}
+2026-12-18 20:47  threads: link reply attempt 3 failed for Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939136936224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AP3ir9IsoK0kFIIDmuWi1fR"}}
+2026-12-18 20:47  threads: posted Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich -> 18139717406499352
+2026-12-18 21:00  x: posting King01_Why_Is_The_Lion_King (slot 2026-12-18 21:00)
+2026-12-18 21:00  x: posted King01_Why_Is_The_Lion_King -> 2133955512739721513
