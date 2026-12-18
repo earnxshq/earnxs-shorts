@@ -629,3 +629,5 @@
 2026-12-18 15:13  instagram: posted Luck08_The_Lizard_In_The_Room -> 18111848339200234
 2026-12-18 16:34  linkedin: posting Best12_Your_Personality_Is_Your_Belief (slot 2026-12-18 19:30)
 2026-12-18 16:34  linkedin: posted Best12_Your_Personality_Is_Your_Belief -> 6b251a3f18f908a548cd8f77 (Buffer, publishes 2026-12-18 19:30)
+2026-12-18 18:14  tiktok: posting Short03_Theyre_Flattering_You (slot 2026-12-18 21:00)
+2026-12-18 18:14  tiktok: posted Short03_Theyre_Flattering_You -> 6b2531b13eb12fc3b6f47100 (Buffer, publishes 2026-12-18 21:00)
