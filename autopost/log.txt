@@ -650,3 +650,5 @@
 2026-12-19 12:16  tiktok: posted Time03_The_Man_Who_Was_Already_Relaxing -> 6b262f53d0c4ec9f2a43869c (Buffer, publishes 2026-12-19 15:00)
 2026-12-19 12:16  linkedin: posting Media04_The_Happiness_Treadmill (slot 2026-12-19 15:00)
 2026-12-19 12:16  linkedin: posted Media04_The_Happiness_Treadmill -> 6b262f544d1fecd24a92757f (Buffer, publishes 2026-12-19 15:00)
+2026-12-19 13:00  facebook: posting Wolf03_Herd_Mentality (slot 2026-12-19 13:00)
+2026-12-19 13:00  facebook: posted Wolf03_Herd_Mentality -> 1815025413124339
