@@ -667,3 +667,5 @@
 2026-12-19 21:00  facebook: posted Value02_Heart_Or_Kidney -> 1736600878106839
 2026-12-19 21:00  x: posting Japan02_Ikigai (slot 2026-12-19 21:00)
 2026-12-19 21:00  x: posted Japan02_Ikigai -> 2134318077273645377
+2026-12-19 21:41  instagram: posting Short09_A_Mans_Duty (slot 2026-12-19 21:30)
+2026-12-19 21:42  instagram: posted Short09_A_Mans_Duty -> 17958795078300947
