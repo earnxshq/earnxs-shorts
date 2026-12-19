@@ -652,3 +652,5 @@
 2026-12-19 12:16  linkedin: posted Media04_The_Happiness_Treadmill -> 6b262f544d1fecd24a92757f (Buffer, publishes 2026-12-19 15:00)
 2026-12-19 13:00  facebook: posting Wolf03_Herd_Mentality (slot 2026-12-19 13:00)
 2026-12-19 13:00  facebook: posted Wolf03_Herd_Mentality -> 1815025413124339
+2026-12-19 14:14  instagram: posting Japan09_A_3_Month_Job_In_15_Days (slot 2026-12-19 14:00)
+2026-12-19 14:15  instagram: posted Japan09_A_3_Month_Job_In_15_Days -> 18178688713393424
