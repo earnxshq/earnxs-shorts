@@ -658,3 +658,12 @@
 2026-12-19 16:56  linkedin: posted King07_He_Sleeps_20_Hours -> 6b267102b69b913abbc2ff8f (Buffer, publishes 2026-12-19 19:30)
 2026-12-19 18:21  tiktok: posting Media02_500_Friends_No_One_To_Call (slot 2026-12-19 21:00)
 2026-12-19 18:21  tiktok: posted Media02_500_Friends_No_One_To_Call -> 6b2684c731210491e346fa26 (Buffer, publishes 2026-12-19 21:00)
+2026-12-19 20:45  threads: posting Luck08_The_Lizard_In_The_Room (slot 2026-12-19 20:45)
+2026-12-19 20:46  threads: link reply attempt 1 failed for Luck08_The_Lizard_In_The_Room: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939354934224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"ATM5evJDs8VrW7SAUj8aD0T"}}
+2026-12-19 20:46  threads: link reply attempt 2 failed for Luck08_The_Lizard_In_The_Room: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939355003224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"A4noD5ZgJomLlV6WjsoaOFH"}}
+2026-12-19 20:46  threads: link reply attempt 3 failed for Luck08_The_Lizard_In_The_Room: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939355024224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"Aqsb3UIgLsbkpuCSazUz4Rz"}}
+2026-12-19 20:46  threads: posted Luck08_The_Lizard_In_The_Room -> 17960485335312871
+2026-12-19 21:00  facebook: posting Value02_Heart_Or_Kidney (slot 2026-12-19 21:00)
+2026-12-19 21:00  facebook: posted Value02_Heart_Or_Kidney -> 1736600878106839
+2026-12-19 21:00  x: posting Japan02_Ikigai (slot 2026-12-19 21:00)
+2026-12-19 21:00  x: posted Japan02_Ikigai -> 2134318077273645377
