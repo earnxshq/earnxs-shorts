@@ -679,3 +679,5 @@
 2026-12-20 12:00  linkedin: posted Mind08_Start_From_The_End -> 6b277d22c7a6e541bd1883cb (Buffer, publishes 2026-12-20 15:00)
 2026-12-20 12:15  threads: posting Time08_The_Ceo_Who_Cleans_His_Own_Office (slot 2026-12-20 12:15)
 2026-12-20 12:15  threads: posted Time08_The_Ceo_Who_Cleans_His_Own_Office -> 18651006280061720
+2026-12-20 14:07  instagram: posting Best13_4_Ways_To_Practice_It (slot 2026-12-20 14:00)
+2026-12-20 14:09  instagram: posted Best13_4_Ways_To_Practice_It -> 18127790203936296
