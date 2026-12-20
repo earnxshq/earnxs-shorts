@@ -685,3 +685,12 @@
 2026-12-20 16:56  linkedin: posted NF09_Forgive_For_Yourself -> 6b27c272c7a6e541bd31729b (Buffer, publishes 2026-12-20 19:30)
 2026-12-20 18:27  tiktok: posting Best05_Captain_Of_Your_Ship (slot 2026-12-20 21:00)
 2026-12-20 18:27  tiktok: posted Best05_Captain_Of_Your_Ship -> 6b27d7bf425e7504c4a96d60 (Buffer, publishes 2026-12-20 21:00)
+2026-12-20 20:44  facebook: posting King02_The_Elephant_Is_Lunch (slot 2026-12-20 20:30)
+2026-12-20 20:45  facebook: posted King02_The_Elephant_Is_Lunch -> 2122855011701668
+2026-12-20 21:00  threads: posting Japan09_A_3_Month_Job_In_15_Days (slot 2026-12-20 20:45)
+2026-12-20 21:01  threads: link reply attempt 1 failed for Japan09_A_3_Month_Job_In_15_Days: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939593362224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"A9VOaD2qV2Mig32d7h-IZOn"}}
+2026-12-20 21:01  threads: link reply attempt 2 failed for Japan09_A_3_Month_Job_In_15_Days: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939593398224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"A4Yq8iD0s3hE_opL1u_y7v0"}}
+2026-12-20 21:01  threads: link reply attempt 3 failed for Japan09_A_3_Month_Job_In_15_Days: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17939593422224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AbnaAU66jHTl3g3IKnbI01O"}}
+2026-12-20 21:01  threads: posted Japan09_A_3_Month_Job_In_15_Days -> 17971521753240635
+2026-12-20 21:01  x: posting Best03_You_Decide_Your_Worth (slot 2026-12-20 21:00)
+2026-12-20 21:01  x: posted Best03_You_Decide_Your_Worth -> 2134680718982746307
