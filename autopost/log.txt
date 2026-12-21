@@ -704,3 +704,7 @@
 2026-12-21 13:00  tiktok: posted Wolf03_Herd_Mentality -> 6b28dca4e5e3a1422b5c0ccb (Buffer, publishes 2026-12-21 15:00)
 2026-12-21 13:00  linkedin: posting Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich (slot 2026-12-21 15:00)
 2026-12-21 13:00  linkedin: posted Emotions06_Why_Your_Mind_Wont_Let_You_Get_Rich -> 6b28dcab0a2e7b2b42cbe6be (Buffer, publishes 2026-12-21 15:00)
+2026-12-21 13:56  facebook: posting Mind03_Why_Dont_You_Get_Angry (slot 2026-12-21 13:00)
+2026-12-21 13:57  facebook: posted Mind03_Why_Dont_You_Get_Angry -> 2006010200118321
+2026-12-21 13:57  instagram: posting Short01_The_Happiness_Trap (slot 2026-12-21 13:00)
+2026-12-21 13:58  instagram: posted Short01_The_Happiness_Trap -> 18136585606689560
