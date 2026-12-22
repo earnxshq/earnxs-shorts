@@ -737,3 +737,5 @@
 2026-12-22 17:07  linkedin: posted Time08_The_Ceo_Who_Cleans_His_Own_Office -> 6b2a67fbf8057d7efacc7987 (Buffer, publishes 2026-12-22 19:30)
 2026-12-22 18:58  tiktok: posting Emotions03_The_Witch_Behind_Me (slot 2026-12-22 21:00)
 2026-12-22 18:58  tiktok: posted Emotions03_The_Witch_Behind_Me -> 6b2a820ff3df2518881615cd (Buffer, publishes 2026-12-22 21:00)
+2026-12-22 20:00  instagram: posting Wolf01_3_Types_Of_People (slot 2026-12-22 20:00)
+2026-12-22 20:00  instagram: posted Wolf01_3_Types_Of_People -> 18100139609495259
