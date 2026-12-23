@@ -772,3 +772,5 @@
 2026-12-23 20:47  threads: link reply attempt 2 failed for Emotions01_When_Love_Costs_Your_Business: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940203601224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AZvtBSyPNQvQQtz_RPjAeBu"}}
 2026-12-23 20:47  threads: link reply attempt 3 failed for Emotions01_When_Love_Costs_Your_Business: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940203646224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AG7l0PXLUbiYIPG0l5ju_To"}}
 2026-12-23 20:47  threads: posted Emotions01_When_Love_Costs_Your_Business -> 18107751989561590
+2026-12-23 21:16  x: posting Best04_Theyll_Say_They_Always_Knew (slot 2026-12-23 21:00)
+2026-12-23 21:16  x: posted Best04_Theyll_Say_They_Always_Knew -> 2135771616571236578
