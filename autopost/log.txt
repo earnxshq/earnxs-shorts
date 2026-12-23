@@ -762,3 +762,13 @@
 2026-12-23 16:57  linkedin: posted Short09_A_Mans_Duty -> 6b2bb71108c4107d98266e14 (Buffer, publishes 2026-12-23 19:30)
 2026-12-23 18:45  tiktok: posting Japan04_Mottainai (slot 2026-12-23 21:00)
 2026-12-23 18:45  tiktok: posted Japan04_Mottainai -> 6b2bd06c05e4ac11750500b9 (Buffer, publishes 2026-12-23 21:00)
+2026-12-23 20:26  instagram: posting NF01_No_Second_Chances (slot 2026-12-23 20:00)
+2026-12-23 20:26  instagram: posted NF01_No_Second_Chances -> 18099574886268265
+2026-12-23 20:30  facebook: posting Luck04_One_Butterfly_One_Cyclone (slot 2026-12-23 20:30)
+2026-12-23 20:30  facebook: posted Luck04_One_Butterfly_One_Cyclone -> 1509877714431369
+2026-12-23 20:45  threads: posting Emotions01_When_Love_Costs_Your_Business (slot 2026-12-23 20:45)
+2026-12-23 20:45  threads: login renewed for another 60 days
+2026-12-23 20:46  threads: link reply attempt 1 failed for Emotions01_When_Love_Costs_Your_Business: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940203580224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AXaUmRm_fg1LV6XIr7oCnHB"}}
+2026-12-23 20:47  threads: link reply attempt 2 failed for Emotions01_When_Love_Costs_Your_Business: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940203601224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AZvtBSyPNQvQQtz_RPjAeBu"}}
+2026-12-23 20:47  threads: link reply attempt 3 failed for Emotions01_When_Love_Costs_Your_Business: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940203646224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AG7l0PXLUbiYIPG0l5ju_To"}}
+2026-12-23 20:47  threads: posted Emotions01_When_Love_Costs_Your_Business -> 18107751989561590
