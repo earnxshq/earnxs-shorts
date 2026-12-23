@@ -758,3 +758,5 @@
 2026-12-23 13:01  facebook: posted Emotions03_The_Witch_Behind_Me -> 1179668997864812
 2026-12-23 13:01  instagram: posting Emotions01_When_Love_Costs_Your_Business (slot 2026-12-23 13:00)
 2026-12-23 13:02  instagram: posted Emotions01_When_Love_Costs_Your_Business -> 18342090532263990
+2026-12-23 16:57  linkedin: posting Short09_A_Mans_Duty (slot 2026-12-23 19:30)
+2026-12-23 16:57  linkedin: posted Short09_A_Mans_Duty -> 6b2bb71108c4107d98266e14 (Buffer, publishes 2026-12-23 19:30)
