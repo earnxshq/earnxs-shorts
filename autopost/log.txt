@@ -792,3 +792,12 @@
 2026-12-24 18:50  tiktok: posted Best06_Is_It_Arrogance -> 6b2d23332880381f195de17e (Buffer, publishes 2026-12-24 21:00)
 2026-12-24 20:00  instagram: posting Best02_Your_Price_Is_Your_Value (slot 2026-12-24 20:00)
 2026-12-24 20:00  instagram: posted Best02_Your_Price_Is_Your_Value -> 18133659292869966
+2026-12-24 20:30  facebook: posting Japan05_The_Country_Of_Earthquakes (slot 2026-12-24 20:30)
+2026-12-24 20:30  facebook: posted Japan05_The_Country_Of_Earthquakes -> 1031403176152707
+2026-12-24 20:45  threads: posting Value01_The_Elon_Musk_Test (slot 2026-12-24 20:45)
+2026-12-24 20:46  threads: link reply attempt 1 failed for Value01_The_Elon_Musk_Test: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940400746224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"A6kiWoECpDUE5N6zK8QGGFX"}}
+2026-12-24 20:46  threads: link reply attempt 2 failed for Value01_The_Elon_Musk_Test: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940400800224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"A8jo8Uqe0jPRRnkRxTmFIch"}}
+2026-12-24 20:47  threads: link reply added under Value01_The_Elon_Musk_Test
+2026-12-24 20:47  threads: posted Value01_The_Elon_Musk_Test -> 17910807987350345
+2026-12-24 21:00  x: posting Short03_Theyre_Flattering_You (slot 2026-12-24 21:00)
+2026-12-24 21:00  x: posted Short03_Theyre_Flattering_You -> 2136129838801146321
