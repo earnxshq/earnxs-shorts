@@ -817,3 +817,10 @@
 2026-12-25 17:02  linkedin: posted Short01_The_Happiness_Trap -> 6b2e5b3d1190b2fe8491d83b (Buffer, publishes 2026-12-25 19:30)
 2026-12-25 18:45  tiktok: posting Wolf06_The_5_Lashes_Story (slot 2026-12-25 21:00)
 2026-12-25 18:45  tiktok: posted Wolf06_The_5_Lashes_Story -> 6b2e73969150bd720a429489 (Buffer, publishes 2026-12-25 21:00)
+2026-12-25 21:05  threads: posting Media01_The_2_Hour_Phone_Test (slot 2026-12-25 20:45)
+2026-12-25 21:06  threads: link reply attempt 1 failed for Media01_The_2_Hour_Phone_Test: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940630606224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"ALBF28e2sJRDozU_aF4L5NP"}}
+2026-12-25 21:07  threads: link reply attempt 2 failed for Media01_The_2_Hour_Phone_Test: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940630633224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AnlDxyXNh9f8__SXv3J3w01"}}
+2026-12-25 21:07  threads: link reply attempt 3 failed for Media01_The_2_Hour_Phone_Test: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17940630657224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AWt2LCEn9-Q58a4F2NpXAES"}}
+2026-12-25 21:07  threads: posted Media01_The_2_Hour_Phone_Test -> 17876917827643146
+2026-12-25 21:07  x: posting Luck03_Dont_Hit_The_Tree (slot 2026-12-25 21:00)
+2026-12-25 21:07  x: posted Luck03_Dont_Hit_The_Tree -> 2136494140862984400
