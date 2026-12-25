@@ -813,3 +813,5 @@
 2026-12-25 15:06  facebook: posted Short05_A_Mans_Real_Happiness -> 1480453350869637
 2026-12-25 15:06  instagram: posting Media01_The_2_Hour_Phone_Test (slot 2026-12-25 15:00)
 2026-12-25 15:06  instagram: posted Media01_The_2_Hour_Phone_Test -> 18125095495754819
+2026-12-25 17:02  linkedin: posting Short01_The_Happiness_Trap (slot 2026-12-25 19:30)
+2026-12-25 17:02  linkedin: posted Short01_The_Happiness_Trap -> 6b2e5b3d1190b2fe8491d83b (Buffer, publishes 2026-12-25 19:30)
