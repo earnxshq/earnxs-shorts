@@ -824,3 +824,7 @@
 2026-12-25 21:07  threads: posted Media01_The_2_Hour_Phone_Test -> 17876917827643146
 2026-12-25 21:07  x: posting Luck03_Dont_Hit_The_Tree (slot 2026-12-25 21:00)
 2026-12-25 21:07  x: posted Luck03_Dont_Hit_The_Tree -> 2136494140862984400
+2026-12-25 21:47  facebook: posting Best07_The_Race_Isnt_Over (slot 2026-12-25 21:30)
+2026-12-25 21:48  facebook: posted Best07_The_Race_Isnt_Over -> 2562255254184245
+2026-12-25 21:48  instagram: posting King01_Why_Is_The_Lion_King (slot 2026-12-25 21:30)
+2026-12-25 21:48  instagram: posted King01_Why_Is_The_Lion_King -> 17934485514439215
