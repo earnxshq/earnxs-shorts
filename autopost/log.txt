@@ -830,3 +830,11 @@
 2026-12-25 21:48  instagram: posted King01_Why_Is_The_Lion_King -> 17934485514439215
 2026-12-26 11:00  x: posting Time03_The_Man_Who_Was_Already_Relaxing (slot 2026-12-26 11:00)
 2026-12-26 11:00  x: posted Time03_The_Man_Who_Was_Already_Relaxing -> 2136703621958189509
+2026-12-26 12:39  threads: posting King01_Why_Is_The_Lion_King (slot 2026-12-26 12:15)
+2026-12-26 12:40  threads: posted King01_Why_Is_The_Lion_King -> 18131645227901584
+2026-12-26 12:40  tiktok: posting NF03_The_Petrol_Thief (slot 2026-12-26 15:00)
+2026-12-26 12:40  tiktok: posted NF03_The_Petrol_Thief -> 6b2f6f6f2b0a87107427d912 (Buffer, publishes 2026-12-26 15:00)
+2026-12-26 12:40  linkedin: posting Luck01_Why_Only_2_Percent_Win (slot 2026-12-26 15:00)
+2026-12-26 12:40  linkedin: posted Luck01_Why_Only_2_Percent_Win -> 6b2f6f70b240e18b87d69dab (Buffer, publishes 2026-12-26 15:00)
+2026-12-26 13:00  facebook: posting Wolf06_The_5_Lashes_Story (slot 2026-12-26 13:00)
+2026-12-26 13:00  facebook: posted Wolf06_The_5_Lashes_Story -> 1639919641236955
