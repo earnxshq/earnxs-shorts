@@ -838,3 +838,5 @@
 2026-12-26 12:40  linkedin: posted Luck01_Why_Only_2_Percent_Win -> 6b2f6f70b240e18b87d69dab (Buffer, publishes 2026-12-26 15:00)
 2026-12-26 13:00  facebook: posting Wolf06_The_5_Lashes_Story (slot 2026-12-26 13:00)
 2026-12-26 13:00  facebook: posted Wolf06_The_5_Lashes_Story -> 1639919641236955
+2026-12-26 14:06  instagram: posting Mind02_Your_Mind_Is_A_Factory (slot 2026-12-26 14:00)
+2026-12-26 14:07  instagram: posted Mind02_Your_Mind_Is_A_Factory -> 17907462219378052
