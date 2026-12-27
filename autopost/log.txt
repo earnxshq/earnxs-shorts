@@ -863,3 +863,5 @@
 2026-12-27 12:20  tiktok: posted Short05_A_Mans_Real_Happiness -> 6b30bc2fb240e18b874c851e (Buffer, publishes 2026-12-27 15:00)
 2026-12-27 12:20  linkedin: posting Wolf01_3_Types_Of_People (slot 2026-12-27 15:00)
 2026-12-27 12:20  linkedin: posted Wolf01_3_Types_Of_People -> 6b30bc307c55a0d325836eb8 (Buffer, publishes 2026-12-27 15:00)
+2026-12-27 14:00  instagram: posting Short02_Hard_Work_Isnt_Enough (slot 2026-12-27 14:00)
+2026-12-27 14:01  instagram: posted Short02_Hard_Work_Isnt_Enough -> 18095001572255882
