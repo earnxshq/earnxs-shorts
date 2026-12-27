@@ -876,3 +876,5 @@
 2026-12-27 20:46  threads: link reply attempt 2 failed for Short02_Hard_Work_Isnt_Enough: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17941005327224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"A6vXGvrf8kMZzcK8QLse5as"}}
 2026-12-27 20:46  threads: link reply attempt 3 failed for Short02_Hard_Work_Isnt_Enough: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17941005342224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AV166d14ZMzWI1WtfU0pdBc"}}
 2026-12-27 20:46  threads: posted Short02_Hard_Work_Isnt_Enough -> 17997646086075898
+2026-12-27 21:00  x: posting Value02_Heart_Or_Kidney (slot 2026-12-27 21:00)
+2026-12-27 21:00  x: posted Value02_Heart_Or_Kidney -> 2137216992260063433
