@@ -382,7 +382,7 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2026-12-28,20:30,facebook,Time05_You_Only_Have_7_Years,posted,1753111549820332,2026-12-28T22:29:56,0,,
 2026-12-28,20:45,threads,Best03_You_Decide_Your_Worth,posted,17998862424075979,2026-12-28T22:32:05,0,,
 2026-12-28,21:00,x,Media02_500_Friends_No_One_To_Call,posted,2137602533606703267,2026-12-28T22:32:13,0,,
-2026-12-28,21:00,tiktok,Genius02_Respect_Wont_Feed_Your_Kids,planned,,,2,2026-12-29T06:13:33,"Buffer HTTP 401: {""errors"":[{""message"":""Access token is not valid"",""extensions"":{""code"":""UNAUTHENTICATED""}}]}"
+2026-12-28,21:00,tiktok,Genius02_Respect_Wont_Feed_Your_Kids,failed,,,3,2026-12-29T13:25:37,"Buffer HTTP 401: {""errors"":[{""message"":""Access token is not valid"",""extensions"":{""code"":""UNAUTHENTICATED""}}]}"
 2026-12-29,19:30,linkedin,Value01_The_Elon_Musk_Test,planned,,,0,,
 2026-12-29,20:00,instagram,Time02_Why_Ambani_Spent_1000_Crore_On_A_Wedding,planned,,,0,,
 2026-12-29,20:30,facebook,Best08_Only_Two_Options,planned,,,0,,
