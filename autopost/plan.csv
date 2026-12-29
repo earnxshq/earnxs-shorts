@@ -384,11 +384,11 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2026-12-28,21:00,x,Media02_500_Friends_No_One_To_Call,posted,2137602533606703267,2026-12-28T22:32:13,0,,
 2026-12-28,21:00,tiktok,Genius02_Respect_Wont_Feed_Your_Kids,failed,,,3,2026-12-29T13:25:37,"Buffer HTTP 401: {""errors"":[{""message"":""Access token is not valid"",""extensions"":{""code"":""UNAUTHENTICATED""}}]}"
 2026-12-29,19:30,linkedin,Value01_The_Elon_Musk_Test,planned,,,0,,
-2026-12-29,20:00,instagram,Time02_Why_Ambani_Spent_1000_Crore_On_A_Wedding,planned,,,0,,
-2026-12-29,20:30,facebook,Best08_Only_Two_Options,planned,,,0,,
-2026-12-29,20:45,threads,Luck02_Why_Is_The_Camel_In_A_Zoo,planned,,,0,,
-2026-12-29,21:00,x,King02_The_Elephant_Is_Lunch,planned,,,0,,
-2026-12-29,21:00,tiktok,Emotions04_Jealousy_Can_Make_You_Rich,planned,,,0,,
+2026-12-29,20:00,instagram,Time02_Why_Ambani_Spent_1000_Crore_On_A_Wedding,posted,18007728120032481,2026-12-29T21:43:33,0,,
+2026-12-29,20:30,facebook,Best08_Only_Two_Options,posted,1664751994674092,2026-12-29T21:42:36,0,,
+2026-12-29,20:45,threads,Luck02_Why_Is_The_Camel_In_A_Zoo,posted,18065167280799685,2026-12-29T21:45:06,0,,
+2026-12-29,21:00,x,King02_The_Elephant_Is_Lunch,posted,2137953099486748941,2026-12-29T21:45:14,0,,
+2026-12-29,21:00,tiktok,Emotions04_Jealousy_Can_Make_You_Rich,planned,,,1,2026-12-29T21:45:15,"Buffer HTTP 401: {""errors"":[{""message"":""Access token is not valid"",""extensions"":{""code"":""UNAUTHENTICATED""}}]}"
 2026-12-30,19:30,linkedin,Best02_Your_Price_Is_Your_Value,planned,,,0,,
 2026-12-30,20:00,instagram,Wolf02_What_A_Crow_Taught_Us,planned,,,0,,
 2026-12-30,20:30,facebook,Emotions04_Jealousy_Can_Make_You_Rich,planned,,,0,,
