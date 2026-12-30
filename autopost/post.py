@@ -480,7 +480,7 @@ def post_snapchat(stem, cap):
     upload_id = up.get("id") or (up.get("data") or {}).get("id")
     if not upload_id:
         raise ApiError(f"bundle.social upload returned no id: {up}")
-    text = (cap.get("snapchat") or cap.get("tiktok") or cap.get("title") or stem)[:250]
+    description = (cap.get("snapchat") or cap.get("tiktok") or cap.get("title") or stem)[:160]
     post_date = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     res = bsocial_req("POST", "/api/v1/post", {
         "teamId": team_id,
@@ -490,8 +490,9 @@ def post_snapchat(stem, cap):
         "socialAccountTypes": ["SNAPCHAT"],
         "data": {
             "SNAPCHAT": {
-                "type": "STORY",
-                "text": text,
+                "type": "SPOTLIGHT",
+                "description": description,
+                "skipSaveToProfile": False,
                 "uploadIds": [upload_id],
             }
         },
@@ -499,7 +500,7 @@ def post_snapchat(stem, cap):
     pid = res.get("id") or (res.get("data") or {}).get("id")
     if not pid:
         raise ApiError(f"bundle.social post returned no id: {res}")
-    return f"{pid} (bundle.social Snapchat Story)"
+    return f"{pid} (bundle.social Snapchat Spotlight)"
 
 
 POSTERS["snapchat"] = post_snapchat
