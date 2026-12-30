@@ -438,9 +438,15 @@ def _snap_ready():
 def bsocial_req(method, path, body=None):
     url = f"{BUNDLE_BASE}{path}"
     data = json.dumps(body).encode() if body is not None else None
-    headers = {"x-api-key": os.environ.get("BUNDLE_SOCIAL_API_KEY", "")}
+
+    headers = {
+        "x-api-key": os.environ.get("BUNDLE_SOCIAL_API_KEY", ""),
+        "User-Agent": "EarnXS-AutoPost/1.0",
+    }
+
     if data is not None:
         headers["Content-Type"] = "application/json"
+
     req = urllib.request.Request(url, data=data, method=method, headers=headers)
     try:
         with urllib.request.urlopen(req, timeout=300) as r:
