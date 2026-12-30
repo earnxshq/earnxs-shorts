@@ -1,1 +1,1 @@
-Run syntax, unit and schedule validation only. No publishing.
+Validation only: syntax, regression tests and schedule checks. No posts are created.
