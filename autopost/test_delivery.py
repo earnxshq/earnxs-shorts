@@ -69,7 +69,7 @@ class DeliveryReconciliationTests(unittest.TestCase):
         row = self.row("tiktok")
         self.reconcile_with(row, "scheduled", {})
         self.assertEqual(row["status"], "submitted")
-        self.assertIn("45 minutes", row["note"])
+        self.assertIn("60 minutes", row["note"])
         self.assertTrue(autopost.FAILED_HARD)
 
     def test_snapchat_reference_key_is_stable_for_same_slot(self):
