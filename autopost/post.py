@@ -801,9 +801,8 @@ def run():
         # waits for it and posts on the minute instead of leaving it to a later (late) run.
         t = now()
         upcoming = [slot(r) for r in rows if r["status"] == "planned" and r["platform"] in POSTERS
-                    and r["platform"] not in BUFFER_PLATFORMS and not (r["platform"] == "x" and not all(_xkeys().values()))
-                    and not (r["platform"] in SNAPCHAT_PLATFORMS and not _snap_ready())
-                    and slot(r) > t]
+                    and r["platform"] not in BUFFER_PLATFORMS
+                    and not platform_block_reason(r["platform"]) and slot(r) > t]
         if not upcoming:
             break
         wait = (min(upcoming) - t).total_seconds() + 5
