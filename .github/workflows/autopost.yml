@@ -4,7 +4,7 @@ name: EarnXS AutoPost
 
 on:
   schedule:
-    - cron: "7,17,27,37,47,57 * * * *"
+    - cron: "3-58/5 * * * *"
 
   workflow_dispatch:
     inputs:
@@ -16,6 +16,7 @@ on:
         options:
           - run
           - test
+          - validate
           - snapchat-test
           - tiktok-retry
 
@@ -47,6 +48,9 @@ jobs:
           filter: blob:none
           fetch-depth: 1
 
+      - name: Validate Python syntax
+        run: python3 -m py_compile autopost/post.py
+
       - name: Post what is due (or run the login test)
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
@@ -69,6 +73,8 @@ jobs:
               python3 autopost/post.py snapchat-test
             elif [ "${{ inputs.action }}" = "test" ]; then
               python3 autopost/post.py test
+            elif [ "${{ inputs.action }}" = "validate" ]; then
+              python3 autopost/post.py validate
             else
               python3 autopost/post.py run
             fi
