@@ -699,6 +699,62 @@ def post_due(caps, rows):
         write_plan(rows)
 
 
+
+def tiktok_retry():
+    """Safely retry only the oldest overdue planned TikTok post through Buffer."""
+    if not os.path.exists(os.path.join(HERE, "LIVE")):
+        print("Cloud posting is switched off (no autopost/LIVE file). Nothing to do.")
+        return
+    if not os.environ.get("BUFFER_API_KEY"):
+        raise ApiError("BUFFER_API_KEY is not configured; TikTok was not sent.")
+    caps = json.load(open(CAPS, encoding="utf-8"))
+    rows = read_plan()
+    t = now()
+    candidates = sorted(
+        [r for r in rows if r["platform"] == "tiktok" and r["status"] == "planned"
+         and slot(r) - dt.timedelta(hours=TIKTOK_LEAD_HOURS) <= t],
+        key=slot
+    )
+    if not candidates:
+        print("No due planned TikTok post found. Nothing was sent.")
+        return
+    r = candidates[0]
+    age = t - slot(r)
+    if age > dt.timedelta(hours=MAX_LATE_HOURS):
+        r["status"], r["note"] = "missed", "more than 20 hours late"
+        write_plan(rows)
+        log(f"tiktok: {r['short']} marked missed (more than {MAX_LATE_HOURS} hours late)")
+        return
+    if r["short"] not in caps:
+        r["status"], r["note"] = "skipped", "no caption/video for this name"
+        write_plan(rows)
+        log(f"tiktok: {r['short']} skipped, unknown Short")
+        return
+    attempts = int(r.get("attempts") or 0)
+    if attempts >= MAX_TRIES:
+        raise ApiError(f"TikTok retry stopped: {r['short']} already reached {MAX_TRIES} attempts.")
+    if attempts and r.get("last_try"):
+        last_try = dt.datetime.fromisoformat(r["last_try"])
+        if t - last_try < dt.timedelta(minutes=30 * attempts):
+            raise ApiError(f"TikTok retry cooldown is active for {r['short']}; no post was sent.")
+    CURRENT_SLOT["slot"] = slot(r)
+    try:
+        log(f"tiktok: targeted retry posting {r['short']} (scheduled {r['date']} {r['time']})")
+        pid = post_tiktok(r["short"], caps[r["short"]])
+        r.update(status="posted", post_id=str(pid), posted_at=now().isoformat(timespec="seconds"),
+                 attempts=str(attempts + 1), note="")
+        log(f"tiktok: targeted retry queued -> {pid}")
+    except Exception as e:
+        attempts += 1
+        r.update(attempts=str(attempts), last_try=now().isoformat(timespec="seconds"), note=clean(e)[:300])
+        log(f"tiktok: targeted retry FAILED (try {attempts}/{MAX_TRIES}): {e}")
+        if attempts >= MAX_TRIES:
+            r["status"] = "failed"
+        write_plan(rows)
+        raise
+    write_plan(rows)
+
+
 def test():
     ok = True
     try:
@@ -793,4 +849,5 @@ if __name__ == "__main__":
         "test": test,
         "fbcovers": fbcovers,
         "snapchat-test": snapchat_live_test,
+        "tiktok-retry": tiktok_retry,
     }[sys.argv[1] if len(sys.argv) > 1 else "run"]()
