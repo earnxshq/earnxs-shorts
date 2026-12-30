@@ -49,8 +49,10 @@ jobs:
           filter: blob:none
           fetch-depth: 1
 
-      - name: Validate Python syntax
-        run: python3 -m py_compile autopost/post.py
+      - name: Validate Python syntax and delivery tests
+        run: |
+          python3 -m py_compile autopost/post.py
+          python3 -m unittest discover -s autopost -p 'test_*.py'
 
       - name: Post what is due (or run the login test)
         env:
