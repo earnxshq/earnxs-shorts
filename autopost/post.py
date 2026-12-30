@@ -476,8 +476,17 @@ def _bundle_team_id():
     return _BUNDLE_TEAM_ID
 
 
+def _snap_reference_key(stem):
+    # Stable across retries: Bundle.social returns the original post on duplicate referenceKey.
+    scheduled = CURRENT_SLOT.get("slot")
+    slot_text = scheduled.isoformat(timespec="minutes") if scheduled else "unslotted"
+    digest = hashlib.sha256(f"snapchat|{stem}|{slot_text}".encode()).hexdigest()[:32]
+    return "earnxs-" + digest
+
+
 def post_snapchat(stem, cap):
     team_id = _bundle_team_id()
+    reference_key = _snap_reference_key(stem)
     up = bsocial_req("POST", "/api/v1/upload/from-url", {
         "teamId": team_id,
         "url": video_url(stem),
@@ -487,11 +496,12 @@ def post_snapchat(stem, cap):
         raise ApiError(f"bundle.social upload returned no id: {up}")
     description = (cap.get("snapchat") or cap.get("tiktok") or cap.get("title") or stem)[:160]
     post_date = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
-    res = bsocial_req("POST", "/api/v1/post", {
+    payload = {
         "teamId": team_id,
         "title": cap.get("title") or stem,
         "postDate": post_date,
         "status": "SCHEDULED",
+        "referenceKey": reference_key,
         "socialAccountTypes": ["SNAPCHAT"],
         "data": {
             "SNAPCHAT": {
@@ -501,11 +511,19 @@ def post_snapchat(stem, cap):
                 "uploadIds": [upload_id],
             }
         },
-    })
+    }
+    try:
+        res = bsocial_req("POST", "/api/v1/post", payload)
+    except ApiError as e:
+        # A timed-out create can be retried safely with the same referenceKey.
+        if "HTTP 409" not in str(e):
+            raise
+        res = bsocial_req("GET", "/api/v1/post/reference-key/" + urllib.parse.quote(reference_key, safe=""))
     pid = res.get("id") or (res.get("data") or {}).get("id")
     if not pid:
         raise ApiError(f"bundle.social post returned no id: {res}")
-    return f"{pid} (bundle.social Snapchat Spotlight)"
+    log(f"snapchat: accepted Spotlight {stem}; provider status will be checked (ID {pid})")
+    return str(pid)
 
 
 POSTERS["snapchat"] = post_snapchat
@@ -594,6 +612,108 @@ def snapchat_live_test():
     )
 
 
+def platform_block_reason(platform):
+    """Return a clear reason when a platform cannot be processed; never silently skip it."""
+    if platform in ("facebook", "instagram") and not os.environ.get("FB_PAGE_TOKEN"):
+        return "FB_PAGE_TOKEN secret is missing"
+    if platform == "threads" and not (os.environ.get("THREADS_TOKEN") or os.path.exists(TOKEN_ENC)):
+        return "THREADS_TOKEN is missing and no encrypted Threads token is available"
+    if platform == "x":
+        missing = [k for k, v in _xkeys().items() if not v]
+        if missing:
+            return "missing GitHub Secrets: " + ", ".join(missing)
+    if platform in BUFFER_PLATFORMS:
+        if not os.environ.get("BUFFER_API_KEY"):
+            return "BUFFER_API_KEY secret is missing"
+        try:
+            if not buffer_channel(platform):
+                return f"no {platform} channel connected in Buffer"
+        except Exception as e:
+            return f"could not verify Buffer {platform} channel: {clean(e)[:180]}"
+    if platform == "snapchat" and not _snap_ready():
+        return "BUNDLE_SOCIAL_API_KEY or BUNDLE_TEAM_ID secret is missing"
+    return ""
+
+
+def _provider_post_status(row):
+    platform, post_id = row["platform"], row.get("post_id", "").strip()
+    if not post_id:
+        raise ApiError("submission has no provider post ID")
+    if platform in BUFFER_PLATFORMS:
+        q = 'query { post(input: {id: ' + json.dumps(post_id) + '}) { id status sentAt externalLink } }'
+        post = breq(q).get("post")
+        if not post:
+            raise ApiError("Buffer returned no post for stored ID")
+        return str(post.get("status") or "").lower(), post
+    if platform == "snapchat":
+        result = bsocial_req("GET", "/api/v1/post/" + urllib.parse.quote(post_id, safe=""))
+        details = result.get("data") or result
+        return str(details.get("status") or "").upper(), details
+    raise ApiError(f"no provider status checker for {platform}")
+
+
+def reconcile_submitted(rows):
+    """Mark provider-accepted posts published only after a final provider confirmation."""
+    checked = 0
+    for row in rows:
+        if row.get("status") != "submitted" or row.get("platform") not in BUFFER_PLATFORMS + SNAPCHAT_PLATFORMS:
+            continue
+        if checked >= 10:
+            break
+        due_at = slot(row)
+        if now() < due_at + dt.timedelta(minutes=5):
+            continue
+        last_check = row.get("last_try", "").strip()
+        if last_check:
+            try:
+                if now() - dt.datetime.fromisoformat(last_check) < dt.timedelta(minutes=20):
+                    continue
+            except ValueError:
+                pass
+        checked += 1
+        try:
+            status, details = _provider_post_status(row)
+            row["last_try"] = now().isoformat(timespec="seconds")
+            if status in ("sent", "posted"):
+                # Bundle's overall POSTED state is final; Snapchat's platform state should also be PUBLISHED when present.
+                snap_state = (details.get("externalData") or {}).get("SNAPCHAT", {}).get("status")
+                if row["platform"] == "snapchat" and snap_state and snap_state != "PUBLISHED":
+                    status = "processing"
+                else:
+                    row["status"] = "posted"
+                    row["note"] = ""
+                    link = details.get("externalLink")
+                    log(f'{row["platform"]}: provider confirms publication for {row["short"]}' + (f" ({link})" if link else ""))
+                    continue
+            if status in ("error", "deleted", "draft", "needs_approval"):
+                detail = details.get("error") or details.get("errorsVerbose") or ""
+                row["status"] = "failed"
+                row["note"] = f"provider final status: {status}; {str(detail)[:160]} inspect post {row['post_id']}"
+                FAILED_HARD.append(f'{row["platform"]} {row["short"]} provider status {status}')
+                log(f'{row["platform"]}: FAILED after submission for {row["short"]}: {row["note"]}')
+            elif status in ("scheduled", "sending", "processing", "retrying", "review", "media_uploaded", "media_processing", ""):
+                age = now() - due_at
+                limit = dt.timedelta(hours=2) if status in ("sending", "processing", "retrying", "review", "media_uploaded", "media_processing") else dt.timedelta(minutes=45)
+                if age > limit:
+                    row["status"] = "failed"
+                    row["note"] = f"provider still reports {status or 'unknown'} {int(age.total_seconds() // 60)} minutes after scheduled time; inspect post {row['post_id']}"
+                    FAILED_HARD.append(f'{row["platform"]} {row["short"]} not published')
+                    log(f'{row["platform"]}: ALERT {row["short"]}: {row["note"]}')
+                else:
+                    row["note"] = f"provider status: {status or 'unknown'}; awaiting final publication confirmation"
+                    log(f'{row["platform"]}: {row["short"]} still {status or "unknown"}; will check again')
+            else:
+                row["note"] = f"unrecognised provider status: {status}; awaiting manual review"
+                FAILED_HARD.append(f'{row["platform"]} {row["short"]} unrecognised provider status')
+                log(f'{row["platform"]}: ALERT {row["short"]}: {row["note"]}')
+        except Exception as e:
+            row["last_try"] = now().isoformat(timespec="seconds")
+            row["note"] = "status check failed: " + clean(e)[:220]
+            FAILED_HARD.append(f'{row["platform"]} {row["short"]} status check failed')
+            log(f'{row["platform"]}: status check FAILED for {row["short"]}: {clean(e)[:250]}')
+    write_plan(rows)
+
+
 def read_plan():
     with open(PLAN, newline="", encoding="utf-8") as f:
         rows = list(csv.DictReader(f))
@@ -647,7 +767,8 @@ def validate():
 
 
 def write_plan(rows):
-    rows.sort(key=lambda r: (r["date"], r["time"], list(POSTERS).index(r["platform"])))
+    platform_order = {name: i for i, name in enumerate(POSTERS)}
+    rows.sort(key=lambda r: (r["date"], r["time"], platform_order.get(r["platform"], 999)))
     with open(PLAN, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=FIELDS)
         w.writeheader()
@@ -663,10 +784,14 @@ def run():
     if not os.path.exists(os.path.join(HERE, "LIVE")):
         print("Cloud posting is switched off (no autopost/LIVE file). Nothing to do.")
         return
-    if not os.environ.get("FB_PAGE_TOKEN") or not (os.environ.get("THREADS_TOKEN") or os.path.exists(TOKEN_ENC)):
-        print("Logins are not saved in GitHub Secrets yet. Nothing to do.")
-        return
     caps = json.load(open(CAPS, encoding="utf-8"))
+    rows = read_plan()
+    errors = plan_validation_errors(rows, caps)
+    if errors:
+        for issue in errors:
+            log("PLAN VALIDATION ERROR: " + issue)
+        sys.exit(1)
+    reconcile_submitted(rows)
     started = time.time()
     while True:
         rows = read_plan()
@@ -693,18 +818,14 @@ def run():
 def post_due(caps, rows):
     t = now()
     for p, poster in POSTERS.items():
-        if p == "x" and not all(_xkeys().values()):
-            continue                                   # X keys not saved yet
-        if p in BUFFER_PLATFORMS and not os.environ.get("BUFFER_API_KEY"):
-            continue                                   # Buffer key not saved yet
-        if p in SNAPCHAT_PLATFORMS and not _snap_ready():
-            continue                                   # bundle.social key not saved yet
-        if p == "linkedin":
-            try:
-                if not buffer_channel("linkedin"):
-                    continue                           # LinkedIn not connected in Buffer yet
-            except Exception:
-                continue
+        blocked = platform_block_reason(p)
+        if blocked:
+            if any(r["platform"] == p and r["status"] == "planned" for r in rows):
+                message = f"{p} blocked: {blocked}"
+                if message not in FAILED_HARD:
+                    log(f"{p}: BLOCKED — {blocked}")
+                    FAILED_HARD.append(message)
+            continue
         lead = dt.timedelta(hours=TIKTOK_LEAD_HOURS if p in BUFFER_PLATFORMS else 0)
         due = sorted([r for r in rows if r["platform"] == p and r["status"] == "planned" and slot(r) - lead <= t], key=slot)
         fresh = []
@@ -735,10 +856,12 @@ def post_due(caps, rows):
             log(f"{p}: posting {stem} (slot {r['date']} {r['time']})")
             CURRENT_SLOT["slot"] = slot(r)
             pid = poster(stem, caps[stem])
-            submission_status = "submitted" if p in BUFFER_PLATFORMS else "posted"
-            r.update(status=submission_status, post_id=str(pid), posted_at=now().isoformat(timespec="seconds"), note="")
+            submission_status = "submitted" if p in BUFFER_PLATFORMS or p in SNAPCHAT_PLATFORMS else "posted"
+            r.update(status=submission_status, post_id=str(pid), posted_at=now().isoformat(timespec="seconds"),
+                     attempts=str(att + 1), note="")
             if submission_status == "submitted":
-                log(f"{p}: submitted to Buffer {stem} -> {pid} (publication not yet verified)")
+                provider = "Buffer" if p in BUFFER_PLATFORMS else "bundle.social"
+                log(f"{p}: accepted by {provider} {stem} -> {pid} (publication not yet verified)")
             else:
                 log(f"{p}: published {stem} -> {pid}")
         except Exception as e:
