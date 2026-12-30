@@ -1,7 +1,7 @@
 # EarnXS Shorts
 
 Posting copies of the EarnXS Shorts and the tool that publishes them automatically to
-YouTube (youtube.com/@EarnXS), Facebook, Instagram, Threads and X (@earnxshq), and TikTok (@earnxs.hq, through Buffer).
+YouTube (youtube.com/@EarnXS), Facebook, Instagram, Threads, X (@earnxshq), TikTok (@earnxs.hq, through Buffer), LinkedIn and Snapchat Spotlight (through bundle.social).
 
 Privacy policy: [PRIVACY.md](PRIVACY.md)
 
@@ -24,6 +24,6 @@ Privacy policy: [PRIVACY.md](PRIVACY.md)
 - Change `autopost/test-request.txt` to run a login test (nothing is published).
 - Change `autopost/validate-request.txt` with `[validate]` in the commit message to run syntax, unit and schedule validation without publishing.
 - Change `autopost/run-request.txt` with `[run]` in the commit message to run posting at once.
-- Secrets (GitHub Settings → Secrets → Actions): `FB_PAGE_TOKEN`, `THREADS_TOKEN`, `STATE_KEY`, `YT_TOKEN_JSON`, `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`, `BUFFER_API_KEY`.
-- A post that fails 3 times stops the run with an error, so GitHub emails earnxshq@gmail.com.
+- Secrets (GitHub Settings → Secrets → Actions): `FB_PAGE_TOKEN`, `THREADS_TOKEN`, `STATE_KEY`, `YT_TOKEN_JSON`, `X_API_KEY`, `X_API_SECRET`, `X_ACCESS_TOKEN`, `X_ACCESS_SECRET`, `BUFFER_API_KEY`, `BUNDLE_TEAM_ID`, `BUNDLE_SOCIAL_API_KEY`.
+- A post that fails 3 submission attempts, or is confirmed failed/overdue by its provider, makes the workflow fail visibly so it can be investigated.
 - To replace a corrected Short, upload the fixed file here with the same name.
