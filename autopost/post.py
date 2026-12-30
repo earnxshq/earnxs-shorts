@@ -353,7 +353,10 @@ def breq(query, variables=None):
         with urllib.request.urlopen(req, timeout=120) as r:
             out = json.loads(r.read().decode())
     except urllib.error.HTTPError as e:
-        raise ApiError(f"Buffer HTTP {e.code}: {e.read().decode()[:400]}")
+        detail = e.read().decode()[:400]
+        if e.code == 401:
+            raise ApiError("Buffer HTTP 401: API token rejected (UNAUTHENTICATED). Refresh BUFFER_API_KEY in GitHub Actions secrets, then rerun the test.")
+        raise ApiError(f"Buffer HTTP {e.code}: {detail}")
     if out.get("errors"):
         raise ApiError("Buffer: " + "; ".join(x.get("message", "") for x in out["errors"])[:400])
     return out.get("data") or {}
@@ -404,7 +407,9 @@ def buffer_post(service, text, stem, extra_video_meta=None):
     res = breq(q, {"input": inp})["createPost"]
     if not (res.get("post") or {}).get("id"):
         raise ApiError("Buffer refused the post: " + str(res.get("message")))
-    return res["post"]["id"] + f" (Buffer, publishes {due:%Y-%m-%d %H:%M})"
+    post_id = res["post"]["id"]
+    log(f"buffer: accepted {service} {stem}; scheduled for {due:%Y-%m-%d %H:%M} PKT (ID {post_id})")
+    return post_id
 
 
 def post_tiktok(stem, cap):
@@ -670,7 +675,7 @@ def post_due(caps, rows):
         if not fresh:
             continue
         last = [dt.datetime.fromisoformat(r["posted_at"]) for r in rows
-                if r["platform"] == p and r["status"] == "posted" and r["posted_at"]]
+                if r["platform"] == p and r["status"] in ("posted", "submitted") and r["posted_at"]]
         if last and t - max(last) < dt.timedelta(minutes=MIN_GAP_MIN):
             continue
         r = fresh[0]
@@ -687,8 +692,12 @@ def post_due(caps, rows):
             log(f"{p}: posting {stem} (slot {r['date']} {r['time']})")
             CURRENT_SLOT["slot"] = slot(r)
             pid = poster(stem, caps[stem])
-            r.update(status="posted", post_id=str(pid), posted_at=now().isoformat(timespec="seconds"), note="")
-            log(f"{p}: posted {stem} -> {pid}")
+            submission_status = "submitted" if p in BUFFER_PLATFORMS else "posted"
+            r.update(status=submission_status, post_id=str(pid), posted_at=now().isoformat(timespec="seconds"), note="")
+            if submission_status == "submitted":
+                log(f"{p}: submitted to Buffer {stem} -> {pid} (publication not yet verified)")
+            else:
+                log(f"{p}: published {stem} -> {pid}")
         except Exception as e:
             att += 1
             r.update(attempts=str(att), last_try=now().isoformat(timespec="seconds"), note=clean(e)[:300])
@@ -741,9 +750,9 @@ def tiktok_retry():
     try:
         log(f"tiktok: targeted retry posting {r['short']} (scheduled {r['date']} {r['time']})")
         pid = post_tiktok(r["short"], caps[r["short"]])
-        r.update(status="posted", post_id=str(pid), posted_at=now().isoformat(timespec="seconds"),
+        r.update(status="submitted", post_id=str(pid), posted_at=now().isoformat(timespec="seconds"),
                  attempts=str(attempts + 1), note="")
-        log(f"tiktok: targeted retry queued -> {pid}")
+        log(f"tiktok: targeted retry accepted by Buffer -> {pid} (publication not yet verified)")
     except Exception as e:
         attempts += 1
         r.update(attempts=str(attempts), last_try=now().isoformat(timespec="seconds"), note=clean(e)[:300])
@@ -781,7 +790,7 @@ def test():
     if os.environ.get("BUFFER_API_KEY"):
         try:
             ch = tiktok_channel()
-            log(f"test: Buffer OK, TikTok channel {ch.get('name')} ({ch.get('id')})")
+            log(f"test: Buffer API read OK, TikTok channel {ch.get('name')} ({ch.get('id')}); createPost permission not tested")
             li = buffer_channel("linkedin")
             log(f"test: Buffer LinkedIn channel: {li.get('name') + ' (' + li.get('id') + ')' if li else 'not connected yet'}")
         except Exception as e:
