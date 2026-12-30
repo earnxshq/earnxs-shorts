@@ -908,3 +908,6 @@
 2026-12-29 21:45  tiktok: FAILED Emotions04_Jealousy_Can_Make_You_Rich (try 1/3): Buffer HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
 2026-12-30 03:27  tiktok: posting Emotions04_Jealousy_Can_Make_You_Rich (slot 2026-12-29 21:00)
 2026-12-30 03:27  tiktok: FAILED Emotions04_Jealousy_Can_Make_You_Rich (try 2/3): Buffer HTTP 401: {"errors":[{"message":"Access token is not valid","extensions":{"code":"UNAUTHENTICATED"}}]}
+2026-12-30 07:05  snapchat: posting Best13_4_Ways_To_Practice_It (slot 2026-12-30 06:54)
+2026-12-30 07:05  snapchat: FAILED Best13_4_Ways_To_Practice_It (try 1/3): bundle.social HTTP 403: error code: 1010
+
