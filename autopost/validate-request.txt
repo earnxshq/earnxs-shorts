@@ -1,1 +1,1 @@
-Validation only: syntax, regression tests and schedule checks. No posts are created.
+Validation only: latest code syntax, delivery tests and schedule checks. No publishing.
