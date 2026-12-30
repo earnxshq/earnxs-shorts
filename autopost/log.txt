@@ -917,3 +917,43 @@
 2026-12-30 08:54  snapchat-test: starting live Story test
 2026-12-30 09:34  snapchat-test: starting live Story test
 2026-12-30 09:34  snapchat-test: bundle.social team connected
+2026-12-30 09:43  snapchat-test: starting live Story test
+2026-12-30 09:43  snapchat-test: bundle.social team connected
+2026-12-30 09:43  snapchat-test: video upload accepted
+2026-12-30 09:43  snapchat-test: Story submitted; post ID b72f793f-10d4-4ba1-9205-f81935f930ff
+2026-12-30 09:43  snapchat-test: status check 1/36: 
+2026-12-30 09:43  snapchat-test: status check 2/36: 
+2026-12-30 09:43  snapchat-test: status check 3/36: 
+2026-12-30 09:44  snapchat-test: status check 4/36: 
+2026-12-30 09:44  snapchat-test: status check 5/36: 
+2026-12-30 09:44  snapchat-test: status check 6/36: 
+2026-12-30 09:44  snapchat-test: status check 7/36: 
+2026-12-30 09:44  snapchat-test: status check 8/36: 
+2026-12-30 09:44  snapchat-test: status check 9/36: 
+2026-12-30 09:44  snapchat-test: status check 10/36: 
+2026-12-30 09:44  snapchat-test: status check 11/36: 
+2026-12-30 09:44  snapchat-test: status check 12/36: 
+2026-12-30 09:44  snapchat-test: status check 13/36: 
+2026-12-30 09:44  snapchat-test: status check 14/36: 
+2026-12-30 09:45  snapchat-test: status check 15/36: 
+2026-12-30 09:45  snapchat-test: status check 16/36: 
+2026-12-30 09:45  snapchat-test: status check 17/36: 
+2026-12-30 09:45  snapchat-test: status check 18/36: 
+2026-12-30 09:45  snapchat-test: status check 19/36: 
+2026-12-30 09:45  snapchat-test: status check 20/36: 
+2026-12-30 09:45  snapchat-test: status check 21/36: 
+2026-12-30 09:45  snapchat-test: status check 22/36: 
+2026-12-30 09:45  snapchat-test: status check 23/36: 
+2026-12-30 09:45  snapchat-test: status check 24/36: 
+2026-12-30 09:45  snapchat-test: status check 25/36: 
+2026-12-30 09:46  snapchat-test: status check 26/36: 
+2026-12-30 09:46  snapchat-test: status check 27/36: 
+2026-12-30 09:46  snapchat-test: status check 28/36: 
+2026-12-30 09:46  snapchat-test: status check 29/36: 
+2026-12-30 09:46  snapchat-test: status check 30/36: 
+2026-12-30 09:46  snapchat-test: status check 31/36: 
+2026-12-30 09:46  snapchat-test: status check 32/36: 
+2026-12-30 09:46  snapchat-test: status check 33/36: 
+2026-12-30 09:46  snapchat-test: status check 34/36: 
+2026-12-30 09:46  snapchat-test: status check 35/36: 
+2026-12-30 09:46  snapchat-test: status check 36/36: 
