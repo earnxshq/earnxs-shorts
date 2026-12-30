@@ -17,6 +17,7 @@ on:
           - run
           - test
           - snapchat-test
+          - tiktok-retry
 
   push:
     paths:
@@ -60,7 +61,9 @@ jobs:
 
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
-            if [ "${{ inputs.action }}" = "snapchat-test" ]; then
+            if [ "${{ inputs.action }}" = "tiktok-retry" ]; then
+              python3 autopost/post.py tiktok-retry
+            elif [ "${{ inputs.action }}" = "snapchat-test" ]; then
               python3 autopost/post.py snapchat-test
             elif [ "${{ inputs.action }}" = "test" ]; then
               python3 autopost/post.py test
