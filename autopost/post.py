@@ -917,7 +917,7 @@ def tiktok_retry():
         log(f"tiktok: targeted retry posting {r['short']} (scheduled {r['date']} {r['time']})")
         pid = post_tiktok(r["short"], caps[r["short"]])
         r.update(status="submitted", post_id=str(pid), posted_at=now().isoformat(timespec="seconds"),
-                 attempts=str(attempts + 1), note="")
+                 attempts=str(attempts + 1), last_try="", note="")
         log(f"tiktok: targeted retry accepted by Buffer -> {pid} (publication not yet verified)")
     except Exception as e:
         attempts += 1
