@@ -25,6 +25,7 @@ on:
       - "autopost/test-request.txt"
       - "autopost/run-request.txt"
       - "autopost/tiktok-retry-request.txt"
+      - "autopost/validate-request.txt"
 
 concurrency:
   group: autopost
@@ -78,6 +79,9 @@ jobs:
             else
               python3 autopost/post.py run
             fi
+
+          elif echo "$MSG" | grep -q "\[validate\]"; then
+            python3 autopost/post.py validate
 
           elif echo "$MSG" | grep -q "\[tiktok-retry\]"; then
             python3 autopost/post.py tiktok-retry
