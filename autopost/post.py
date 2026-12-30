@@ -338,8 +338,8 @@ POSTERS["x"] = post_x
 
 # ------------------------------------------------------------------ TikTok (through Buffer, which TikTok has approved)
 BUFFER = "https://api.buffer.com"
-WAIT_FOR_SLOT_MIN = 20           # a run waits for a slot this close, then posts on the minute
-RUN_CAP_MIN = 30                 # but never keeps a run going longer than this
+WAIT_FOR_SLOT_MIN = 4            # the 5-minute cron starts 2 minutes before each planned :00/:30/:45 slot
+RUN_CAP_MIN = 10                 # keep queued scheduler runs short; late runs post what is due immediately
 BUFFER_PLATFORMS = ("tiktok", "linkedin")
 TIKTOK_LEAD_HOURS = 3               # hand the post to Buffer this long before its slot; Buffer publishes on time
 CURRENT_SLOT = {}
