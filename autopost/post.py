@@ -423,8 +423,16 @@ SNAPCHAT_PLATFORMS = ("snapchat",)
 _BUNDLE_TEAM_ID = None
 
 
+
 def _snap_ready():
-    return bool(os.environ.get("BUNDLE_SOCIAL_API_KEY"))
+    return bool(
+        os.environ.get("BUNDLE_SOCIAL_API_KEY", "").strip()
+        and os.environ.get("BUNDLE_TEAM_ID", "").strip()
+    )
+
+
+
+
 
 
 def bsocial_req(method, path, body=None):
@@ -444,13 +452,16 @@ def bsocial_req(method, path, body=None):
 
 def _bundle_team_id():
     global _BUNDLE_TEAM_ID
+
     if _BUNDLE_TEAM_ID:
         return _BUNDLE_TEAM_ID
-    data = bsocial_req("GET", "/api/v1/team?offset=0&limit=50")
-    items = data.get("items") or []
-    if not items:
-        raise ApiError(f"bundle.social returned no teams: {data}")
-    _BUNDLE_TEAM_ID = items[0]["id"]
+
+    team_id = os.environ.get("BUNDLE_TEAM_ID", "").strip()
+
+    if not team_id:
+        raise ApiError("BUNDLE_TEAM_ID GitHub Secret is missing")
+
+    _BUNDLE_TEAM_ID = team_id
     return _BUNDLE_TEAM_ID
 
 
