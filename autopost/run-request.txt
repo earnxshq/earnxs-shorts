@@ -1,1 +1,1 @@
-TikTok live test trigger: 2026-12-30 22:30 PKT. Other overdue Dec 30 non-TikTok rows are temporarily held.
+Run one normal scheduler cycle now. No scheduled post is due before 31 December.
