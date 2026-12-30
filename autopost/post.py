@@ -486,6 +486,88 @@ def post_snapchat(stem, cap):
 
 
 POSTERS["snapchat"] = post_snapchat
+# ------------------------------------------------------------------
+# Snapchat LIVE TEST — publishes one real Public Profile Story
+# ------------------------------------------------------------------
+
+def snapchat_live_test():
+    if not _snap_ready():
+        raise ApiError("BUNDLE_SOCIAL_API_KEY secret is missing")
+
+    stem = "Best05_Captain_Of_Your_Ship"
+    text = "EarnXS Snapchat Public Story test. Checking live publishing. Please ignore."
+
+    log("snapchat-test: starting live Story test")
+
+    team_id = _bundle_team_id()
+    log("snapchat-test: bundle.social team connected")
+
+    up = bsocial_req("POST", "/api/v1/upload/from-url", {
+        "teamId": team_id,
+        "url": video_url(stem),
+    })
+
+    upload_id = up.get("id") or (up.get("data") or {}).get("id")
+
+    if not upload_id:
+        raise ApiError(f"Snapchat test upload returned no ID: {up}")
+
+    log("snapchat-test: video upload accepted")
+
+    reference_key = "earnxs-snapchat-test-" + uuid.uuid4().hex
+
+    res = bsocial_req("POST", "/api/v1/post", {
+        "teamId": team_id,
+        "title": "EarnXS Snapchat Live Test",
+        "postDate": dt.datetime.now(dt.timezone.utc).strftime(
+            "%Y-%m-%dT%H:%M:%S.000Z"
+        ),
+        "status": "SCHEDULED",
+        "referenceKey": reference_key,
+        "socialAccountTypes": ["SNAPCHAT"],
+        "data": {
+            "SNAPCHAT": {
+                "type": "STORY",
+                "text": text,
+                "uploadIds": [upload_id],
+            }
+        },
+    })
+
+    pid = res.get("id") or (res.get("data") or {}).get("id")
+
+    if not pid:
+        raise ApiError(f"Snapchat test post returned no ID: {res}")
+
+    log(f"snapchat-test: Story submitted; post ID {pid}")
+
+    for attempt in range(36):
+        time.sleep(5)
+
+        status_data = bsocial_req(
+            "GET",
+            f"/api/v1/post/{urllib.parse.quote(str(pid), safe='')}"
+        )
+
+        post_data = status_data.get("data") or status_data
+        status = str(post_data.get("status", "")).upper()
+
+        log(
+            f"snapchat-test: status check "
+            f"{attempt + 1}/36: {status}"
+        )
+
+        if status == "POSTED":
+            log("snapchat-test: SUCCESS — Snapchat Story published")
+            return
+
+        if status == "ERROR":
+            raise ApiError(f"Snapchat Story failed: {post_data}")
+
+    raise ApiError(
+        "Story was accepted by bundle.social, but publication "
+        f"was not confirmed within 3 minutes. Post ID: {pid}"
+    )
 
 
 def read_plan():
@@ -687,4 +769,9 @@ def fbcovers():
 
 
 if __name__ == "__main__":
-    {"run": run, "test": test, "fbcovers": fbcovers}[sys.argv[1] if len(sys.argv) > 1 else "run"]()
+    {
+        "run": run,
+        "test": test,
+        "fbcovers": fbcovers,
+        "snapchat-test": snapchat_live_test,
+    }[sys.argv[1] if len(sys.argv) > 1 else "run"]()
