@@ -648,7 +648,7 @@ def _provider_post_status(row):
     if platform == "snapchat":
         result = bsocial_req("GET", "/api/v1/post/" + urllib.parse.quote(post_id, safe=""))
         details = result.get("data") or result
-        return str(details.get("status") or "").upper(), details
+        return str(details.get("status") or "").lower(), details
     raise ApiError(f"no provider status checker for {platform}")
 
 
