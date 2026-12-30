@@ -603,6 +603,49 @@ def read_plan():
     return rows
 
 
+def plan_validation_errors(rows, caps):
+    errors = []
+    allowed_statuses = {"planned", "submitted", "posted", "failed", "missed", "skipped", "hold"}
+    for number, row in enumerate(rows, start=2):
+        platform, stem, status = row.get("platform", ""), row.get("short", ""), row.get("status", "")
+        if platform not in POSTERS:
+            errors.append(f"line {number}: unsupported platform {platform!r}")
+            continue
+        if status not in allowed_statuses:
+            errors.append(f"line {number}: unsupported status {status!r}")
+        try:
+            slot(row)
+        except Exception:
+            errors.append(f"line {number}: invalid date/time {row.get('date')} {row.get('time')}")
+        if status == "planned":
+            caption = caps.get(stem, {})
+            required = caption.get(platform)
+            if platform == "snapchat":
+                required = required or caption.get("tiktok") or caption.get("title")
+            if not required or not str(required).strip():
+                errors.append(f"line {number}: missing {platform} caption for {stem}")
+        if status == "submitted" and not row.get("post_id", "").strip():
+            errors.append(f"line {number}: submitted row has no provider post ID ({platform} {stem})")
+    return errors
+
+
+def validate():
+    rows = read_plan()
+    with open(CAPS, encoding="utf-8") as f:
+        caps = json.load(f)
+    errors = plan_validation_errors(rows, caps)
+    counts = {}
+    for row in rows:
+        counts[row["status"]] = counts.get(row["status"], 0) + 1
+    print("EarnXS AutoPost validation")
+    print(f"Rows: {len(rows)} | " + " | ".join(f"{k}: {v}" for k, v in sorted(counts.items())))
+    if errors:
+        for issue in errors:
+            print("ERROR: " + issue)
+        sys.exit(1)
+    print("PASS: schedule, statuses, provider IDs and planned captions are consistent.")
+
+
 def write_plan(rows):
     rows.sort(key=lambda r: (r["date"], r["time"], list(POSTERS).index(r["platform"])))
     with open(PLAN, "w", newline="", encoding="utf-8") as f:
@@ -856,6 +899,7 @@ if __name__ == "__main__":
     {
         "run": run,
         "test": test,
+        "validate": validate,
         "fbcovers": fbcovers,
         "snapchat-test": snapchat_live_test,
         "tiktok-retry": tiktok_retry,
