@@ -39,7 +39,7 @@ MAX_LATE_HOURS = 20
 MIN_GAP_MIN = 45
 MAX_TRIES = 3
 
-SECRETS = [os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "THREADS_TOKEN", "STATE_KEY", "X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET", "BUFFER_API_KEY")]
+SECRETS = [os.environ.get(k, "") for k in ("FB_PAGE_TOKEN", "THREADS_TOKEN", "STATE_KEY", "X_API_KEY", "X_API_SECRET", "X_ACCESS_TOKEN", "X_ACCESS_SECRET", "BUFFER_API_KEY", "BUNDLE_SOCIAL_API_KEY")]
 FAILED_HARD = []
 
 
@@ -417,6 +417,75 @@ def post_linkedin(stem, cap):
 
 POSTERS["tiktok"] = post_tiktok
 POSTERS["linkedin"] = post_linkedin
+# ------------------------------------------------------------------ Snapchat (via bundle.social API)
+BUNDLE_BASE = "https://api.bundle.social"
+SNAPCHAT_PLATFORMS = ("snapchat",)
+_BUNDLE_TEAM_ID = None
+
+
+def _snap_ready():
+    return bool(os.environ.get("BUNDLE_SOCIAL_API_KEY"))
+
+
+def bsocial_req(method, path, body=None):
+    url = f"{BUNDLE_BASE}{path}"
+    data = json.dumps(body).encode() if body is not None else None
+    headers = {"x-api-key": os.environ.get("BUNDLE_SOCIAL_API_KEY", "")}
+    if data is not None:
+        headers["Content-Type"] = "application/json"
+    req = urllib.request.Request(url, data=data, method=method, headers=headers)
+    try:
+        with urllib.request.urlopen(req, timeout=300) as r:
+            raw = r.read()
+    except urllib.error.HTTPError as e:
+        raise ApiError(f"bundle.social HTTP {e.code}: {e.read()[:400].decode('utf-8', 'replace')}")
+    return json.loads(raw) if raw.strip() else {}
+
+
+def _bundle_team_id():
+    global _BUNDLE_TEAM_ID
+    if _BUNDLE_TEAM_ID:
+        return _BUNDLE_TEAM_ID
+    data = bsocial_req("GET", "/api/v1/team?offset=0&limit=50")
+    items = data.get("items") or []
+    if not items:
+        raise ApiError(f"bundle.social returned no teams: {data}")
+    _BUNDLE_TEAM_ID = items[0]["id"]
+    return _BUNDLE_TEAM_ID
+
+
+def post_snapchat(stem, cap):
+    team_id = _bundle_team_id()
+    up = bsocial_req("POST", "/api/v1/upload/from-url", {
+        "teamId": team_id,
+        "url": video_url(stem),
+    })
+    upload_id = up.get("id") or (up.get("data") or {}).get("id")
+    if not upload_id:
+        raise ApiError(f"bundle.social upload returned no id: {up}")
+    text = (cap.get("snapchat") or cap.get("tiktok") or cap.get("title") or stem)[:250]
+    post_date = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    res = bsocial_req("POST", "/api/v1/post", {
+        "teamId": team_id,
+        "title": cap.get("title") or stem,
+        "postDate": post_date,
+        "status": "SCHEDULED",
+        "socialAccountTypes": ["SNAPCHAT"],
+        "data": {
+            "SNAPCHAT": {
+                "type": "STORY",
+                "text": text,
+                "uploadIds": [upload_id],
+            }
+        },
+    })
+    pid = res.get("id") or (res.get("data") or {}).get("id")
+    if not pid:
+        raise ApiError(f"bundle.social post returned no id: {res}")
+    return f"{pid} (bundle.social Snapchat Story)"
+
+
+POSTERS["snapchat"] = post_snapchat
 
 
 def read_plan():
@@ -458,6 +527,7 @@ def run():
         t = now()
         upcoming = [slot(r) for r in rows if r["status"] == "planned" and r["platform"] in POSTERS
                     and r["platform"] not in BUFFER_PLATFORMS and not (r["platform"] == "x" and not all(_xkeys().values()))
+                    and not (r["platform"] in SNAPCHAT_PLATFORMS and not _snap_ready())
                     and slot(r) > t]
         if not upcoming:
             break
@@ -478,6 +548,8 @@ def post_due(caps, rows):
             continue                                   # X keys not saved yet
         if p in BUFFER_PLATFORMS and not os.environ.get("BUFFER_API_KEY"):
             continue                                   # Buffer key not saved yet
+        if p in SNAPCHAT_PLATFORMS and not _snap_ready():
+            continue                                   # bundle.social key not saved yet
         if p == "linkedin":
             try:
                 if not buffer_channel("linkedin"):
