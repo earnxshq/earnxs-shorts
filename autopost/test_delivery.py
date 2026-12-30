@@ -53,6 +53,13 @@ class DeliveryReconciliationTests(unittest.TestCase):
         self.reconcile_with(row, "posted", {"externalData": {"SNAPCHAT": {"status": "PUBLISHED"}}})
         self.assertEqual(row["status"], "posted")
 
+    def test_snapchat_api_uppercase_posted_state_is_normalized(self):
+        row = self.row("snapchat")
+        response = {"data": {"status": "POSTED", "externalData": {"SNAPCHAT": {"status": "PUBLISHED"}}}}
+        with mock.patch.object(autopost, "bsocial_req", return_value=response):
+            autopost.reconcile_submitted([row])
+        self.assertEqual(row["status"], "posted")
+
     def test_snapchat_media_processing_stays_submitted(self):
         row = self.row("snapchat")
         self.reconcile_with(row, "posted", {"externalData": {"SNAPCHAT": {"status": "MEDIA_PROCESSING"}}})
