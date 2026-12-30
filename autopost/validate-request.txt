@@ -1,1 +1,1 @@
-Run validation only. This file does not authorize publishing.
+Run syntax, unit and schedule validation only. No publishing.
