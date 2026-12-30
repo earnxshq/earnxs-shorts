@@ -967,3 +967,5 @@
 2026-12-30 09:57  test: Instagram video processing from GitHub: FINISHED (not published)
 2026-12-30 09:57  test: Threads video processing from GitHub: FINISHED (not published)
 2026-12-30 09:57  test: ALL OK
+2026-12-30 16:41  linkedin: posting NF01_No_Second_Chances (slot 2026-12-30 19:30)
+2026-12-30 16:41  linkedin: posted NF01_No_Second_Chances -> 6b34edf81ce30ac4b7dbe9a9 (Buffer, publishes 2026-12-30 19:30)
