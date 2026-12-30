@@ -695,9 +695,10 @@ def reconcile_submitted(rows):
                 age = now() - due_at
                 limit = dt.timedelta(hours=2) if status in ("sending", "processing", "retrying", "review", "media_uploaded", "media_processing") else dt.timedelta(minutes=45)
                 if age > limit:
-                    row["status"] = "failed"
                     row["note"] = f"provider still reports {status or 'unknown'} {int(age.total_seconds() // 60)} minutes after scheduled time; inspect post {row['post_id']}"
-                    FAILED_HARD.append(f'{row["platform"]} {row["short"]} not published')
+                    alert = f'{row["platform"]} {row["short"]} not published yet'
+                    if alert not in FAILED_HARD:
+                        FAILED_HARD.append(alert)
                     log(f'{row["platform"]}: ALERT {row["short"]}: {row["note"]}')
                 else:
                     row["note"] = f"provider status: {status or 'unknown'}; awaiting final publication confirmation"
