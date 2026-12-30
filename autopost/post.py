@@ -676,7 +676,7 @@ def reconcile_submitted(rows):
             row["last_try"] = now().isoformat(timespec="seconds")
             if status in ("sent", "posted"):
                 # Bundle's overall POSTED state is final; Snapchat's platform state should also be PUBLISHED when present.
-                snap_state = (details.get("externalData") or {}).get("SNAPCHAT", {}).get("status")
+                snap_state = ((details.get("externalData") or {}).get("SNAPCHAT") or {}).get("status")
                 if row["platform"] == "snapchat" and snap_state and snap_state != "PUBLISHED":
                     status = "processing"
                 else:
@@ -858,7 +858,7 @@ def post_due(caps, rows):
             pid = poster(stem, caps[stem])
             submission_status = "submitted" if p in BUFFER_PLATFORMS or p in SNAPCHAT_PLATFORMS else "posted"
             r.update(status=submission_status, post_id=str(pid), posted_at=now().isoformat(timespec="seconds"),
-                     attempts=str(att + 1), note="")
+                     attempts=str(att + 1), last_try="", note="")
             if submission_status == "submitted":
                 provider = "Buffer" if p in BUFFER_PLATFORMS else "bundle.social"
                 log(f"{p}: accepted by {provider} {stem} -> {pid} (publication not yet verified)")
