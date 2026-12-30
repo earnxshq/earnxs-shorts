@@ -513,9 +513,9 @@ def snapchat_live_test():
         raise ApiError("BUNDLE_SOCIAL_API_KEY secret is missing")
 
     stem = "Best05_Captain_Of_Your_Ship"
-    text = "EarnXS Snapchat Public Story test. Checking live publishing. Please ignore."
+    description = "EarnXS Snapchat Spotlight test. Checking live publishing. Please ignore."[:160]
 
-    log("snapchat-test: starting live Story test")
+    log("snapchat-test: starting live Spotlight test")
 
     team_id = _bundle_team_id()
     log("snapchat-test: bundle.social team connected")
@@ -545,8 +545,9 @@ def snapchat_live_test():
         "socialAccountTypes": ["SNAPCHAT"],
         "data": {
             "SNAPCHAT": {
-                "type": "STORY",
-                "text": text,
+                "type": "SPOTLIGHT",
+                "description": description,
+                "skipSaveToProfile": False,
                 "uploadIds": [upload_id],
             }
         },
@@ -557,7 +558,7 @@ def snapchat_live_test():
     if not pid:
         raise ApiError(f"Snapchat test post returned no ID: {res}")
 
-    log(f"snapchat-test: Story submitted; post ID {pid}")
+    log(f"snapchat-test: Spotlight submitted; post ID {pid}")
 
     for attempt in range(36):
         time.sleep(5)
@@ -576,14 +577,14 @@ def snapchat_live_test():
         )
 
         if status == "POSTED":
-            log("snapchat-test: SUCCESS — Snapchat Story published")
+            log("snapchat-test: SUCCESS — Snapchat Spotlight published")
             return
 
         if status == "ERROR":
-            raise ApiError(f"Snapchat Story failed: {post_data}")
+            raise ApiError(f"Snapchat Spotlight failed: {post_data}")
 
     raise ApiError(
-        "Story was accepted by bundle.social, but publication "
+        "Spotlight was accepted by bundle.social, but publication "
         f"was not confirmed within 3 minutes. Post ID: {pid}"
     )
 
