@@ -1111,3 +1111,6 @@
 2027-01-02 02:38  tiktok: posting Luck05_Lucky_Or_Unlucky (slot 2027-01-02 20:45)
 2027-01-02 02:38  buffer: accepted tiktok Luck05_Lucky_Or_Unlucky; scheduled for 2027-01-02 20:45 PKT (ID 6b381ce65871fb99d5a4964a)
 2027-01-02 02:38  tiktok: accepted by Buffer Luck05_Lucky_Or_Unlucky -> 6b381ce65871fb99d5a4964a (publication not yet verified)
+2027-01-02 02:38  linkedin: posting Media01_The_2_Hour_Phone_Test (slot 2027-01-02 18:00)
+2027-01-02 02:38  buffer: accepted linkedin Media01_The_2_Hour_Phone_Test; scheduled for 2027-01-02 18:00 PKT (ID 6b381ce8392b2fb2d3ec4081)
+2027-01-02 02:38  linkedin: accepted by Buffer Media01_The_2_Hour_Phone_Test -> 6b381ce8392b2fb2d3ec4081 (publication not yet verified)
