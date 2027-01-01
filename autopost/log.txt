@@ -1114,3 +1114,6 @@
 2027-01-02 02:38  linkedin: posting Media01_The_2_Hour_Phone_Test (slot 2027-01-02 18:00)
 2027-01-02 02:38  buffer: accepted linkedin Media01_The_2_Hour_Phone_Test; scheduled for 2027-01-02 18:00 PKT (ID 6b381ce8392b2fb2d3ec4081)
 2027-01-02 02:38  linkedin: accepted by Buffer Media01_The_2_Hour_Phone_Test -> 6b381ce8392b2fb2d3ec4081 (publication not yet verified)
+2027-01-02 02:38  snapchat: posting Media01_The_2_Hour_Phone_Test (slot 2027-01-02 19:00)
+2027-01-02 02:39  snapchat: accepted Spotlight Media01_The_2_Hour_Phone_Test; provider status will be checked (ID 440a3079-ff04-435a-bffd-56c1053cf508)
+2027-01-02 02:39  snapchat: accepted by bundle.social Media01_The_2_Hour_Phone_Test -> 440a3079-ff04-435a-bffd-56c1053cf508 (publication not yet verified)
