@@ -388,10 +388,6 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2026-12-30,06:54,snapchat,Best13_4_Ways_To_Practice_It,skipped,,,2,2026-12-30T07:55:32,obsolete pre-Spotlight test row; live Spotlight test already completed
 2026-12-30,07:08,snapchat,Best13_4_Ways_To_Practice_It,skipped,,,,,obsolete pre-Spotlight test row; live Spotlight test already completed
 2026-12-30,19:30,linkedin,NF01_No_Second_Chances,posted,6b34edf81ce30ac4b7dbe9a9,2026-12-30T16:41:44,0,2027-01-02T02:44:37,
-2026-12-30,20:00,instagram,Wolf02_What_A_Crow_Taught_Us,hold,,,0,,
-2026-12-30,20:30,facebook,Emotions04_Jealousy_Can_Make_You_Rich,hold,,,0,,
-2026-12-30,20:45,threads,Time02_Why_Ambani_Spent_1000_Crore_On_A_Wedding,hold,,,0,,
-2026-12-30,21:00,x,Mind03_Why_Dont_You_Get_Angry,hold,,,0,,
 2026-12-30,21:00,tiktok,Genius02_Respect_Wont_Feed_Your_Kids,posted,6b353ff92d966fc1e3bb9cdf,2026-12-30T22:31:38,0,2027-01-02T02:44:37,
 2026-12-31,03:00,facebook,Japan06_The_Cherry_Blossom_Lesson,posted,1223947750051502,2026-12-31T03:08:09,1,,
 2026-12-31,03:00,instagram,Genius01_Why_The_Rich_Think_Differently,posted,18045110423902751,2026-12-31T03:09:36,1,,
@@ -503,6 +499,7 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2027-01-16,18:00,linkedin,NF02_Break_Your_Rules_Lose,planned,,,0,,
 2027-01-16,18:30,threads,Wolf11_No_Wolf_In_A_Circus,planned,,,0,,moved from 2026-12-08 18:00 (2 a day week)
 2027-01-16,19:00,snapchat,NF02_Break_Your_Rules_Lose,planned,,,0,,
+2027-01-16,19:30,x,Mind03_Why_Dont_You_Get_Angry,planned,,,0,,
 2027-01-16,20:00,instagram,Short07_Happiness_Is_A_By_Product,planned,,,0,,moved from 2026-12-09 18:45 (2 a day week)
 2027-01-16,20:30,facebook,NF01_No_Second_Chances,planned,,,0,,moved from 2026-12-09 18:30 (2 a day week)
 2027-01-16,20:45,tiktok,Emotions01_When_Love_Costs_Your_Business,planned,,,0,,
@@ -513,6 +510,9 @@ date,time,platform,short,status,post_id,posted_at,attempts,last_try,note
 2027-01-17,20:30,facebook,Value03_Nobody_Waters_A_Dry_Tree,planned,,,0,,
 2027-01-17,20:45,tiktok,Time01_All_The_Money_Cant_Buy_One_Second,planned,,,0,,
 2027-01-18,18:00,linkedin,Time03_The_Man_Who_Was_Already_Relaxing,planned,,,0,,
+2027-01-18,18:30,threads,Time02_Why_Ambani_Spent_1000_Crore_On_A_Wedding,planned,,,0,,
+2027-01-18,20:00,instagram,Wolf02_What_A_Crow_Taught_Us,planned,,,0,,
+2027-01-18,20:30,facebook,Emotions04_Jealousy_Can_Make_You_Rich,planned,,,0,,
 2027-01-19,18:00,linkedin,Best06_Is_It_Arrogance,planned,,,0,,
 2027-01-20,18:00,linkedin,Time04_15_Minutes_For_5_Rupees,planned,,,0,,
 2027-01-21,18:00,linkedin,Best07_The_Race_Isnt_Over,planned,,,0,,
