@@ -1,1 +1,1 @@
-Run one normal scheduler cycle now. This is a one-time immediate delivery request for the seven 31 December 2026 posts only.
+Run one normal scheduler cycle (2 January 2027, new timing).

@@ -17,6 +17,7 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   upload:
@@ -54,3 +55,11 @@ jobs:
             git commit -m "YouTube run $(date -u +%Y-%m-%dT%H:%MZ)"
             for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
           fi
+
+      - name: Make sure the AutoPost run is awake (backup starter)
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh run list -R "$GITHUB_REPOSITORY" -w autopost.yml -L 20 --json status --jq '[.[] | select(.status != "completed")] | length' || echo 0)
+          if [ "$n" = "0" ]; then gh workflow run autopost.yml -R "$GITHUB_REPOSITORY" -f action=run || true; fi

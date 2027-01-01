@@ -35,7 +35,8 @@ VIDEO_BASE = "https://raw.githubusercontent.com/earnxshq/earnxs-shorts/main"
 PAGE_ID = "1524482987413928"        # EarnXS Facebook Page
 IG_ID = "17841411331416198"         # @earnxshq Instagram
 THREADS_ID = "29710235902000157"    # @earnxshq Threads
-MAX_LATE_HOURS = 20
+LATE_LIMIT_MIN = 90                 # later than this: do not post at a bad hour, move the Short to the next good slot
+MAX_REQUEUES = 2                    # a Short that keeps failing is moved this many times, then marked failed
 MIN_GAP_MIN = 45
 MAX_TRIES = 3
 
@@ -181,7 +182,11 @@ def post_facebook(stem, cap):
         raise ApiError(f"Facebook publish failed: {fin}")
     for _ in range(40):
         time.sleep(15)
-        s = get(f"{GRAPH}/{vid}", {"fields": "status", "access_token": tok}).get("status", {})
+        try:
+            s = get(f"{GRAPH}/{vid}", {"fields": "status", "access_token": tok}).get("status", {})
+        except Exception as e:                  # already published: never retry the post over a status check
+            print(f"facebook: status check problem: {clean(e)[:200]}")
+            continue
         if s.get("video_status") in ("ready", "published") or (s.get("publishing_phase") or {}).get("status") == "complete":
             break
         if s.get("video_status") == "error" or (s.get("processing_phase") or {}).get("status") == "error":
@@ -338,10 +343,14 @@ POSTERS["x"] = post_x
 
 # ------------------------------------------------------------------ TikTok (through Buffer, which TikTok has approved)
 BUFFER = "https://api.buffer.com"
-WAIT_FOR_SLOT_MIN = 4            # the 5-minute cron starts 2 minutes before each planned :00/:30/:45 slot
-RUN_CAP_MIN = 10                 # keep queued scheduler runs short; late runs post what is due immediately
+# GitHub starts scheduled runs hours late, so no run relies on being started on time. Any run that
+# starts within WATCH_HOURS of a slot stays alive, posts on the minute, and hands over to a new run
+# before GitHub's 6-hour job limit.
+WATCH_HOURS = 12
+RUN_CAP_MIN = 320
+POLL_SEC = 300                   # while waiting, look at the plan again this often
 BUFFER_PLATFORMS = ("tiktok", "linkedin")
-TIKTOK_LEAD_HOURS = 3               # hand the post to Buffer this long before its slot; Buffer publishes on time
+TIKTOK_LEAD_HOURS = 20              # hand posts to Buffer / bundle.social this long ahead; they publish on time themselves
 CURRENT_SLOT = {}
 
 
@@ -425,6 +434,7 @@ POSTERS["linkedin"] = post_linkedin
 # ------------------------------------------------------------------ Snapchat (via bundle.social API)
 BUNDLE_BASE = "https://api.bundle.social"
 SNAPCHAT_PLATFORMS = ("snapchat",)
+PROVIDER_PLATFORMS = BUFFER_PLATFORMS + SNAPCHAT_PLATFORMS
 _BUNDLE_TEAM_ID = None
 
 
@@ -495,7 +505,8 @@ def post_snapchat(stem, cap):
     if not upload_id:
         raise ApiError(f"bundle.social upload returned no id: {up}")
     description = (cap.get("snapchat") or cap.get("tiktok") or cap.get("title") or stem)[:160]
-    post_date = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(minutes=2)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
+    due = max(CURRENT_SLOT.get("slot") or now(), now() + dt.timedelta(minutes=2))
+    post_date = (due - dt.timedelta(hours=UTC_OFFSET)).strftime("%Y-%m-%dT%H:%M:%S.000Z")
     payload = {
         "teamId": team_id,
         "title": cap.get("title") or stem,
@@ -691,6 +702,8 @@ def reconcile_submitted(rows):
                 row["note"] = f"provider final status: {status}; {str(detail)[:160]} inspect post {row['post_id']}"
                 FAILED_HARD.append(f'{row["platform"]} {row["short"]} provider status {status}')
                 log(f'{row["platform"]}: FAILED after submission for {row["short"]}: {row["note"]}')
+                if status == "error":
+                    requeue(rows, row, "provider could not publish it")
             elif status in ("scheduled", "sending", "processing", "retrying", "review", "media_uploaded", "media_processing", ""):
                 age = now() - due_at
                 limit = dt.timedelta(hours=2) if status in ("sending", "processing", "retrying", "review", "media_uploaded", "media_processing") else dt.timedelta(minutes=45)
@@ -792,27 +805,164 @@ def run():
         for issue in errors:
             log("PLAN VALIDATION ERROR: " + issue)
         sys.exit(1)
-    reconcile_submitted(rows)
     started = time.time()
+    hand_over = False
     while True:
-        rows = read_plan()
-        post_due(caps, rows)
-        # GitHub often starts scheduled runs late, so a run that finds a slot coming up soon
-        # waits for it and posts on the minute instead of leaving it to a later (late) run.
-        t = now()
-        upcoming = [slot(r) for r in rows if r["status"] == "planned" and r["platform"] in POSTERS
-                    and r["platform"] not in BUFFER_PLATFORMS
-                    and not platform_block_reason(r["platform"]) and slot(r) > t]
-        if not upcoming:
+        wait = POLL_SEC
+        try:
+            git_sync()                          # picks up edits made to the plan while waiting
+            caps = json.load(open(CAPS, encoding="utf-8"))
+            rows = read_plan()
+            reconcile_submitted(rows)
+            post_due(caps, rows)
+            git_sync()
+            t = now()
+            nxt = next_wake(rows, t)
+            if nxt is None:
+                break
+            wait = min(POLL_SEC, max(5, (nxt - t).total_seconds() + 2))
+        except Exception as e:                  # one bad pass must not end the watch
+            log(f"run: problem in this pass, trying again: {clean(e)[:250]}")
+        if time.time() - started + wait > RUN_CAP_MIN * 60:
+            hand_over = True
             break
-        wait = (min(upcoming) - t).total_seconds() + 5
-        if wait > WAIT_FOR_SLOT_MIN * 60 or (time.time() - started) + wait > RUN_CAP_MIN * 60:
-            break
-        print(f"waiting {int(wait)} s for the {min(upcoming):%H:%M} slot")
         time.sleep(wait)
+    git_sync()
+    if hand_over and os.environ.get("GITHUB_OUTPUT"):
+        with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+            f.write("hand_over=yes\n")
     if FAILED_HARD:
         print("Gave up on: " + ", ".join(FAILED_HARD))
         sys.exit(1)          # marks the run red, so GitHub emails you
+
+
+def next_wake(rows, t):
+    """Next moment this run is needed, or None when nothing is coming up within WATCH_HOURS."""
+    times = []
+    for r in rows:
+        p = r["platform"]
+        if p not in POSTERS:
+            continue
+        if r["status"] == "planned" and not platform_block_reason(p):
+            lead = dt.timedelta(hours=TIKTOK_LEAD_HOURS if p in PROVIDER_PLATFORMS else 0)
+            at = slot(r) - lead
+            # a late row is waiting for a retry or the gap between two posts; the next pass handles it
+            times.append(at if at > t else t + dt.timedelta(seconds=POLL_SEC))
+        elif r["status"] == "submitted" and dt.timedelta(0) <= t - slot(r) < dt.timedelta(hours=1):
+            times.append(t + dt.timedelta(seconds=POLL_SEC))       # stay until the provider confirms it
+    times = [x for x in times if x - t <= dt.timedelta(hours=WATCH_HOURS)]
+    return min(times) if times else None
+
+
+def git_sync():
+    """Save progress to the repository straight after every post, so a stopped run can never post twice."""
+    if not os.environ.get("GITHUB_ACTIONS"):
+        return
+    root = os.path.dirname(HERE)
+
+    def git(*a):
+        return subprocess.run(["git", "-C", root, *a], capture_output=True, text=True)
+    git("config", "user.name", "EarnXS AutoPost")
+    git("config", "user.email", "earnxshq@users.noreply.github.com")
+    for f in (PLAN, LOG, STATE, TOKEN_ENC):
+        if os.path.exists(f):
+            git("add", f)
+    if git("diff", "--cached", "--quiet").returncode:
+        git("commit", "-m", f"AutoPost run {dt.datetime.now(dt.timezone.utc):%Y-%m-%dT%H:%MZ}")
+    for i in range(5):
+        # in a rebase "theirs" is this run's own commit: its record of what was posted wins
+        pulled = git("pull", "--rebase", "-X", "theirs", "-q")
+        if pulled.returncode:
+            git("rebase", "--abort")
+        elif not git("rev-list", "@{u}..HEAD").stdout.strip() or git("push", "-q").returncode == 0:
+            return
+        time.sleep(5 * (i + 1))
+    print("git: could not sync now, will try again")
+
+
+SAME_DAY_PAIR = {"snapchat", "linkedin"}      # these two share the same Short on the same day by design
+
+
+def _clash(rows, platform, short, date, ignore=()):
+    """True when another platform already shows this Short on that day."""
+    for r in rows:
+        if r["platform"] == platform or r["short"] != short or r["date"] != date or any(r is x for x in ignore):
+            continue
+        if {platform, r["platform"]} == SAME_DAY_PAIR or r["status"] in ("hold", "skipped", "missed", "failed"):
+            continue
+        return True
+    return False
+
+
+# Pakistan time; every platform posts inside the 6-9 pm audience window (decided 2 Jan 2027)
+SLOT_TIMES = {"linkedin": "18:00", "threads": "18:30", "snapchat": "19:00", "x": "19:30",
+              "instagram": "20:00", "facebook": "20:30", "tiktok": "20:45"}
+
+
+def _free_day(rows, platform, short, first, last=None):
+    day = first
+    while last is None or day <= last:
+        taken = any(r["platform"] == platform and r["date"] == str(day)
+                    and r["status"] in ("planned", "submitted", "posted") for r in rows)
+        if not taken and not _clash(rows, platform, short, str(day)):
+            return day
+        day += dt.timedelta(days=1)
+    return None
+
+
+def requeue(rows, row, why):
+    """Move a missed Short into the platform's next good slot, still one Short a day.
+
+    An empty day in the next 3 days is used first. Otherwise the missed Short takes the nearest
+    planned slot, and the Short that was there moves to the first empty day."""
+    p, short, t = row["platform"], row["short"], now()
+    st = load_state()
+    moved = st.setdefault("moved", {})
+    count = int(moved.get(f"{p}|{short}", 0))
+    if count >= MAX_REQUEUES:
+        row["status"], row["note"] = "failed", f"{why}; already moved {count} times"
+        FAILED_HARD.append(f"{p} {short}")
+        log(f"{p}: {short} FAILED for good: {row['note']}")
+        return False
+    old = f"{row['date']} {row['time']}"
+    row["status"] = "moving"                     # its old day no longer counts
+    today = t.date()
+    target = None
+    day = _free_day(rows, p, short, today, today + dt.timedelta(days=3))
+    if day:
+        target = (str(day), SLOT_TIMES[p])
+        if dt.datetime.fromisoformat("T".join(target)) < t + dt.timedelta(minutes=15):
+            day = _free_day(rows, p, short, today + dt.timedelta(days=1), today + dt.timedelta(days=3))
+            target = (str(day), SLOT_TIMES[p]) if day else None
+    if not target:
+        for other in sorted((r for r in rows if r["platform"] == p and r["status"] == "planned"
+                             and slot(r) > t + dt.timedelta(minutes=15)), key=slot):
+            if r_moved(other) or _clash(rows, p, short, other["date"]):
+                continue
+            target = (other["date"], other["time"])
+            other["status"] = "moving"
+            free = _free_day(rows, p, other["short"], slot(other).date() + dt.timedelta(days=1))
+            other.update(date=str(free), time=SLOT_TIMES[p], status="planned", attempts="0", last_try="")
+            log(f"{p}: {other['short']} makes room, now {other['date']} {other['time']}")
+            break
+    if not target:
+        free = _free_day(rows, p, short, today + dt.timedelta(days=1))
+        target = (str(free), SLOT_TIMES[p])
+    moved[f"{p}|{short}"] = count + 1
+    save_state(st)
+    row.update(date=target[0], time=target[1], status="planned", post_id="", posted_at="", attempts="0",
+               last_try="", note=f"moved {count + 1}x from {old}: {why}"[:200])
+    log(f"{p}: {short} moved from {old} to {row['date']} {row['time']} ({why})")
+    return True
+
+
+def r_moved(r):
+    return r.get("note", "").startswith("moved ")
+
+
+def _effective(r):
+    """When a handed-over or posted row really appears."""
+    return max(slot(r), dt.datetime.fromisoformat(r["posted_at"]))
 
 
 def post_due(caps, rows):
@@ -826,21 +976,24 @@ def post_due(caps, rows):
                     log(f"{p}: BLOCKED — {blocked}")
                     FAILED_HARD.append(message)
             continue
-        lead = dt.timedelta(hours=TIKTOK_LEAD_HOURS if p in BUFFER_PLATFORMS else 0)
+        lead = dt.timedelta(hours=TIKTOK_LEAD_HOURS if p in PROVIDER_PLATFORMS else 0)
         due = sorted([r for r in rows if r["platform"] == p and r["status"] == "planned" and slot(r) - lead <= t], key=slot)
         fresh = []
         for r in due:
-            if t - slot(r) > dt.timedelta(hours=MAX_LATE_HOURS):
-                r["status"], r["note"] = "missed", "more than 20 hours late"
-                log(f"{p}: {r['short']} skipped (more than {MAX_LATE_HOURS} hours late)")
+            if t - slot(r) > dt.timedelta(minutes=LATE_LIMIT_MIN):
+                requeue(rows, r, "missed its time")
             else:
                 fresh.append(r)
+        # a move can push a later row out of today's list
+        fresh = [r for r in fresh if r["status"] == "planned" and slot(r) - lead <= t]
         write_plan(rows)
         if not fresh:
             continue
-        last = [dt.datetime.fromisoformat(r["posted_at"]) for r in rows
-                if r["platform"] == p and r["status"] in ("posted", "submitted") and r["posted_at"]]
-        if last and t - max(last) < dt.timedelta(minutes=MIN_GAP_MIN):
+        gap = dt.timedelta(minutes=MIN_GAP_MIN)
+        taken = [_effective(r) for r in rows if r["platform"] == p
+                 and r["status"] in ("posted", "submitted") and r["posted_at"]]
+        fresh = [r for r in fresh if all(abs(max(slot(r), t) - x) >= gap for x in taken)]
+        if not fresh:
             continue
         r = fresh[0]
         att = int(r.get("attempts") or 0)
@@ -858,7 +1011,8 @@ def post_due(caps, rows):
             pid = poster(stem, caps[stem])
             submission_status = "submitted" if p in BUFFER_PLATFORMS or p in SNAPCHAT_PLATFORMS else "posted"
             r.update(status=submission_status, post_id=str(pid), posted_at=now().isoformat(timespec="seconds"),
-                     attempts=str(att + 1), last_try="", note="")
+                     attempts=str(att + 1), last_try="",
+                     note=r["note"] if r_moved(r) else "")
             if submission_status == "submitted":
                 provider = "Buffer" if p in BUFFER_PLATFORMS else "bundle.social"
                 log(f"{p}: accepted by {provider} {stem} -> {pid} (publication not yet verified)")
@@ -866,12 +1020,15 @@ def post_due(caps, rows):
                 log(f"{p}: published {stem} -> {pid}")
         except Exception as e:
             att += 1
-            r.update(attempts=str(att), last_try=now().isoformat(timespec="seconds"), note=clean(e)[:300])
+            r.update(attempts=str(att), last_try=now().isoformat(timespec="seconds"),
+                     note=r["note"] if r_moved(r) else clean(e)[:300])
             log(f"{p}: FAILED {stem} (try {att}/{MAX_TRIES}): {e}")
             if att >= MAX_TRIES:
                 r["status"] = "failed"
                 FAILED_HARD.append(f"{p} {stem}")
+                requeue(rows, r, "3 failed tries")
         write_plan(rows)
+        git_sync()
 
 
 
@@ -895,10 +1052,9 @@ def tiktok_retry():
         return
     r = candidates[0]
     age = t - slot(r)
-    if age > dt.timedelta(hours=MAX_LATE_HOURS):
-        r["status"], r["note"] = "missed", "more than 20 hours late"
+    if age > dt.timedelta(minutes=LATE_LIMIT_MIN):
+        requeue(rows, r, "missed its time")
         write_plan(rows)
-        log(f"tiktok: {r['short']} marked missed (more than {MAX_LATE_HOURS} hours late)")
         return
     if r["short"] not in caps:
         r["status"], r["note"] = "skipped", "no caption/video for this name"

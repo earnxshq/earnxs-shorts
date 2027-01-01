@@ -66,11 +66,18 @@ class DeliveryReconciliationTests(unittest.TestCase):
         self.assertEqual(row["status"], "submitted")
         self.assertIn("processing", row["note"])
 
-    def test_provider_error_becomes_failed(self):
+    def test_provider_error_alerts_and_moves_to_next_day(self):
         row = self.row("linkedin")
-        self.reconcile_with(row, "error", {"error": {"message": "Publishing rejected"}})
-        self.assertEqual(row["status"], "failed")
+        with mock.patch.object(autopost, "load_state", return_value={}), mock.patch.object(autopost, "save_state"):
+            self.reconcile_with(row, "error", {"error": {"message": "Publishing rejected"}})
+        self.assertEqual((row["status"], row["date"], row["post_id"]), ("planned", "2026-12-31", ""))
         self.assertTrue(autopost.FAILED_HARD)
+
+    def test_provider_error_after_two_moves_is_failed(self):
+        row = self.row("linkedin")
+        with mock.patch.object(autopost, "load_state", return_value={"moved": {"linkedin|Example_Short": 2}}):
+            self.reconcile_with(row, "error", {})
+        self.assertEqual(row["status"], "failed")
 
     def test_overdue_but_still_scheduled_is_not_falsely_marked_failed(self):
         row = self.row("tiktok")

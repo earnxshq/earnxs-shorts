@@ -4,7 +4,9 @@ name: EarnXS AutoPost
 
 on:
   schedule:
-    - cron: "3-58/5 * * * *"
+    # GitHub starts these hours late. That is fine: a run that starts within 12 hours of a slot
+    # waits for it (see WATCH_HOURS in post.py). youtube.yml also starts this workflow as a backup.
+    - cron: "7,22,37,52 * * * *"
 
   workflow_dispatch:
     inputs:
@@ -28,17 +30,19 @@ on:
       - "autopost/validate-request.txt"
 
 concurrency:
-  group: autopost
+  # login tests and validation run beside a waiting posting run instead of queueing behind it
+  group: ${{ (github.event_name == 'push' && !contains(github.event.head_commit.message, '[run]') && !contains(github.event.head_commit.message, '[tiktok-retry]')) && 'autopost-check' || 'autopost' }}
   cancel-in-progress: false
   queue: max
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   post:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
+    timeout-minutes: 355
 
     steps:
       - uses: actions/checkout@v4
@@ -55,6 +59,7 @@ jobs:
           python3 -m unittest discover -s autopost -p 'test_*.py'
 
       - name: Post what is due (or run the login test)
+        id: post
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           THREADS_TOKEN: ${{ secrets.THREADS_TOKEN }}
@@ -106,5 +111,13 @@ jobs:
           git add autopost/plan.csv autopost/log.txt autopost/state.json autopost/threads_token.enc 2>/dev/null || true
           if ! git diff --cached --quiet; then
             git commit -m "AutoPost run $(date -u +%Y-%m-%dT%H:%MZ)"
-            for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
+            for i in 1 2 3; do git pull --rebase -X theirs -q && git push -q && break; sleep 5; done
           fi
+
+      - name: Hand over to a fresh run (GitHub stops any job after 6 hours)
+        if: always() && steps.post.outputs.hand_over == 'yes'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for i in 1 2 3 4 5; do gh workflow run autopost.yml -R "$GITHUB_REPOSITORY" -f action=run && exit 0; sleep 20; done
+          exit 1
