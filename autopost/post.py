@@ -1162,6 +1162,23 @@ def test():
         sys.exit(1)
 
 
+def snapcheck():
+    """Read only: log what bundle.social says about recent Snapchat posts (field names and states)."""
+    def shape(x, depth=0):
+        if isinstance(x, dict):
+            return {k: (shape(v, depth + 1) if depth < 4 else "...") for k, v in x.items()
+                    if not any(w in k.lower() for w in ("token", "secret", "key", "email", "avatar", "url"))}
+        if isinstance(x, list):
+            return [shape(v, depth + 1) for v in x[:2]]
+        return str(x)[:80]
+    for r in [r for r in read_plan() if r["platform"] == "snapchat" and r["post_id"]][:4]:
+        try:
+            res = bsocial_req("GET", "/api/v1/post/" + urllib.parse.quote(r["post_id"], safe=""))
+            log(f"snapcheck: {r['short']}: {json.dumps(shape(res))[:1500]}")
+        except Exception as e:
+            log(f"snapcheck: {r['short']}: {clean(e)[:300]}")
+
+
 def fbcovers():
     """Set the proper cover on Facebook Reels that were already posted."""
     tok = os.environ["FB_PAGE_TOKEN"]
@@ -1180,6 +1197,7 @@ if __name__ == "__main__":
         "test": test,
         "validate": validate,
         "fbcovers": fbcovers,
+        "snapcheck": snapcheck,
         "snapchat-test": snapchat_live_test,
         "tiktok-retry": tiktok_retry,
     }[sys.argv[1] if len(sys.argv) > 1 else "run"]()

@@ -93,6 +93,9 @@ jobs:
           elif echo "$MSG" | grep -q "\[tiktok-retry\]"; then
             python3 autopost/post.py tiktok-retry
 
+          elif echo "$MSG" | grep -q "\[snapcheck\]"; then
+            python3 autopost/post.py snapcheck
+
           elif echo "$MSG" | grep -q "\[fbcovers\]"; then
             python3 autopost/post.py fbcovers
 
