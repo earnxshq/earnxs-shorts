@@ -60,6 +60,14 @@ class DeliveryReconciliationTests(unittest.TestCase):
             autopost.reconcile_submitted([row])
         self.assertEqual(row["status"], "posted")
 
+    def test_snapchat_real_response_with_content_in_data(self):
+        row = self.row("snapchat")
+        response = {"status": "POSTED", "data": {"SNAPCHAT": {"type": "SPOTLIGHT"}},
+                    "externalData": {"SNAPCHAT": {"status": "PUBLISHED"}}}
+        with mock.patch.object(autopost, "bsocial_req", return_value=response):
+            autopost.reconcile_submitted([row])
+        self.assertEqual(row["status"], "posted")
+
     def test_snapchat_media_processing_stays_submitted(self):
         row = self.row("snapchat")
         self.reconcile_with(row, "posted", {"externalData": {"SNAPCHAT": {"status": "MEDIA_PROCESSING"}}})

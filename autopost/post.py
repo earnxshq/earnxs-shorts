@@ -36,6 +36,7 @@ PAGE_ID = "1524482987413928"        # EarnXS Facebook Page
 IG_ID = "17841411331416198"         # @earnxshq Instagram
 THREADS_ID = "29710235902000157"    # @earnxshq Threads
 LATE_LIMIT_MIN = 90                 # later than this: do not post at a bad hour, move the Short to the next good slot
+SNAPCHAT_MONTHLY_MAX = 20            # bundle.social free plan
 MAX_REQUEUES = 2                    # a Short that keeps failing is moved this many times, then marked failed
 MIN_GAP_MIN = 45
 MAX_TRIES = 3
@@ -658,7 +659,8 @@ def _provider_post_status(row):
         return str(post.get("status") or "").lower(), post
     if platform == "snapchat":
         result = bsocial_req("GET", "/api/v1/post/" + urllib.parse.quote(post_id, safe=""))
-        details = result.get("data") or result
+        # the post's own "data" field holds its content, so only unwrap when there is no status beside it
+        details = result if result.get("status") else (result.get("data") or result)
         return str(details.get("status") or "").lower(), details
     raise ApiError(f"no provider status checker for {platform}")
 
@@ -904,6 +906,10 @@ def _free_day(rows, platform, short, first, last=None):
     while last is None or day <= last:
         taken = any(r["platform"] == platform and r["date"] == str(day)
                     and r["status"] in ("planned", "submitted", "posted") for r in rows)
+        month = sum(r["platform"] == platform and r["date"][:7] == str(day)[:7]
+                    and r["status"] in ("planned", "submitted", "posted") for r in rows)
+        if platform == "snapchat" and month >= SNAPCHAT_MONTHLY_MAX:
+            taken = True
         if not taken and not _clash(rows, platform, short, str(day)):
             return day
         day += dt.timedelta(days=1)
@@ -1162,23 +1168,6 @@ def test():
         sys.exit(1)
 
 
-def snapcheck():
-    """Read only: log what bundle.social says about recent Snapchat posts (field names and states)."""
-    def shape(x, depth=0):
-        if isinstance(x, dict):
-            return {k: (shape(v, depth + 1) if depth < 4 else "...") for k, v in x.items()
-                    if not any(w in k.lower() for w in ("token", "secret", "key", "email", "avatar", "url"))}
-        if isinstance(x, list):
-            return [shape(v, depth + 1) for v in x[:2]]
-        return str(x)[:80]
-    for r in [r for r in read_plan() if r["platform"] == "snapchat" and r["post_id"]][:4]:
-        try:
-            res = bsocial_req("GET", "/api/v1/post/" + urllib.parse.quote(r["post_id"], safe=""))
-            log(f"snapcheck: {r['short']}: {json.dumps(shape(res))[:1500]}")
-        except Exception as e:
-            log(f"snapcheck: {r['short']}: {clean(e)[:300]}")
-
-
 def fbcovers():
     """Set the proper cover on Facebook Reels that were already posted."""
     tok = os.environ["FB_PAGE_TOKEN"]
@@ -1197,7 +1186,6 @@ if __name__ == "__main__":
         "test": test,
         "validate": validate,
         "fbcovers": fbcovers,
-        "snapcheck": snapcheck,
         "snapchat-test": snapchat_live_test,
         "tiktok-retry": tiktok_retry,
     }[sys.argv[1] if len(sys.argv) > 1 else "run"]()
