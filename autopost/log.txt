@@ -1137,3 +1137,13 @@
 2027-01-02 02:43  tiktok: provider confirms publication for Japan05_The_Country_Of_Earthquakes (https://www.tiktok.com/@earnxs.hq/video/7723643273264352530?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
 2027-01-02 02:43  tiktok: provider confirms publication for Short05_A_Mans_Real_Happiness (https://www.tiktok.com/@earnxs.hq/video/7723921533759917319?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
 2027-01-02 02:43  linkedin: provider confirms publication for Wolf01_3_Types_Of_People (https://www.linkedin.com/feed/update/urn:li:ugcPost:7542892165270495232)
+2027-01-02 02:44  linkedin: provider confirms publication for Emotions01_When_Love_Costs_Your_Business (https://www.linkedin.com/feed/update/urn:li:ugcPost:7542960164149104640)
+2027-01-02 02:44  tiktok: provider confirms publication for Best07_The_Race_Isnt_Over (https://www.tiktok.com/@earnxs.hq/video/7724014512038317333?utm_campaign=tt4d_open_api&utm_source=7103819247981182978)
+2027-01-02 02:44  linkedin: provider confirms publication for NF01_No_Second_Chances (https://www.linkedin.com/feed/update/urn:li:ugcPost:7544047304048111616)
+2027-01-02 02:44  tiktok: provider confirms publication for Genius02_Respect_Wont_Feed_Your_Kids (https://tiktok.com/@earnxs.hq/video/7725153711718190356)
+2027-01-02 02:44  tiktok: provider confirms publication for Emotions04_Jealousy_Can_Make_You_Rich (https://tiktok.com/@earnxs.hq/video/7725313236802735367)
+2027-01-02 02:44  linkedin: provider confirms publication for Value01_The_Elon_Musk_Test (https://www.linkedin.com/feed/update/urn:li:ugcPost:7544387633297412096)
+2027-01-02 02:44  snapchat: ALERT Value01_The_Elon_Musk_Test: provider still reports unknown 2864 minutes after scheduled time; inspect post f90b28b1-ebb5-4b78-a753-c40638cd2490
+2027-01-02 02:44  snapchat: ALERT Best02_Your_Price_Is_Your_Value: provider still reports unknown 464 minutes after scheduled time; inspect post 059f478e-91eb-42eb-93f4-b0e37ebd2d24
+2027-01-02 02:44  linkedin: provider confirms publication for Best02_Your_Price_Is_Your_Value (https://www.linkedin.com/feed/update/urn:li:ugcPost:7544797186908295168)
+2027-01-02 02:44  tiktok: provider confirms publication for Japan06_The_Cherry_Blossom_Lesson (https://tiktok.com/@earnxs.hq/video/7725872598780792116)
