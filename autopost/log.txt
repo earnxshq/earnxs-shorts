@@ -1150,3 +1150,8 @@
 2027-01-02 06:06  snapchat: provider confirms publication for Value01_The_Elon_Musk_Test
 2027-01-02 06:06  snapchat: provider confirms publication for Best02_Your_Price_Is_Your_Value
 2027-01-02 18:05  linkedin: provider confirms publication for Media01_The_2_Hour_Phone_Test (https://www.linkedin.com/feed/update/urn:li:ugcPost:7545112283778211841)
+2027-01-02 18:30  threads: posting Emotions02_Two_Hours_In_The_Waiting_Room (slot 2027-01-02 18:30)
+2027-01-02 18:31  threads: link reply attempt 1 failed for Emotions02_Two_Hours_In_The_Waiting_Room: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17942183148224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"ACCMj-43DGabak14xcwy6Mn"}}
+2027-01-02 18:31  threads: link reply attempt 2 failed for Emotions02_Two_Hours_In_The_Waiting_Room: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17942183166224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"ARLFdTWGJVs1r-sSD2026WT"}}
+2027-01-02 18:32  threads: link reply attempt 3 failed for Emotions02_Two_Hours_In_The_Waiting_Room: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17942183226224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AukLauWJhkG40P_7S9a0c-z"}}
+2027-01-02 18:32  threads: published Emotions02_Two_Hours_In_The_Waiting_Room -> 17964846366015760
