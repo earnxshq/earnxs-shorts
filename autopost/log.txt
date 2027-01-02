@@ -1156,3 +1156,5 @@
 2027-01-02 18:32  threads: link reply attempt 3 failed for Emotions02_Two_Hours_In_The_Waiting_Room: HTTP 400: {"error":{"message":"The requested resource does not exist","code":24,"type":"OAuthException","error_subcode":4279009,"is_transient":false,"error_user_msg":"The media with id 17942183226224670 cannot be found.","error_user_title":"Media Not Found","fbtrace_id":"AukLauWJhkG40P_7S9a0c-z"}}
 2027-01-02 18:32  threads: published Emotions02_Two_Hours_In_The_Waiting_Room -> 17964846366015760
 2027-01-02 19:07  snapchat: provider confirms publication for Media01_The_2_Hour_Phone_Test
+2027-01-02 19:30  x: posting Best06_Is_It_Arrogance (slot 2027-01-02 19:30)
+2027-01-02 19:30  x: published Best06_Is_It_Arrogance -> 2139368662175813679
